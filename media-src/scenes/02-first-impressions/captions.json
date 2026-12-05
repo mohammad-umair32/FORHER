@@ -1,0 +1,38 @@
+{
+  "01-evening-cardigan.mp4": {
+    "caption": "Morning sunlight, your hair tied back in a ponytail as you turned to smile.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "02-starry-lights.mp4": {
+    "caption": "Lost in the glowing lights at the NMACC Superblue exhibit.",
+    "focus": { "x": 0.48, "y": 0.38 }
+  },
+  "03-yellow-cats-closeup.mp4": {
+    "caption": "Sunshine yellow sweatshirt with the two little cats.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "04-purple-kurti-scooter.mp4": {
+    "caption": "Out in the night air in your lavender kurti, catching that quiet smile.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "05-striped-cafe-wood.jpg": {
+    "caption": "Striped shirt against the warm wooden cafe slats.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "06-happy-banner-table.jpg": {
+    "caption": "Smiling across the cafe table right under the banner.",
+    "focus": { "x": 0.52, "y": 0.4 }
+  },
+  "07-book-plum-cardigan.jpg": {
+    "caption": "Looking up from your notebook in that plum cardigan.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "08-red-top-sunglasses.jpg": {
+    "caption": "Red top and dark shades at the cafe.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "09-palm-trees-bandhani.jpg": {
+    "caption": "Stepping onto that sunlit sidewalk with your sweetest festive glow.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  }
+}

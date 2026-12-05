@@ -1,0 +1,23 @@
+{
+  "him.jpg": {
+    "caption": "Umair at the cafe.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.32
+    }
+  },
+  "her.jpg": {
+    "caption": "Shabnam.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.34
+    }
+  },
+  "outfits.jpg": {
+    "caption": "The Outfits.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.35
+    }
+  }
+}

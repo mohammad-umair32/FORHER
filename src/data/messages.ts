@@ -1,0 +1,66 @@
+import { CONFIG } from './config';
+
+export const MESSAGES_COPY = {
+  gate: {
+    admit: 'ADMIT ONE',
+    screen: 'SCREEN 21',
+    seat: `SEAT ${CONFIG.age}`,
+    date: '6 DEC 2026',
+    dedication: `Made for ${CONFIG.herNickname}`,
+    volumeHint: 'Turn your volume up. On iPhone, switch off silent mode.',
+    readyButton: 'Take your seat',
+    printingLabel: 'Printing your ticket',
+    lockedTitle: 'The doors open on December 6',
+  },
+  opening: {
+    presents: `${CONFIG.myName} Pictures presents`,
+    title: `HAPPY BIRTHDAY, ${CONFIG.herName}`,
+    tagline: 'A love story. Based on a true one.',
+    byline: `A film by ${CONFIG.myName}`,
+    credits: [
+      `Starring ${CONFIG.herName} as herself`,
+      `With ${CONFIG.myName} as the guy who cannot stop looking`,
+      `Costume design by ${CONFIG.herName}`,
+    ],
+    scrollCue: 'Scroll to begin',
+  },
+  intermission: {
+    cardTitle: 'INTERMISSION',
+    cardSubtitle: 'Reel 2 concludes · Take a breath · Make a wish',
+    wishPrompt: `Blow out all ${CONFIG.candles} candles`,
+    holdButton: 'Press & hold to blow',
+    micButton: 'Or blow with your breath',
+    micListening: 'Listening for your breath…',
+    doneLine: 'Make a wish. I already made mine.',
+  },
+  heart: {
+    title: 'In every language I know',
+    caption: 'A thousand ways to say the same three words.',
+  },
+  portrait: {
+    kicker: 'Reel 1 · Dust & Light',
+    title: 'Before the film even rolled',
+    caption: 'Touch or move across the frame · Tap Reassemble to watch it gather again.',
+  },
+  gesture: {
+    kicker: 'Interactive Scene',
+    title: 'Your turn: step into the scene',
+    subtitle: 'Touch your thumb to each finger',
+    cta: 'Try it',
+    sheetTitle: 'Camera access',
+    sheetBody: 'This uses your camera to track your hand. Nothing is recorded or uploaded.',
+    sheetConfirm: 'Open camera',
+    sheetCancel: 'Not now',
+    backLabel: 'Back to the movie',
+  },
+  finale: {
+    playPrompt: 'Press play. This part is from me.',
+    placeholderTitle: 'My video goes here',
+    placeholderBody: 'Drop confession.mp4 into media-src/confession/ and run npm run media before sending.',
+    theEnd: 'THE END',
+    watchAgain: 'Watch again',
+    backToTop: 'Back to the top',
+    souvenirTitle: 'Take your souvenir',
+    souvenirAction: 'Save poster',
+  },
+} as const;

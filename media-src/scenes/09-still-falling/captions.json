@@ -1,0 +1,34 @@
+{
+  "01-cyan-smile.mp4": {
+    "caption": "Turning into deep blue light at the NMACC art show.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "02-eyes-bindi-closeup.mp4": {
+    "caption": "Those dark kohl eyes up close — the kind I get lost in every time.",
+    "focus": { "x": 0.5, "y": 0.45 }
+  },
+  "03-lavender-half-heart.mp4": {
+    "caption": "Half a heart held up toward the camera, smiling softly.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "04-sage-pink-classroom.jpg": {
+    "caption": "Sage green suit, pink ombre dupatta, and golden smiles.",
+    "focus": { "x": 0.5, "y": 0.35 }
+  },
+  "05-bandhani-bindi-smile.jpg": {
+    "caption": "Silver choker, bandhani dupatta, and your brightest smile.",
+    "focus": { "x": 0.5, "y": 0.45 }
+  },
+  "06-mehndi-chin-gaze.jpg": {
+    "caption": "White lace, pearl bracelet, and henna resting under your chin.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "07-bandhani-couple-selfie.jpg": {
+    "caption": "Matched in black and warm festive colors, side by side.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "08-night-flash-closeup.jpg": {
+    "caption": "Close-up in warm golden filter glow, shoulder to shoulder.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  }
+}

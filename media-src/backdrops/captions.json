@@ -1,0 +1,58 @@
+{
+  "01-starry-room.jpg": {
+    "caption": "Standing inside swirling stars.",
+    "focus": {
+      "x": 0.48,
+      "y": 0.34
+    }
+  },
+  "02-auto-ride.jpg": {
+    "caption": "Wind in our faces in the back of the auto.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.36
+    }
+  },
+  "03-auto-holding-hands.jpg": {
+    "caption": "Holding hands in the back of the auto.",
+    "focus": {
+      "x": 0.52,
+      "y": 0.35
+    }
+  },
+  "04-kurta-smile.jpg": {
+    "caption": "That smile in maroon & gold.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.34
+    }
+  },
+  "05-glowing-pods.jpg": {
+    "caption": "Glowing in every color.",
+    "focus": {
+      "x": 0.48,
+      "y": 0.36
+    }
+  },
+  "06-banyan-climb.jpg": {
+    "caption": "Climbing the banyan tree while you smiled for the camera.",
+    "focus": {
+      "x": 0.48,
+      "y": 0.48
+    }
+  },
+  "07-night-balcony.jpg": {
+    "caption": "Late-night balcony flash together.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.32
+    }
+  },
+  "08-magenta-pods.jpg": {
+    "caption": "Glowing under magenta lights.",
+    "focus": {
+      "x": 0.5,
+      "y": 0.42
+    }
+  }
+}

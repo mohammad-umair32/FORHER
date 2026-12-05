@@ -1,0 +1,50 @@
+{
+  "01-glowing-pods.mp4": {
+    "caption": "Inside the glowing violet lights at the NMACC art show.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "02-white-kurti-bangle.mp4": {
+    "caption": "Showing off your blue bangle under bright street ribbons.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "03-mehndi-hands.mp4": {
+    "caption": "Fresh henna patterns resting quietly in your palms.",
+    "focus": { "x": 0.5, "y": 0.5 }
+  },
+  "04-night-market-wave.mp4": {
+    "caption": "Turning back to smile through the lively night market.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "05-under-giant-tree.jpg": {
+    "caption": "Quiet shade beneath a giant tree by the stone wall.",
+    "focus": { "x": 0.62, "y": 0.58 }
+  },
+  "06-woods-stone-path.jpg": {
+    "caption": "Pausing along the mossy stone trail in the woods.",
+    "focus": { "x": 0.48, "y": 0.46 }
+  },
+  "07-tree-branch-bag.jpg": {
+    "caption": "Perched on a forest branch with the maroon crochet bag.",
+    "focus": { "x": 0.48, "y": 0.46 }
+  },
+  "08-cherry-canvas-art.jpg": {
+    "caption": "Holding up the cherry canvas you painted, matching your cherry shirt.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "09-diner-cherry-skirt.jpg": {
+    "caption": "Red top and cherry skirt on a favorite day out.",
+    "focus": { "x": 0.52, "y": 0.38 }
+  },
+  "10-ocean-shore-hug.jpg": {
+    "caption": "Barefoot along the beach under a clear blue sky.",
+    "focus": { "x": 0.5, "y": 0.45 }
+  },
+  "11-pods-lavender-glow.jpg": {
+    "caption": "Surrounded by blue and lavender glow at the NMACC art show.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "12-pods-magenta-glow.jpg": {
+    "caption": "Radiant smile inside the magenta lights at the NMACC art show.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "01-auto-ride.mp4": {
+    "caption": "Laughing through the wind in the back of an auto.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "02-street-laugh.mp4": {
+    "caption": "Showing off your fresh haircut mid-walk.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "03-festive-kurtas.mp4": {
+    "caption": "Adorable pout in maroon and lime while getting ready together.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "04-maroon-cheek-puffs.mp4": {
+    "caption": "Silently making goofy faces into the lens in maroon.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "05-pink-twins-filter.mp4": {
+    "caption": "Matching pink shirts and dark shades filter in the auto.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "06-banyan-tree-selfie.jpg": {
+    "caption": "Smiling for the selfie while I climbed the banyan tree behind you.",
+    "focus": { "x": 0.48, "y": 0.48 }
+  },
+  "07-street-smile-little-girl.jpg": {
+    "caption": "White kurta, red dupatta, and endless giggles with little Rihana.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "08-maroon-panda-wall.jpg": {
+    "caption": "Both hands framing that brightest smile at work.",
+    "focus": { "x": 0.5, "y": 0.36 }
+  },
+  "09-butterflies-purple-kurti.jpg": {
+    "caption": "Playful Snapchat filter and your brightest smile.",
+    "focus": { "x": 0.5, "y": 0.44 }
+  },
+  "10-butterflies-red-peace.jpg": {
+    "caption": "Peace sign, red dupatta, and a cute Snapchat filter.",
+    "focus": { "x": 0.5, "y": 0.44 }
+  }
+}

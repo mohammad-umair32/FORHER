@@ -1,0 +1,38 @@
+{
+  "01-together-smile.mp4": {
+    "caption": "Close together, smiling right into the camera.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "02-sunlit-walk.mp4": {
+    "caption": "Sunlight along the street and your brightest walk-home grin.",
+    "focus": { "x": 0.45, "y": 0.38 }
+  },
+  "03-bedside-black-tee.mp4": {
+    "caption": "Showing off your kajal in a black tee.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "04-pink-cupboard-smile.mp4": {
+    "caption": "Soft smile in pastel pink that steals the whole frame.",
+    "focus": { "x": 0.5, "y": 0.38 }
+  },
+  "05-navy-tee-chin-smile.mp4": {
+    "caption": "Hiding a shy smile behind your hand.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "06-pastel-pink-selfie.jpg": {
+    "caption": "Sweet pastel-pink selfie from home.",
+    "focus": { "x": 0.5, "y": 0.45 }
+  },
+  "07-white-blue-kurti.jpg": {
+    "caption": "White and blue embroidered kurti brightening up work.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "08-tree-leaves-couple.jpg": {
+    "caption": "Under green leaves, both grinning into the lens.",
+    "focus": { "x": 0.5, "y": 0.46 }
+  },
+  "09-lavender-bedside.mp4": {
+    "caption": "Soft lavender-shirt smile sent from home.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  }
+}

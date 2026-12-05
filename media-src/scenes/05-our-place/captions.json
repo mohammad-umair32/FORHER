@@ -1,0 +1,38 @@
+{
+  "01-sea-night.mp4": {
+    "caption": "Late evening by the water, listening to the waves.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "02-auto-holding-hands.mp4": {
+    "caption": "Sitting beside you in the auto, hands never quite apart.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "03-dusk-walk-together.mp4": {
+    "caption": "Walking down the street together as dusk settled in.",
+    "focus": { "x": 0.5, "y": 0.4 }
+  },
+  "04-auto-leopard-ride.mp4": {
+    "caption": "Silly filter selfies through every auto ride.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "05-bike-ride-smile.mp4": {
+    "caption": "Checking back in the scooter mirror just to catch your smile.",
+    "focus": { "x": 0.5, "y": 0.42 }
+  },
+  "06-steps-plaid-selfie.jpg": {
+    "caption": "Sitting together at Bandstand in plaid and white.",
+    "focus": { "x": 0.5, "y": 0.45 }
+  },
+  "07-coastal-pink-cap.jpg": {
+    "caption": "Pink cap and sea breeze along the promenade.",
+    "focus": { "x": 0.48, "y": 0.42 }
+  },
+  "08-sea-link-hills.jpg": {
+    "caption": "Green hills below and the sea link stretched across the bay.",
+    "focus": { "x": 0.48, "y": 0.48 }
+  },
+  "09-night-balcony-flash.jpg": {
+    "caption": "At the mall with the filter on — white shirt and cherry skirt.",
+    "focus": { "x": 0.5, "y": 0.32 }
+  }
+}

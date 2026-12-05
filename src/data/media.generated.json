@@ -1,0 +1,2033 @@
+{
+  "generatedAt": "2026-12-05T16:55:57.679Z",
+  "scenes": {
+    "01-how-it-began": [
+      {
+        "file": "01-together-smile.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/01-together-smile.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/01-together-smile.mp4",
+        "w": 1108,
+        "h": 720,
+        "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACxC8BDgbUYZKvFvzinYCXhciAA/sAPFlasQ8MeQZ9WPZlmOzfzQP4WGpHIGfxipQwuYMT1I5tkj6/u+kD+3ysbRr+kq+B8rnQQ7ww5W5EYaeRFTwZjOzYvBOYVoJj0fgK7dVJqvYj5EUCSVlpFr9ja1q4GV5jo2Uysgb7qf43mMtBw4HDcKiz+FDIA72Q2TLHBXw0w5cCSg3Px533eKGJ9AAAA",
+        "color": "#a07d63",
+        "poster": "/media/scenes/01-how-it-began/01-together-smile-poster-1200.webp",
+        "caption": "Close together, smiling right into the camera.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "02-sunlit-walk.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/02-sunlit-walk.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/02-sunlit-walk.mp4",
+        "w": 848,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdL1yViU5HreSzfLP9YL3tQ2zAAP2UQiZls+ul7kcPpo+tnoOVfDp8AyRFl1fet5Q7IxsqQ8+I9X8bTsilMJW+RnLbk5tgbozoLmygKW8G/KtlGYVwkr7RS6nzLeFlLW1ULCNDQRf1EzxHWfk4lvIc/UqwCI7JQNGpqTt02eZ3LcnopdDQlFQ4AA==",
+        "color": "#86644d",
+        "poster": "/media/scenes/01-how-it-began/02-sunlit-walk-poster-1200.webp",
+        "caption": "Sunlight along the street and your brightest walk-home grin.",
+        "focus": {
+          "x": 0.45,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "03-bedside-black-tee.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/03-bedside-black-tee.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/03-bedside-black-tee.mp4",
+        "w": 848,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdMoAlvRXPSjSCm8dWyfHMxQAA/pCagFmwKKgInEkzzyHYVbLpL0AybHkVmeL33c+zCFC23TpTvKNvvYoAQSKrEyIHPS6GkWbTdfKZI/6O5Yv8BzpNuf08U2vQ5lPERpaw7Y4ZFqJko/Asz4hf8C0aLGD0EpvJ+O/cjryF7vwBCn01ISE52mrqJW/VSFQAAA==",
+        "color": "#a3897a",
+        "poster": "/media/scenes/01-how-it-began/03-bedside-black-tee-poster-1200.webp",
+        "caption": "Showing off your kajal in a black tee.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "04-pink-cupboard-smile.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/04-pink-cupboard-smile.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/04-pink-cupboard-smile.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADwBgCdASoYACsAPu1grU2ppSSiMBqqqTAdiUAWo20Ytu9nQ9MHzOcrPvGkojnp3wBfwmzw65tWvxCCxruikmQAAP7pbQJMCrH/1Xj7kZNXvz6i0sqanyV/yNYfk7BNjkgUKMGX6VMV7rfA5YKswA+y6ijf70SwdqBxc26z5ixgFISefxjzoLNbVLFEIUXdwa1NydCsCaorfXL8nwJtSGT0WFoXQHIt33DfMkdsx4LVvkowMCCbndvkVlWx8uu88rmf8Wuq3IgUc8vcdNQYGLGdW2MWlWBRqy+QjdnfLhTS4ze6adhxKjmFL6NfVF8BgTV1dAAA",
+        "color": "#a77d7d",
+        "poster": "/media/scenes/01-how-it-began/04-pink-cupboard-smile-poster-1200.webp",
+        "caption": "Soft smile in pastel pink that steals the whole frame.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "05-navy-tee-chin-smile.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/05-navy-tee-chin-smile.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/05-navy-tee-chin-smile.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBgCdASoYACsAPu1qrVCppaQipWzJMB2JaACdMyZLd6H6Z1YMYTjdKvO4KU5CmUpIvrHlHK6JIGFkvGtUNRqAAP7zePtSpMKIM8GB9gnF7s2x62VAyurynbKsn0u3MgB6TPeZFpbiocfwNnh/xBrHdAMgPu/o5LC/YeOPS5jDajFc0G9HXvFfhraBUDmAhcCHDX97zktP3awA51/gyEn1Y6gxbWunVGw7ad060+ORGPYHDGIG11FZEVd8d2B4/Tnf+fwsXlh9KO/HZ+fKLFUb0CcaO4WR7mKBWHgkezMiNO9wP3kMkpM6Rz4C1O7S1nXgiLR63aCtFmhQOxEANcptfeAAAA==",
+        "color": "#938379",
+        "poster": "/media/scenes/01-how-it-began/05-navy-tee-chin-smile-poster-1200.webp",
+        "caption": "Hiding a shy smile behind your hand.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "06-pastel-pink-selfie.jpg",
+        "type": "image",
+        "src": "/media/scenes/01-how-it-began/06-pastel-pink-selfie.webp",
+        "srcSmall": "/media/scenes/01-how-it-began/06-pastel-pink-selfie-1200.webp",
+        "w": 1280,
+        "h": 720,
+        "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCxG1AByf0spg2uVQrWoGPgAP7nOhmvXfuyuvQ727fMn/oal7EdoAyAI6HiISVi8n+MYS9VQ+9DQgFICqRU+R5lO338e7eg5VmtmRhNii6k/pCH5CIbJ0f62f+kcjhpZ15e08MBgkRMZnmAAA==",
+        "color": "#c2a494",
+        "caption": "Sweet pastel-pink selfie from home.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      {
+        "file": "07-white-blue-kurti.jpg",
+        "type": "image",
+        "src": "/media/scenes/01-how-it-began/07-white-blue-kurti.webp",
+        "srcSmall": "/media/scenes/01-how-it-began/07-white-blue-kurti-1200.webp",
+        "w": 1080,
+        "h": 1920,
+        "blur": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAAAwBwCdASoYACsAPu1wsFKppiSipWmZMB2JbACdMr2HH8PhVC2hm4kei+Ab8W3lGVXvynox0GIqaQQku6nrmoEPE6AA/ueTSXTJXh/fX67PM9ii1gZpI4HCqEKxiUgm3n2xQvbHZ4lA1a9yS7eNWicxSdNZGGsQw4x5Wov4G4wFYRIKjqJFGRb8fkMQ6g6q0iPL8UdesEyhVFeUU5DtAyeOOPq3BYUPS7GqpEYlbHimb7+O3N8nOSJMeMP4/z1LEcLKHZ4Cbayq+NonCTJ1+S3Sp2T4dnKq7/nnAuQ6cUPRVgdFZPpwNCapDznE50YqNpX92XILpJHO8ta3vu6MdlOBFUx9WDvpaOSQfaOnz8EQsb6swC50BXD4bDz9nOj9nsz6ubyX7q8ukDiXvIcTx1+I6CbjErXpIpMryYHx/ikj7eZe69ekz2Ve53npduS/4daT9dh6YfLqSc0WhfCLDcwA",
+        "color": "#c0aa82",
+        "caption": "White and blue embroidered kurti brightening up work.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "08-tree-leaves-couple.jpg",
+        "type": "image",
+        "src": "/media/scenes/01-how-it-began/08-tree-leaves-couple.webp",
+        "srcSmall": "/media/scenes/01-how-it-began/08-tree-leaves-couple-1200.webp",
+        "w": 2000,
+        "h": 1125,
+        "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdEfqi2O0ZsXzZRp22dyLAAPtoTQUbc6UhZV+fJ1F9yq+khvPGO/drWzupEEtCd0r8u3rRtZObaSNXi2sMoqhv1tLAfGT0UuaM2P7oyb2tAMwlX0ZeZJucit/72cqLF6fdfBXH5NniMQwwfTdOTiKmx0gOjw0J/zbtqPA9TNAFrZOmOsD3dPK/NZcPjTdRFxiJlhBZ4rAoVjn5ZPD4CGs0SwAA",
+        "color": "#9d8c5c",
+        "caption": "Under green leaves, both grinning into the lens.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.46
+        }
+      },
+      {
+        "file": "09-lavender-bedside.mp4",
+        "type": "video",
+        "src": "/media/scenes/01-how-it-began/09-lavender-bedside.mp4",
+        "srcSmall": "/media/scenes/01-how-it-began/09-lavender-bedside.mp4",
+        "w": 850,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZACdMoMxjBAj+hgLdZ0gr2/8Do9Q4AD+rrkV5tgUqPixL+yyA7jBbYrHI0hiyNqoHW2aX0nmExtfCFsobGLriS+eI/PSZXHIbJbj/enVtqd3JyW7xgKebpn5EIJ93fIRhhqGnihVdwzMu+yFvsPPnF6YmKyxn2vwAA==",
+        "color": "#a28a80",
+        "poster": "/media/scenes/01-how-it-began/09-lavender-bedside-poster-1200.webp",
+        "caption": "Soft lavender-shirt smile sent from home.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      }
+    ],
+    "02-first-impressions": [
+      {
+        "file": "01-evening-cardigan.mp4",
+        "type": "video",
+        "src": "/media/scenes/02-first-impressions/01-evening-cardigan.mp4",
+        "srcSmall": "/media/scenes/02-first-impressions/01-evening-cardigan.mp4",
+        "w": 850,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACw7B2gHuqZbPb5igZ62AD+z1/tu/BPMewWQ+fZlQgbPL91C1ZYl/a/1DKjb/g3C5H8V9sAWiGI/e3dM9ZMfKaxxf49wZdCpwOlhNXl8mgBvhKTuTTbCB+RzGvZ+RRAYR33aW5xVpXSe/a2qNjbQq8+3+P0UVwl576KmzG6uJ76PrM/ReAA",
+        "color": "#846350",
+        "poster": "/media/scenes/02-first-impressions/01-evening-cardigan-poster-1200.webp",
+        "caption": "Morning sunlight, your hair tied back in a ponytail as you turned to smile.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "02-starry-lights.mp4",
+        "type": "video",
+        "src": "/media/scenes/02-first-impressions/02-starry-lights.mp4",
+        "srcSmall": "/media/scenes/02-first-impressions/02-starry-lights.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAACwBgCdASoYACsAPu1ip06ppSMiMBVdUTAdiWIAuDAuU5FSclqY5JGGaKBVhq7WQT5R7kmfEyv0qUqhzEWIGAD+9CSnwwIhQNaRdn4A5SBUx2b2PbKVNfbwd1MD3+wm2OTsAL8L2dNW/w6005GFJLqdqcBmIZmpvyA+kdXGNckb3YUrXJvaItr1jTEGDtwUFSbLZcvo5dXxPLxZdfX+YhyAAHV7hdJoJ6F115HYais0DDFRi6xOj///xOQ9tnut8OAQ5f88GLt1I7xl/oyDi0JwmLqn0dfYyZlkWTUqZ6USad8QDRl8O7jeTy0jTHoccOYhs4AA",
+        "color": "#31233a",
+        "poster": "/media/scenes/02-first-impressions/02-starry-lights-poster-1200.webp",
+        "caption": "Lost in the glowing lights at the NMACC Superblue exhibit.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "03-yellow-cats-closeup.mp4",
+        "type": "video",
+        "src": "/media/scenes/02-first-impressions/03-yellow-cats-closeup.mp4",
+        "srcSmall": "/media/scenes/02-first-impressions/03-yellow-cats-closeup.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAADwBgCdASoYACsAPu1mrU2ppaSiKqwBMB2JbACsMoSGd95xWBQUtcswCbXYVaponQIET3/Ul2p1VLubhNPKLKZIAPlOsu9jOiGlHN369/dn2EwVcj3NcBB8lYSkXvroNH47+d+ZigofwuXo+CmfXxBBsvhgNX8SV7Bcxvv2gCpNq3ixeRK8F4Y6Z/fMNdkf/mg59FaTcyKRxHyvJihJrLc7v5ppZyF5TXJUPpCwqS6YDU900VFIRkazBqDB6NADjmA3CyRgvByij9v1h4gwaDMfQfQ/3zCDo93SmLMLBekV6im+kzkKJ3KFnlclY+89rHnHUu4sb3hSLRt4yBg4+xX2iVb6Pcr6eq6bY6XcSSQ8EmYi45GbV5dYv54J+l8jobai9b1BwMJQOG73zxM2WBfv5M7ddLMfgAA=",
+        "color": "#8a5f33",
+        "poster": "/media/scenes/02-first-impressions/03-yellow-cats-closeup-poster-1200.webp",
+        "caption": "Sunshine yellow sweatshirt with the two little cats.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "04-purple-kurti-scooter.mp4",
+        "type": "video",
+        "src": "/media/scenes/02-first-impressions/04-purple-kurti-scooter.mp4",
+        "srcSmall": "/media/scenes/02-first-impressions/04-purple-kurti-scooter.mp4",
+        "w": 850,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOmUABJly42giKOUeRNegAA/sE9V1BLfrFrW0H1zrJxYruLap5Ynn8WOoObQt3s7Ukx6GMKOE2QV+k60TqUPaAWzcuLEDE5KimoCkYqGRjejIbyc543hjXz3i5VxY/uQZ4vA9WZ6FuCMmA1JIEgAAA=",
+        "color": "#8c7a70",
+        "poster": "/media/scenes/02-first-impressions/04-purple-kurti-scooter-poster-1200.webp",
+        "caption": "Out in the night air in your lavender kurti, catching that quiet smile.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "05-striped-cafe-wood.jpg",
+        "type": "image",
+        "src": "/media/scenes/02-first-impressions/05-striped-cafe-wood.webp",
+        "srcSmall": "/media/scenes/02-first-impressions/05-striped-cafe-wood-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAAAwBwCdASoYACsAPu1sqlEppaOiqrgKATAdiWYAnTMEw8X8ADVH0E05WHDSerbJ2cwfGKzCxQGOKD4YyApl6+eDkAAA6b20cZtwxtMixuEHlI960siskrDnJnqCYXu5m2knr47GUSRF7dxPCwr3HmyMaA5enhisL51gPv7H7cVgKcQ1cbxV97xUl61Bdmz9ZrtKAkrhmvB0YbiE70Pbed2xY0nBUIB4Hf7yKYuRIyYuzpCInVJOHbP2eVt7q72rZI8pnvjSIQCTC0kfNNzF456hPFE20Me/HBiw2iYQVVhVceQVHM8QyOgOXhEc+u8Rj7mayNlqa5axiCOlxViTU/Vy2TVRfOa/aPksbhGcAtYij09/NULG0f6M1tf9TK5LCO94xK4ZgAA=",
+        "color": "#9f6a46",
+        "caption": "Striped shirt against the warm wooden cafe slats.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "06-happy-banner-table.jpg",
+        "type": "image",
+        "src": "/media/scenes/02-first-impressions/06-happy-banner-table.webp",
+        "srcSmall": "/media/scenes/02-first-impressions/06-happy-banner-table-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAABwBgCdASoYACsAPu1mqU8ppaOiKqwBMB2JZgCdMsGJSBHUVgugMTcXBf5aes4TxoOzLEYZYmB/txG6SwAA/XZ+8kYDIabOOpitOruRMg0p+vISoRpgF6mNmc6WcQUCtYh1JxcvGauyVatll6DVLBhx16lfXvU1oJsJAMdwDZ32AD3vwbKAymAHz/pnYZXcn5tFSHd9nRgwnaCcwjj04cRTdhXfksGUefQ5DMtuY8WxCujzqWn5S5lnMcujprtHRU8u8DqA6xgWrx9X4QYEDn37JoIB0W1pxQAsyb0DRzbm+kiiNniyLzRyjPonATD5L74bZGwLeSVK5k+ym6JI9fvkOq9IbDtekHK42Ag98ZlaXqgDJzBdp2yBS+OENWg/MHAAAA==",
+        "color": "#b6774c",
+        "caption": "Smiling across the cafe table right under the banner.",
+        "focus": {
+          "x": 0.52,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "07-book-plum-cardigan.jpg",
+        "type": "image",
+        "src": "/media/scenes/02-first-impressions/07-book-plum-cardigan.webp",
+        "srcSmall": "/media/scenes/02-first-impressions/07-book-plum-cardigan-1200.webp",
+        "w": 2000,
+        "h": 2667,
+        "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAADwBQCdASoYACAAPuVepk2pJSOiMAwBIByJZgCdMuI6A0otbHARms9W7XQARahLGPO2eJLue26EAAD33eFx9mN/6dqr1vlfPkMqKLpzdXI4oZZey0Z52i6Qhr92ZR879mM+v0L3tMAqT9WvoW7IiQE20vwhzA+Hdnd3DQ4z16LCrkBZQYEVCviSEouFJGHmSnAT1RqCzgGBk8EpKmoG9Zz6tATNifxyAtlTiKLHG7wtWhySVNa18UeIcRq+L8etC2PRNsLhShiByoJTlU1vDDX8tib4pfMIvAYRgpWkeiXNHsAA",
+        "color": "#a5866d",
+        "caption": "Looking up from your notebook in that plum cardigan.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "08-red-top-sunglasses.jpg",
+        "type": "image",
+        "src": "/media/scenes/02-first-impressions/08-red-top-sunglasses.webp",
+        "srcSmall": "/media/scenes/02-first-impressions/08-red-top-sunglasses-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAACQBgCdASoYACsAPu1op08ppiMiKqwBMB2JbACdLzMMvH4YCNF2ZTQD2qViNl/6W+3Xeb4NKMMd1+rvvM4AAP5q1gYfwH9kUYC0flZWSRreSh+IbnosjozH+2Z/MVQ6rNkoJokyELPGwXJ04bJKZpNy0T4b8EajNNXBXCPQShdyxEqq+xVtO/gQT7PP+F3sJzj/S/NWJenoMawAh0AF7fGqppAoSkWtlQikr9kSMPJwvGIqGLOi70gsYKnEvLucXTkltYHC3KEvgWtcgqB3s6nfucxTmTz0WkpjzEWzlmgS7j4EH9ETdOwVz7357xaCpm5KFc5J4/aemnhsRFv2OBDdjVejQ/VByJzLF0XTqEyaK4YRDiDJeCbeR5ftLawCKcBUrY+W/K3Z78aAMz6r7cmYPg5cGs/pm3BPXucBXeCAnx+iAAA=",
+        "color": "#bd5750",
+        "caption": "Red top and dark shades at the cafe.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "09-palm-trees-bandhani.jpg",
+        "type": "image",
+        "src": "/media/scenes/02-first-impressions/09-palm-trees-bandhani.webp",
+        "srcSmall": "/media/scenes/02-first-impressions/09-palm-trees-bandhani-1200.webp",
+        "w": 780,
+        "h": 1040,
+        "blur": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAABQBgCdASoYACAAPu1kqU2ppaOiMAgBMB2JYgCw8Agdqe5KZ13BLZ7Zj7c5IC7Xk5qqPmH6ZlxtGQigAAD60paGuldmahSyIJ2mU0OMkyqKFncOq9gsnX2O0bshPnSt1XQ4Z3VWkPCuVyRcP4TuHiLeznN8sFGHSr8dqe67S4na64+93F8lZbuaC6Kgtn31zoHiftqUXbKvCD7roBjJH2kt5TMOmYKTLTuqAjUwz0Cz4SUOxkzRot8D85EsgtsJMlfrJR04LY4BFyNrmgr1XskBVwwdyDKJUCbyaHTjEv+/Q4Ti9iwNvFZv0tcDp33wIP7snqvuIcD+aLFMDXSmQ7AnKgAAAA==",
+        "color": "#8e7e6c",
+        "caption": "Stepping onto that sunlit sidewalk with your sweetest festive glow.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      }
+    ],
+    "03-laughed-until-we-cried": [
+      {
+        "file": "01-auto-ride.mp4",
+        "type": "video",
+        "src": "/media/scenes/03-laughed-until-we-cried/01-auto-ride.mp4",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/01-auto-ride.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRnABAABXRUJQVlA4IGQBAABQBwCdASoYACsAPu1srE+ppiQiKrgMATAdiWwAgh2QEpVtT+PZleTQmTgZUTYqjoHHvLwcj1CB49JmYurrUU6crLIAAP72BxIVM95pH0JgbfqBmvq1ee9VEx9VE033erTFsD+FqUJ4v8f/h1KqxevN/ylmthr/gBe7Hjhvc8Dx0/TVgjdz1b6zrGQ+56cX+YpnhtYQxeMEvv95Xyox7GDtjmDKkyd0V/lrUGDGzdAxCC6kU0X09CBc0lsW2WqL94Gv+JbD9QZvXDTDybHinVzLQ+2HLm/mOKpBv+Peuaa/tHuMXG26lBN86HYzSaVDfzmjTF1HnkVDNE7BM/ldpaLfvPl94NC/O+UrLDUFY7faqz/IRtVr90w66dm5dwzTqT8Q3dJQXs1bQKej5q4S/ZeFTkNNxYLLwI0/GnqqgpEIYIwdlDt9whB5sn0xS9Pmqj8xguj1FLt8jwjfwykAltLPRwAAAA==",
+        "color": "#988c80",
+        "poster": "/media/scenes/03-laughed-until-we-cried/01-auto-ride-poster-1200.webp",
+        "caption": "Laughing through the wind in the back of an auto.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "02-street-laugh.mp4",
+        "type": "video",
+        "src": "/media/scenes/03-laughed-until-we-cried/02-street-laugh.mp4",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/02-street-laugh.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAAAwBwCdASoYACsAPu1srE+ppiQiKqoBMB2JQBdggUEWrJzUjqJVxhW9H9jRBTOKMvKjcZTzQahJNQ9a2dtlly2sTIAA/vN7fCm5zPop65fz6wD4qFYUHyH4jbUX5GUyE1lv8ENYTVcUnc6ORDtQTJcWalm3sN6phHVb4IH3cbFADL9HN5dwNvm1T8OxSWeNVXw3oU5w5YMFDLYft0xBrM1FpnD12epIIkfYXeSMlddsBjjq4/iYXTNt2WFXFl1EJw2CZxoKKfo1OHQ7hOp4AkwRejFus+TqmV40xAXUq+eEaQPucSpzTl9y5SvgxSiLFehu6pyHtzVgEwAA",
+        "color": "#7c7270",
+        "poster": "/media/scenes/03-laughed-until-we-cried/02-street-laugh-poster-1200.webp",
+        "caption": "Showing off your fresh haircut mid-walk.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "03-festive-kurtas.mp4",
+        "type": "video",
+        "src": "/media/scenes/03-laughed-until-we-cried/03-festive-kurtas.mp4",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/03-festive-kurtas.mp4",
+        "w": 478,
+        "h": 848,
+        "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4IEwBAABQCACdASoYACsAPu1wr1MppiQipWmZMB2JaAC+A4O8t9DQWetws94fE2Wm7oY9l7nuGWXRWdJoVcxDh3zc7KT1ZpOcSRCw2ix8foAA/vBwZlrx+UvHK81A/fb0jhsS72uxnGs1vVyN8my5bOAk6nA6TmlUSiT6hHTTQu72ggFNZ4pwHzwFWPHkqUF4AlcoqyEZ3xo7Z6XovANeRDH2Loaetva0vO6IjlaZzs5gtSrbwwQsSlLj8oCu8JWZamcunj5pViYLspBquqcPmxdD230C8T6elvk2XwrJLpN2vanEG1rddQcQ2MgmLzKcsZSCw7JC4iZmF9hB0/K1wZbAXUQIzlti0eCi8o2ZV2hVBERbxslnvdpO8ZasfoTSDZHzaQOiTW2uYepeHTeoJB4fKH8Olvle6R2mrS9lp++nhPWso0vN5IN40kzwaWMAAA==",
+        "color": "#a18272",
+        "poster": "/media/scenes/03-laughed-until-we-cried/03-festive-kurtas-poster-1200.webp",
+        "caption": "Adorable pout in maroon and lime while getting ready together.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "04-maroon-cheek-puffs.mp4",
+        "type": "video",
+        "src": "/media/scenes/03-laughed-until-we-cried/04-maroon-cheek-puffs.mp4",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/04-maroon-cheek-puffs.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBgCdASoYACsAPu1us1KppiSipWmZMB2JQBWGbFBpmR5aOetO5Jul95IeTv3CjlPLSCPnfKRPo53N/y8KAAD+5ymJHiJe0zB55ZWI3e7kHhWlmvtvgChknz24OkQVtQyRALQ1KAXOX0Pb4wZboLkDTFJ6QnU6w3eaKWNPpos+zuVkoihj0sQ4Sb70b18zCuW2FUUyoo/ZiVxEaxxt1J3XGhlZbJcA8+VHQRyPqwQlBBRvt2oq/Mp+SNrLkOXcEqizhYT86MdZj04XGqJfo3xrlGvlesRgaZNbxBvRVsnlMjnqEWjY679t1Z4AAA==",
+        "color": "#a88574",
+        "poster": "/media/scenes/03-laughed-until-we-cried/04-maroon-cheek-puffs-poster-1200.webp",
+        "caption": "Silently making goofy faces into the lens in maroon.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "05-pink-twins-filter.mp4",
+        "type": "video",
+        "src": "/media/scenes/03-laughed-until-we-cried/05-pink-twins-filter.mp4",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/05-pink-twins-filter.mp4",
+        "w": 1280,
+        "h": 720,
+        "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoR4GdCsgbpC8s7kwVCFxxcYAMs+X37uwJ5pYc2lbRNqvAd1KI6bzrc9Z01lvHW7pO8dubQZxiekp+JoP9kmEO5qvA3XNHhcrz4ewtu1B7ygW3YjNqULEzNXzDeLV0N3/UC9mxIeK8qD6x2mgcXTOMfOFm5wpcR9UXTKe2xTtT5rRdX60OHiwJNHYAA=",
+        "color": "#ae8b6f",
+        "poster": "/media/scenes/03-laughed-until-we-cried/05-pink-twins-filter-poster-1200.webp",
+        "caption": "Matching pink shirts and dark shades filter in the auto.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "06-banyan-tree-selfie.jpg",
+        "type": "image",
+        "src": "/media/scenes/03-laughed-until-we-cried/06-banyan-tree-selfie.webp",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/06-banyan-tree-selfie-1200.webp",
+        "w": 2000,
+        "h": 1500,
+        "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoYABIAPu1sqlEppaOiqAqpMB2JYgC294Dx/KsCJ+CgZ0Z7f5IAd9zDhAKF5x76YU4mrUQAAPq4rlMTpNLt7a7fRz2866IXtgWAEimgxgahOeTC/F62g7xVqwSm4kmfoq5Fsq8GtuG9nxRxLwxJU8koXcQc5dgz1BJmF2SYXLh+BiuxDAdpn+GRvb6adG7e2i030NIdxo7lDfFgz8v/UlVO4C5xXLuHwZ9pQKuHmASq1KD7aW5icOFkac+fmuK8KAVRQDVxDSfuObkVimwrh+rEoFzKJuw/TRfhdaDsSW0im6gA",
+        "color": "#8e825d",
+        "caption": "Smiling for the selfie while I climbed the banyan tree behind you.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.48
+        }
+      },
+      {
+        "file": "07-street-smile-little-girl.jpg",
+        "type": "image",
+        "src": "/media/scenes/03-laughed-until-we-cried/07-street-smile-little-girl.webp",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/07-street-smile-little-girl-1200.webp",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRpoBAABXRUJQVlA4II4BAADwCACdASoYACsAPu1urlGppiQipWsxMB2JbACdMoSB38U6TZgGvWHtlmVWunX4WUCjN3mSeyFWABDn3/JzCy7coN2oghvOJlwH9JskKl+9QAD+9TPDIlnTEhQq3RWHAzOZtZsfCT0uNcUZ84Nsp0A/oi753iiA+3Bpj58pYdf/CjhnnmdupV0Gh+yz5rebTTiZxXugZJnUTJRPq2ryQgo1PicKar/TkjIQ4b4UL1NQnNZb/ja2NBtBc8lleBFygkUskvn4EyMOuaTWAJatCn5mVlV777CYqAsLLlZuToDKSekfnxvX4AVRf4Mcr3S+9V5SkVrP/Pz/TxFKRIj18W+2h4TPH3eX4Ps7Y+0spp2YYP68QgZPeRA3ltjmVfpD5s+7/gw7QKnr0yApIKvRcDCFzNFCQq8spTHHrtUP6NrGyHbTgAjZ0ITzL1JwhFbcU6rLLESEXCPS264kBRwcTSKHlE0d+fLWLx5QHzMu/veWwDIhVTjtcYMhnE5hucv2LYgHgqIXJOqxS88tkGgAAA==",
+        "color": "#b28482",
+        "caption": "White kurta, red dupatta, and endless giggles with little Rihana.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "08-maroon-panda-wall.jpg",
+        "type": "image",
+        "src": "/media/scenes/03-laughed-until-we-cried/08-maroon-panda-wall.webp",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/08-maroon-panda-wall-1200.webp",
+        "w": 900,
+        "h": 1600,
+        "blur": "data:image/webp;base64,UklGRnoBAABXRUJQVlA4IG4BAADQBwCdASoYACsAPu1urlIppiQipWsxMB2JbACdMsJD4Nk5gaYBu/9fXUKoxhKdTqQnz2IZD3Y6p3jZnQn/B8lpeeHtGZqWYAD+ymGmZ03IDAxCFu9lrLuZYiindLEkQCmKBxp+klyLlO/dylj5jJ1Wbge13uczfZj93pVO+kjLDXC2nY0x4iEa2LnwiH2yKxW0DC9hVWUldughK2IqHTW9++HD7AN/Rxsp4nbp/1I+numJkkPc1SRuulWQSVDVd+NOgegJdpczcqDvAFB11pmLYRQEzu47vYGAkGRbfCpubP3XMc51zP11+RmFkzs6A984Q1MDf7nvjTBjEOXl9D0WoSiVv9VVCSb2oDR+B7I7hHlokvTXedWO4coCkYLx2u25JgIrD4lhf9GGxV36GIQx6dc2W+myGfX7gdnXriWiJbLpzM2poDx+rGn2+YleoarPcK+b1QZ8/+pxiElIhsMSE9B5TPlw/fwZhqnAAAA=",
+        "color": "#9e9c7e",
+        "caption": "Both hands framing that brightest smile at work.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "09-butterflies-purple-kurti.jpg",
+        "type": "image",
+        "src": "/media/scenes/03-laughed-until-we-cried/09-butterflies-purple-kurti.webp",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/09-butterflies-purple-kurti-1200.webp",
+        "w": 2000,
+        "h": 1125,
+        "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoR3ACIK7pX00+g6C5Y2AhYAAP7D+KhqGZuvT5+LHjQWHG64a6J4XfrPMbEAgwpwH3tlm0u6Frj9tukk7NU0psyKo6sW9L1Ju/VKHzQnQJs87Rz96D/Sl9UdWDKL3JIwtMJH10gPAYh8pPLpwQ2tnBdJPVn/HknEZNG7Gki4qb4rm1mJv9jI3kgA",
+        "color": "#a48777",
+        "caption": "Playful Snapchat filter and your brightest smile.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.44
+        }
+      },
+      {
+        "file": "10-butterflies-red-peace.jpg",
+        "type": "image",
+        "src": "/media/scenes/03-laughed-until-we-cried/10-butterflies-red-peace.webp",
+        "srcSmall": "/media/scenes/03-laughed-until-we-cried/10-butterflies-red-peace-1200.webp",
+        "w": 2000,
+        "h": 1125,
+        "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoACOy1eV1ROCUoIFDGgAM2QkoXHAHYbhQHozwwjBEx/oq4ykWOTYMDASHRoUnsRRk+SwJ+krUC0UkntnEvjVqLovSZPhwTNflHWlKoyeG+qvLyXWNe4fLhOVd3512fV6mBvpOPDRHUM1T83IpNiodnsAAA=",
+        "color": "#9b6050",
+        "caption": "Peace sign, red dupatta, and a cute Snapchat filter.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.44
+        }
+      }
+    ],
+    "04-the-little-things": [],
+    "05-our-place": [
+      {
+        "file": "01-sea-night.mp4",
+        "type": "video",
+        "src": "/media/scenes/05-our-place/01-sea-night.mp4",
+        "srcSmall": "/media/scenes/05-our-place/01-sea-night.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBQCdASoYACsAPu1orE+ppaQmqrgMATAdiWgArDLwfsiooz7pV+RKMDsXYxl2L8cg1/F++Wf80AD+76ev0hz6KD++YItkvagzGTrg4GGWny0uy1CH2xBQfDDLXiLxJW2o/MqToRq/7WzhFWMc4HHaBrNRoJGKa3NJFdxGy8pmC5RbkY6wnmj4nPVOSP8qL3BgPehfQgpiMrzRKuTQxmbAzv3mxi807G3W8nLYyKdrEG52OztgLIWeLe45fPkvIxIAAA==",
+        "color": "#61666b",
+        "poster": "/media/scenes/05-our-place/01-sea-night-poster-1200.webp",
+        "caption": "Late evening by the water, listening to the waves.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "02-auto-holding-hands.mp4",
+        "type": "video",
+        "src": "/media/scenes/05-our-place/02-auto-holding-hands.mp4",
+        "srcSmall": "/media/scenes/05-our-place/02-auto-holding-hands.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRpoBAABXRUJQVlA4II4BAABwCACdASoYACsAPu1oqlGppaOiqrgKATAdiWwArDlBU75QlMAb5lilTxwksZ4P87/alNictccjwxuGGPRW+PclMsEWwhzX8s3KYa2AAP6RP+oIaPG261oghkC119ov4WvdW9UFnLZIkSyS4QGhVQ8KKsEf+XxWKjv5AX7sB/ZCkv5q/Pn++D1IA2tLhGbjdAx6qBRtXrLBv5B/GJAr/Su4eAqmzSViBmuf32d1f3R7E2uj3ME+Yt8Ys4GziBBGRXCelVadmsADfLmXooBHrYOCBaaCHTEorDA9HK0QemWS47gAJmANDp6xfDJMAkVhcT3O632jIeEoSJI0kq1AdOhu7bwNSDqAJ5Zaz5AtXgH3UgX1bLNEDFqRdSPb04tkjfTm+nFeRyQsRVwpV+c5Qjb/VHpxy0gQ78CBz3F0VAFfMV0PrUdxTt17mmZYEg8r8/fSOERdtJutnD4BF3T9JlTg3HGj7XKa3I9jQYah+VoafP6bvEIF9vD+rJ4f4EZTHhoX6dwgb1mZ5C3/PQAAAA==",
+        "color": "#856260",
+        "poster": "/media/scenes/05-our-place/02-auto-holding-hands-poster-1200.webp",
+        "caption": "Sitting beside you in the auto, hands never quite apart.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "03-dusk-walk-together.mp4",
+        "type": "video",
+        "src": "/media/scenes/05-our-place/03-dusk-walk-together.mp4",
+        "srcSmall": "/media/scenes/05-our-place/03-dusk-walk-together.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgA3VyVyOwcxd60sYrgAD+t7LgL4dzuIvBTQRG8mIP6Xn+GZYo9h2ckSk4inet8jjetJX1xKbU6rmGoepHT7Xw9qhauSAYL0z30RWE8uuc/se1+9JkQyGZFa7DvK1P6k/JDSU8AH64ZICf6gEPGBI+uch4gAAAAA==",
+        "color": "#766560",
+        "poster": "/media/scenes/05-our-place/03-dusk-walk-together-poster-1200.webp",
+        "caption": "Walking down the street together as dusk settled in.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "04-auto-leopard-ride.mp4",
+        "type": "video",
+        "src": "/media/scenes/05-our-place/04-auto-leopard-ride.mp4",
+        "srcSmall": "/media/scenes/05-our-place/04-auto-leopard-ride.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCdMoMh4BoBzO8a7N9aYBk3lpAA778k8YMyCA9RrVbAoFYq3oR0YPCm3fW5JS/YWY0nIcwj1ia3mD4gsyBUMxabwwkOhNVVaxUSuc4kNRBfBxCMeTsv8z/kf7a4npC/Uw0TiWNktRIcg4fJFkbZE+g0+8eDtXuvcQgWhcok4ZlYd/ghO1QVc5EIeIq1ogA=",
+        "color": "#927760",
+        "poster": "/media/scenes/05-our-place/04-auto-leopard-ride-poster-1200.webp",
+        "caption": "Silly filter selfies through every auto ride.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "05-bike-ride-smile.mp4",
+        "type": "video",
+        "src": "/media/scenes/05-our-place/05-bike-ride-smile.mp4",
+        "srcSmall": "/media/scenes/05-our-place/05-bike-ride-smile.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAABQBwCdASoYACsAPu1qrVEppaQipWzJMB2JQBihYwzl2pZvwbdyS7TRgm//ECM7Ps6qatFZCQGkdyHatYHgnG78uO2AAP7uYKJrrMoO7ihxoqDpqHyFhtLkJnmrpnNoyuHGm8WZeWdLUP9+py5hVam4GVb39JzORhC0MWtkZZx4IlZumigBRXrv4C0qwmtznyF5Q44fPuuQ1B4+M51R8vTKSp56RiHg/5Whn68kmLnGzP6+/NB8Urj7ex4ah9OaBGGLLbU4jiOa5jev35MVFZRUx4wl/C6vGgqs+iifwTQ/J/A05DsnF46C5Mp6FQKASZy9QQCuZyvWHDV1xOulD9S8WCUtXLFsdZFbKEhVzbR1Qb9cT1a6v3jg4+Gr85DE5JBSSQBk5g+UaF5MNvgdFZEgkllXO8AAAAA=",
+        "color": "#aa978e",
+        "poster": "/media/scenes/05-our-place/05-bike-ride-smile-poster-1200.webp",
+        "caption": "Checking back in the scooter mirror just to catch your smile.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "06-steps-plaid-selfie.jpg",
+        "type": "image",
+        "src": "/media/scenes/05-our-place/06-steps-plaid-selfie.webp",
+        "srcSmall": "/media/scenes/05-our-place/06-steps-plaid-selfie-1200.webp",
+        "w": 2000,
+        "h": 1125,
+        "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwAdBYbLwxr5dl9gAA/tChRBBvEssGOINm9sn42kLqMeT0s0gkMLFAQjj6cW6m1k3rH81mqGmpBQ0FJMYFKSuxHRIsghWyvRwhZgRCDnkgofm1WIyO/hBUOyk7Xv2ihJIi+4W3zrQqdStWfC6IY3S87er8Vl/C530Sv1uELZWtc/UGxrWL+taZTlVqJKYvDIO2qSzhSavdAkF2B2AAAA==",
+        "color": "#98705b",
+        "caption": "Sitting together at Bandstand in plaid and white.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      {
+        "file": "07-coastal-pink-cap.jpg",
+        "type": "image",
+        "src": "/media/scenes/05-our-place/07-coastal-pink-cap.webp",
+        "srcSmall": "/media/scenes/05-our-place/07-coastal-pink-cap-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAADQBgCdASoYACsAPu1srFEppaQipWzJMB2JQBOmYAaqA28TZ1fze5cei2f/odpkaruJOLYVP08MI1WT8gn5NaAA/usYdZFF1/qFTTBTIJidtoXbEu8d6y+KHfheoOmyHaIyihp1gYL93P/H88m9J1YDFOEx44cOD3sYNB65LyDbR1hhLpWqfz23swhgWy/lpMarYh+iA7CEx0U/dnbmnQGT21DmuBqhoo2mf8QzFyqnlEj/nO+Sfc3r27ok2L+5s1rqnNAnN8dNGPOteV0+7IX0rYnZpmRYIzYkQFYjdgm2Ho2E3AFAtfxHD1392d2DpTJis6O7HrPkAA==",
+        "color": "#a6a6a4",
+        "caption": "Pink cap and sea breeze along the promenade.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "08-sea-link-hills.jpg",
+        "type": "image",
+        "src": "/media/scenes/05-our-place/08-sea-link-hills.webp",
+        "srcSmall": "/media/scenes/05-our-place/08-sea-link-hills-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAADQBgCdASoYACsAPuVaqU2pJSQiMBqtUSAciWYAnTL7iSQ/asH1aZa81o9FArNJfSGX4+WVFlbPdDXLlS9wyIAA/tPK9ENhv/l0QTUwTLpaCAZC3TF4zyFGp05cBRDX8deHS0eYDEGhIchE6Oh8NG1OgZNiQ2tfnjj0P8iFIq8eyV5qN0BDLTCNPqhFOVqY9q8BIXA+UGeBcmL8Ae08goMVRH/+PcwDhjYayLDkrLdFQlFBB+dJlLjOZCqGv7RO2TPk+neFmzC6eAdAtNG54daXWsPDdhzu4sXJGAAA",
+        "color": "#91987f",
+        "caption": "Green hills below and the sea link stretched across the bay.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.48
+        }
+      },
+      {
+        "file": "09-night-balcony-flash.jpg",
+        "type": "image",
+        "src": "/media/scenes/05-our-place/09-night-balcony-flash.webp",
+        "srcSmall": "/media/scenes/05-our-place/09-night-balcony-flash-1200.webp",
+        "w": 1179,
+        "h": 2096,
+        "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBgCdASoYACsAPu1srlIppaQiqrgIATAdiWIAyrRc2t7F1YybX4nuE0xpLUTN67nMwbFp1NGOMiyA7mQA/vtmP2d7UAt6diz1buQLjyFkiZ75ejs7rBXvJDmiPmDE7Ks2dNKxNb95LE047xh1GBmucrp0dxNjpCaZL2RT8ctjyzdXrc1mOowhjpt5sxFyKMuPdDJLqxfWt4nK99n+z0Ga8UGdYHlXw65xBnAjKpm6UBgzBPfY2tyK+JpSDxyqwIt2CfwLh8KoYnyrefocot9ETWJ98xmvuwRxlWAybWbNSNm76N6AAA==",
+        "color": "#53493d",
+        "caption": "At the mall with the filter on — white shirt and cherry skirt.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    ],
+    "07-golden-hour": [],
+    "08-in-every-light": [
+      {
+        "file": "01-glowing-pods.mp4",
+        "type": "video",
+        "src": "/media/scenes/08-in-every-light/01-glowing-pods.mp4",
+        "srcSmall": "/media/scenes/08-in-every-light/01-glowing-pods.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAQBwCdASoYACsAPu1eqE8ppKOiMBVdUTAdiWYArk9Qx6PGXIz5aKVkmnv6oNBwmdUr+vhytXGJ4FCy7eRUwdPAAAD+7qPCRZFgaRU6tCrI0xgxL6yDpNzB9dvSk6dHGj7EzAIUgugEqA/NVBk6a3/FzgFo+MoqjIdUUrvsVDOzQwOyxswK59JyPeEXvgHqcoJhaoOxU/Dm7AGk8NHW2pK7U+4i4vwsbYaIDFihLaUJ/kULsxYdXSpN7Xdz+cZhJnBhpfplZdq7TTU6ZzyFT+spmCwb5z3r+7iyowZmBtvaLzQD40V1x8dRuAKhzzAA",
+        "color": "#350b32",
+        "poster": "/media/scenes/08-in-every-light/01-glowing-pods-poster-1200.webp",
+        "caption": "Inside the glowing violet lights at the NMACC art show.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "02-white-kurti-bangle.mp4",
+        "type": "video",
+        "src": "/media/scenes/08-in-every-light/02-white-kurti-bangle.mp4",
+        "srcSmall": "/media/scenes/08-in-every-light/02-white-kurti-bangle.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAACwBwCdASoYACsAPu1irFAppSQiqrgMATAdiWYAsQ0HYNUYZX7xoFtQckI59MRlaQHvhVUKtb92SGdZBcAO3Gv01V/ij+EAAP7D3xoQyMKZaSsj2WhU88X0J6F7uUvXfshBVR2CR9EW32HdlPsHgZU90Yp0Cfi6Latk57WvoBN6U6eun6F0mILkmHNrBlxDq9Ka/jwQiefHvlrrMg4owPx4cgkDRjgGpVYvmzKKgMPRo+4Db2kfe8RAznOpXv21yaoEpftB8eBpnv6w/X8IPQLijBvms5Au5kxBQmCcDZBLz6GKLq5sDI7s5Lo7OMxbA09/vwyIl9OP/HNH4crc334nzpsxhVvA3CSPc0BvnnbJg5o7Ropyyz7s2LPhg02CTqbfvkZnVgeeWm/dmHsAAA==",
+        "color": "#705a54",
+        "poster": "/media/scenes/08-in-every-light/02-white-kurti-bangle-poster-1200.webp",
+        "caption": "Showing off your blue bangle under bright street ribbons.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "03-mehndi-hands.mp4",
+        "type": "video",
+        "src": "/media/scenes/08-in-every-light/03-mehndi-hands.mp4",
+        "srcSmall": "/media/scenes/08-in-every-light/03-mehndi-hands.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAADQBgCdASoYACsAPuVapU2pJSOiNVgMASAciUAWo3MIQAKyoE77jw1349JXAvLvBRkRuv0EsHjyfKYBpzo8loAA/IwyCEkhgUPKfjZp1l45lAhbvQWJZw4YG5hbk+fP1kshDaZ8rg9KTYLmJSl9G/Z9IqQMwWW/qgrov2FgYOyj17o7oqYwgRJy8ofqmr2ZbqUE1HIw5jGRMaH/vX21Kp2TuuRVZOzgUY2R1RnwcSQguapoz+LhM8pU8HUaKIXCgEQqf7FiUhWM9IH+NR6wnwHRGcPpqBtlhUaeBgKbdfhtuACCgDaW+kXdL1fvW6GUFxB52c+nLBvxQAAA",
+        "color": "#8a755a",
+        "poster": "/media/scenes/08-in-every-light/03-mehndi-hands-poster-1200.webp",
+        "caption": "Fresh henna patterns resting quietly in your palms.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      {
+        "file": "04-night-market-wave.mp4",
+        "type": "video",
+        "src": "/media/scenes/08-in-every-light/04-night-market-wave.mp4",
+        "srcSmall": "/media/scenes/08-in-every-light/04-night-market-wave.mp4",
+        "w": 848,
+        "h": 478,
+        "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUGUgAuQ4dTaROLI4AAD+8eBm5tiaACYbyijk4ueSspoBsjeKpdyrVhlcC+VyK+B6vlcxGnqyYfJigPcUPlpui6mZC7x9en1/wZ/UiJjQAoH5h0WnJN3OunWs3oC8Z5BhAPefVXQyY3mJkPPRxQIgPZX14wLsU0P3Zr4T/TtaAGOCylZdjn6CYAAA",
+        "color": "#a59a92",
+        "poster": "/media/scenes/08-in-every-light/04-night-market-wave-poster-1200.webp",
+        "caption": "Turning back to smile through the lively night market.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "05-under-giant-tree.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/05-under-giant-tree.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/05-under-giant-tree-1200.webp",
+        "w": 2000,
+        "h": 2667,
+        "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBQCdASoYACAAPu1oqU+ppaOiKA1RMB2JYgC94f/gdo+EQ3hKChnUJEN01gkcOGbtpvSeJBAA/vcdKUsT1hUie9bXxT+bGnDv0v4iqDATwJNwi710S5BcgQ3Cp1s6kZvMtzXgCosJo+862NntFkUTev8RszUdWy/YDEaBTVMKNLFwNVwhr2RVe5AzjdXFL8kHCeYHLoGDI3o9EF5xhDYuYd7nyyYpIusQEwHbgMx9bbnIGku0X12LodMdmnxQKOvQU/CdzIpl++Lp0V2qbOG99mzzT/dNQhYW0AZrcB4oYAAA",
+        "color": "#959c7e",
+        "caption": "Quiet shade beneath a giant tree by the stone wall.",
+        "focus": {
+          "x": 0.62,
+          "y": 0.58
+        }
+      },
+      {
+        "file": "06-woods-stone-path.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/06-woods-stone-path.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/06-woods-stone-path-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4IDoBAABQBwCdASoYACsAPu1oqFAppaOiqqoBMB2JZAC2zvJ1plIeQaEYtNURtkKAmkTv2tuetj6BTMoJyitgUeSLH4Pyc1QAAMqtdMDoyM4+GWkxc0YawsMImVIFH+sI2tOgAiqLd0O44+v3AEDqof4r+VVy7EZBuKVx12L0UyJs2Y0ioDFcx0WXFWtcJtwig1CXZ+1Zmb6NLgXV6p43z/r1imVw5d4Vis6X8YxATTvVQk3tPC2yGqqsRbKAjMF2bQn1BWpFwK/Aoq4/ykuaajxl707UZBqpG4HcZqn3eWSYzHrJA7vzb+9uGN9ZNjRknc7I1WZDpiBSf1ldrmUWvDRv3tMXWpyr1cMRaYRa6jeLTgeNG5TYkotmPtAQKBAXRseR5awNzmAY1l20WIIR55s/pK1xTqeB9K0ideAAAA==",
+        "color": "#8c853f",
+        "caption": "Pausing along the mossy stone trail in the woods.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.46
+        }
+      },
+      {
+        "file": "07-tree-branch-bag.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/07-tree-branch-bag.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/07-tree-branch-bag-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAACwBgCdASoYACsAPu1qq1CppaOiqqgBMB2JYgC90zQLqATmGdF6YggGajNo7GTzaIFxH251oFanjm0c+S2TAADukoaURVBGDIEHnOwx9dlRTEXyXCn6NjL12kO4bD/mGE9aGWrflPbJVjE4KP/m3lgzyU31KArvAFmARWPju/JoxwJBBiKB+9e9lSSbt9+floi2oP2k8zAgg1Zyxp2ttTHb6fAYDGERTdsMFv7QCGnznXemb1wgZX/THBsxYLRM5wetbQo0Y75OCRDf1AApv0kWKqP1uSWczet02OOVFTtgXBKfsI5H8oUjflgHCd0R73Ax8i7lvMG3A2QHxYse33thnLZo8YWtGoIo63erklHC9UlztcdaFkIwJME2ZTChTCTEQNqQcA/dva90XHVB8bB1UxLlBemdY8e1wAAA",
+        "color": "#787441",
+        "caption": "Perched on a forest branch with the maroon crochet bag.",
+        "focus": {
+          "x": 0.48,
+          "y": 0.46
+        }
+      },
+      {
+        "file": "08-cherry-canvas-art.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/08-cherry-canvas-art.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/08-cherry-canvas-art-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAAAQCACdASoYACsAPu1mq1CppSOiqrgMATAdiWgAsR88d/2JLWX0Je+SH07Za/cJKC6ykK7JTTfdzuwepK6varRaNrnsDe5xeN1QAP7U/jMIj9hx4V+vKSnOvaEop1pqXtbImcDOzvpwMGTEhMhzAs+jo/G3aJyuzBbDUCAkofxcq6UXj5tjnluXfFjoMUbPAFvgfZ23bJc4GLdxaGtQJ0tQ7vL/GJPchJiCb6F4Q4p1x5dlj8rCvuUo0l3dvaPom4e3f6X7GuyPsetoaoqNQCd44LhTzZsSzzg4s/k5LVcK8E861OSjbfVqO7qsty4LAV8N3kVTmG0v1dfp2FZrZ1dJug2F3J3/WM9eAdrSZjevd0DI8KQs0DIA8xBwKz8MmH2L5dmQfPYfrvspq7hfvPOWwsSHkmK9pg5EOz4BPQwWrNoczgOQaSj9SvTi3Whk9eLde/V8tg4WXbsUl2nAlvWGp0zUZMNXuP6h8oQhQUth0q+AAAA=",
+        "color": "#99806c",
+        "caption": "Holding up the cherry canvas you painted, matching your cherry shirt.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "09-diner-cherry-skirt.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/09-diner-cherry-skirt.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/09-diner-cherry-skirt-1200.webp",
+        "w": 2000,
+        "h": 2667,
+        "blur": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAABwBgCdASoYACAAPu1qr1CppaQiqAqpMB2JbACdMoR11vM5OF2wMB/Be2DIBw5Li6UDg2zUrGHYSztTzoAA/rI+hN/oEXGcHbQVFGZDJFYsOrKvi5mmZTOSjLfuv0A+Pk8KG4hWDLJPNXEPEyMYaMdxEYRzj7X8gvr/j71RspinCENv26DuKyzhqGgWL6L9MsLu+9AAcnDfyN6U7bIzsC37zxanWR5i1ILfsm+rEzI92tikjzUBuXQcsf77cvayLA4aIp28GyUBSTKvfLLl5oCnT9/MNVgkyDDhYEyzDKrXMQkuhAI6Bf5iVgFVblDFpl/Blv/yflftdJnFllu/re5+CdCT5WgUPYe2nalzFPU/EYvEkv6ok41IVBxnEXPw+BLQAA==",
+        "color": "#cba67d",
+        "caption": "Red top and cherry skirt on a favorite day out.",
+        "focus": {
+          "x": 0.52,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "10-ocean-shore-hug.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/10-ocean-shore-hug.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/10-ocean-shore-hug-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBQCdASoYACsAPu1qrlIppaQiqrgIATAdiWQ8hRzBNu4AAsoZRdGxN63mvRbtS1IlI8i1TwuIAPhX9Lxn/qFPoCf/LP98k62Yxs/+Ur2uZAFxZzg5Sw0NRL1BZvGPv7aECl2SYaSJPQxHNLNx/uqFBT0/n0An8rO6LRZKyJC6yKojLky7ezwuOJc4ovCsiD+/B8oJBlrlcR4Pi6mrVW7hr7I5+Lz5zsOz1Ts5zfOFWbuq4lSCzZTB+gGYWPgi3aAAAA==",
+        "color": "#6084a0",
+        "caption": "Barefoot along the beach under a clear blue sky.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      {
+        "file": "11-pods-lavender-glow.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/11-pods-lavender-glow.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/11-pods-lavender-glow-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRmIBAABXRUJQVlA4IFYBAACwBwCdASoYACsAPu1qp1AppiMiqqoBMB2JZADGr4DnArnUIZvhK9uNrqXSEM9kQEA9cDksvlvAp+GeD4T+MSEbmRTmLSWAAP7yo8TX8NruUSbbVyQZ9pZ4r+85AwvuU8WwC4N8XIn4MQ7wwfxonFS9yvGwdqrC639pov2kW5PKch2xFVROBeqWRwjt2u1rI8uTwEFvdX35oVfnv2NtyU3MWusKyYzMtEqvrr1qnV8awyCNNjH/cFTKeJ5AItyMdsAGMhy4XXhtdpgA42GnBItMkmX2HBMnVGQl+XZMWrXTgUtTB07Is+faCmGv8KTivRuVi3oP5rLqFNBiRFLLIYzXwEQFdpaMYZtAfS/zpG2IvpHNousXz7dYIhWQF9jO8jrkX3ZfJwk5ZltCTgeWh2LuWv/Ze59D8JjDAMiswSPx9WLD6NiMqV2KWAdlbTJsVLY81IDGQAA=",
+        "color": "#43405c",
+        "caption": "Surrounded by blue and lavender glow at the NMACC art show.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "12-pods-magenta-glow.jpg",
+        "type": "image",
+        "src": "/media/scenes/08-in-every-light/12-pods-magenta-glow.webp",
+        "srcSmall": "/media/scenes/08-in-every-light/12-pods-magenta-glow-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAABwBwCdASoYACsAPu1kp02ppaOiMBqqqTAdiWZMAFRd1w3tqZ6J1O8jSMYJ1JcWgz8a7BtXHL4H39WiYooovsISNkmaAAD+8EDAZymvBIusOXoawuTpu4gDRb95U0V5u73qsa/4bbhdenFS9oA0U/4xlsQCbo8MIzRLG9WiHXDUecAIZm//I7BylDP/Dwyrga3F8EFuGTOnH0iWUdl/SWxg5io7nU8cnnCt53hfKfA4Inp0o5d7nJAkiEl3wEBsdFqv9A622A7UboIYLwtuVQJBOoY7Msp8e/ZAsErJMInsnTcUQjx3PdGUN2bFg0i4BrVfscnz62OiuUQOtqY/kL4kYSrA5RxuyVOSAAAA",
+        "color": "#5a0d1f",
+        "caption": "Radiant smile inside the magenta lights at the NMACC art show.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      }
+    ],
+    "09-still-falling": [
+      {
+        "file": "01-cyan-smile.mp4",
+        "type": "video",
+        "src": "/media/scenes/09-still-falling/01-cyan-smile.mp4",
+        "srcSmall": "/media/scenes/09-still-falling/01-cyan-smile.mp4",
+        "w": 720,
+        "h": 1280,
+        "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBgCdASoYACsAPu1erE2ppKSiMBqqqTAdiWNMAFCPDRi4aJ6/Av4/L+3BU/FsfIx9n0e24uIeSDeJ9tQA/vBvC8k3GQmtlLIqc9M4fNudPKeKlJz5lkz5H+jlyPc6upRw+vDrWRTD0gtTtONrWm20CDpaW/5Gec37NMAJr7uGrvPH89yBtzeb95X/Y9e+QhYjcpxtZbcF3j2+FVydCecpDTL58bXr3CbK94mk+UTARc9IYHO5JLEdizaKN4Pj0DAk1TxSyrSIheNCQxMAAA==",
+        "color": "#32102d",
+        "poster": "/media/scenes/09-still-falling/01-cyan-smile-poster-1200.webp",
+        "caption": "Turning into deep blue light at the NMACC art show.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.4
+        }
+      },
+      {
+        "file": "02-eyes-bindi-closeup.mp4",
+        "type": "video",
+        "src": "/media/scenes/09-still-falling/02-eyes-bindi-closeup.mp4",
+        "srcSmall": "/media/scenes/09-still-falling/02-eyes-bindi-closeup.mp4",
+        "w": 1280,
+        "h": 720,
+        "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JbACdMoRwAB4N11mE/BPsuBWdcAD2vwAP3Z2xtCYIdh+G1pdAkIf5Q8H93norUk5hDuKWTAO4eVGboqEXq9QkJZP3/bs1eA96Olo7c/T+VrDIGCTw8Xvkis5i9uA75f+BysKDh6nv74SwYgItvGkAAAA=",
+        "color": "#b28467",
+        "poster": "/media/scenes/09-still-falling/02-eyes-bindi-closeup-poster-1200.webp",
+        "caption": "Those dark kohl eyes up close — the kind I get lost in every time.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      {
+        "file": "03-lavender-half-heart.mp4",
+        "type": "video",
+        "src": "/media/scenes/09-still-falling/03-lavender-half-heart.mp4",
+        "srcSmall": "/media/scenes/09-still-falling/03-lavender-half-heart.mp4",
+        "w": 478,
+        "h": 850,
+        "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAwBgCdASoYACsAPu1qrE8ppiQjKrgMATAdiUAVhmq5Vmmjd10SXtZ171G9ejQmwNoYPOpDnH5V/HcAANxNxaF4NpcVOQgybugxf6qMEw1QNzHsaWvs9/yo76CH/oe3e0ZfGa3a19Bwfp00wP5sxKujTArnvvjLPtwK7NN+5JGcCvyF+u72fDu9YrxhLyMm2usITJaj/gCDD/0CU4T13AMzFmcAbGoOv08Y5cg5wsGSVUrxl/6H2hD59EQ/hkE054qW26iI2wUTqSElA4xRRm1NosAAAA==",
+        "color": "#867772",
+        "poster": "/media/scenes/09-still-falling/03-lavender-half-heart-poster-1200.webp",
+        "caption": "Half a heart held up toward the camera, smiling softly.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.42
+        }
+      },
+      {
+        "file": "04-sage-pink-classroom.jpg",
+        "type": "image",
+        "src": "/media/scenes/09-still-falling/04-sage-pink-classroom.webp",
+        "srcSmall": "/media/scenes/09-still-falling/04-sage-pink-classroom-1200.webp",
+        "w": 1080,
+        "h": 1920,
+        "blur": "data:image/webp;base64,UklGRj4BAABXRUJQVlA4IDIBAADwBgCdASoYACsAPu1mqE2ppaOiKq35MB2JbACdMyrD2F4osAk09iZR5IGPhg38kxWvJ2HopN1kn9ftn6Bm6FAAAP7hIDeSpdBAvwunPmb4jzw719JsWVI33Ngl8Tsj6YaPLw1/bcSw8xuVbWsSIcyGRPXtsAjLK+NjT1ao9HmmqZ6M/KBn9YPdd8jN+CN1hjZL01V7oi3wJgQ/gymRCHY4F+FVM1TkXKC2HsYlsQDWApY7lS1VXpWPagwbl09meJOToz0/d5oHvO1DawNuP/H/P1h5odKRA41NOsb4Ehxgt8yHtd1buUlC5qMT8DL21WAhUWhXrwauPuvX8ZcxCT9a/vO1GA2spyONA86s6ODXgVfJVg0bQFKFfR6opxz2o9SjxUQ7TcOv+n9f/i2BHT/3gAA=",
+        "color": "#b2ac8d",
+        "caption": "Sage green suit, pink ombre dupatta, and golden smiles.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      {
+        "file": "05-bandhani-bindi-smile.jpg",
+        "type": "image",
+        "src": "/media/scenes/09-still-falling/05-bandhani-bindi-smile.webp",
+        "srcSmall": "/media/scenes/09-still-falling/05-bandhani-bindi-smile-1200.webp",
+        "w": 1600,
+        "h": 900,
+        "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoAlvRC6lb09U8up1mnfZAD+wEbxgBR7RGQh6sDEP1eruziqvlngHzpO4QhlmykKK4BRFII2YoGvD6R8ysRjLWMwuL/SI6A/43Sjxj37C6+u5wE2uZEVyATSvfJYjbl2F3SnyZwytL065ZwC4bp3l9MAAAA=",
+        "color": "#615a4a",
+        "caption": "Silver choker, bandhani dupatta, and your brightest smile.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      {
+        "file": "06-mehndi-chin-gaze.jpg",
+        "type": "image",
+        "src": "/media/scenes/09-still-falling/06-mehndi-chin-gaze.webp",
+        "srcSmall": "/media/scenes/09-still-falling/06-mehndi-chin-gaze-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAAAwBwCdASoYACsAPu1qq1AppiOipW5hMB2JZACxH8LAa8P3s5O2TSMSwK3uGUzzfLdZWrxpp4i5S9A+t1bWyPDvT8AA/tNgU0zicv0thSVqwCJzTKLFLbY20ABNLO9V2tabacKzW3J5wLrJ3WDG3RIklcOZ2CpaT77XbmnB/6UnYGXiYP68D6vJ5wPZIY17/c57ePUQKujytlKgGplmxQtyMy+R9jqZUgVVEmgKzt2eVlzfbWX3UQVdzupzjH7WPv/tTNSAP13OubOxda5W4nPSnEyYClLZlJ9VoHQamlm+AZrj1TLnWN/lN7rWF69H4SQeIz09nNMA196x0ALaEB3QMV4Jq2LXGu2AwKQnIy3xBr7pKIA+xRXBibkA8ULny5fATDtQswZyLz3wbDdLqr78VS3vflRX+8mPYw3RX+3d6y8AAAA=",
+        "color": "#b68d70",
+        "caption": "White lace, pearl bracelet, and henna resting under your chin.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.36
+        }
+      },
+      {
+        "file": "07-bandhani-couple-selfie.jpg",
+        "type": "image",
+        "src": "/media/scenes/09-still-falling/07-bandhani-couple-selfie.webp",
+        "srcSmall": "/media/scenes/09-still-falling/07-bandhani-couple-selfie-1200.webp",
+        "w": 1242,
+        "h": 2208,
+        "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAADQBwCdASoYACsAPu1eq04ppKQiKrgN+TAdiWwAnTlBU7XOBJiCEkcgohdiWer+KVAQbbIbmVsILCBYLanEa1g1zEnj/F+SAAD+ubIIoCICb3peVKwnXMZ1F2al8Zbn9flla/Nqg6bnW1Pkskb8zlbV+zPhlKnyN0RHH8LxAAzjxrQuh8VScDwh8SIsfw2iD14X4wZbuhszq8QEEun69WRxff4iawikl8+zfD5ZjklxLS0HF+jKHis9e6u8dMS3997k0bZlJ2S/zLruZ6Uw3J4tXMmFfY/EBWm0Rc9AJR6CVUt29pHk86co//P9pqBAfzIaSsrd78kQ6VSlG/LJQ7J6iJjUKEiPbSekY8BEIhOmrUag5P1VUNBG3i7KJ5LYn+n/fwcs2HuLoLFlJg66GsN75FM6TljkAAA=",
+        "color": "#834e38",
+        "caption": "Matched in black and warm festive colors, side by side.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      },
+      {
+        "file": "08-night-flash-closeup.jpg",
+        "type": "image",
+        "src": "/media/scenes/09-still-falling/08-night-flash-closeup.webp",
+        "srcSmall": "/media/scenes/09-still-falling/08-night-flash-closeup-1200.webp",
+        "w": 1179,
+        "h": 2096,
+        "blur": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAADwBgCdASoYACsAPu1urlIppiQipWsxMB2JZADHX684QMaWWbXKcCwhu7Zk803bWPCZLZd4DHXnl+1B/zNCjIwAAP77ZtPrJ+ExLfU4lkOhg4MiqRv/KHpE3ZfrwzwugAJWhGrvuXctTGbpJlJl4VqeJ+fIJi96+aSEGCNwBjLUJyxWcLAbaq0iVpQhAdEPrn0yIYySxFhh0rFteUGNXj99iWy+m8ijFqlr5gwe2craOGAg/O2JT7aXxZO/KhQ/CDmTR4B5x3D8IEb/i2GJeSJLA5ngVTHTZQgTW5aSjfXBQetLm9gf0+CwUqaIsUwpDDzihE6EFbOVkqFeDBn/wgAA",
+        "color": "#765f4b",
+        "caption": "Close-up in warm golden filter glow, shoulder to shoulder.",
+        "focus": {
+          "x": 0.5,
+          "y": 0.38
+        }
+      }
+    ]
+  },
+  "fitchecks": [
+    {
+      "file": "01-black-floral.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/01-black-floral.mp4",
+      "srcSmall": "/media/fitchecks/01-black-floral.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRoYBAABXRUJQVlA4IHoBAACQCACdASoYACsAPu1qrU+ppiQiKqoBMB2JbACpJxL+KKJYOoS/dQWgoUhykGeK77YR+AS4pOk/aWBqRHnLLA1j97RSuCTSbj2BM6jGQAD+Cq97XS+Xfz9LLbgKAXcZNzn0pnPFBN/OYAht+VpkCDKoLg2+BxlEgyaq3OYrjtRPih+oRAgWhhIaFcPMOfFPQNL/MQbkXDaeeN4KN749fk/d960aMrAAy1gdr9ynKRLUPCvxFNaBtUnk5H/i5tLsCR/HjECDVUfUleb7/Ck9U6EXUQB1XJdwoN3U9NG0CoIIWI3y5zyaC0zBhMfpixVqTQ4xftJY4ryrr60Y5BqdxbDC4ImF9ZBiCMEdSul5jMx0Y3x0IruA38p1NRCM6fxTk6gLbo7GST847SFffVp7TV4hytw8HojvRm98SK92vVQjgLx0bv0zjdSmxss2DbwGcFHHJcEV6BjpUXXaTxDafar1wTPeAfrSu1NsPLTY2+OnkqbqgBIpC27lgAA=",
+      "color": "#744f37",
+      "poster": "/media/fitchecks/01-black-floral-poster-1200.webp"
+    },
+    {
+      "file": "02-cherry-pink.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/02-cherry-pink.mp4",
+      "srcSmall": "/media/fitchecks/02-cherry-pink.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABQBwCdASoYACsAPu1wrFMppiOipWmZMB2JYgCuT9ZnSLevdg+AHUFFE7CyI+pWxEryLGVjJTv3ToBqG4G2MFP6sPAAAP6uedmSIkPY7tVBSWJ9f4wNLQYXynG++nUyUe9BG7q0J1TiswjvX1RAPfIUUJku4+7gLUioT3basG5vtxGLYHClv9w6KPHchZulVA2ozjsa46Zko8sRNghJsW7SxsZjuzhNSCqaOfYL+9AvKcLADvrlAtJNiSP4dAb08riTCLTxXPRLycz8qLtP8KL7sw9LB/W2s2f3uOFujO20kV/q3FLCW5GHXkDnUgSGZGqSZE/dnX5EjeqIRFy74v61/R9FLaOyVvtqQETkA/a2540gfAAAAA==",
+      "color": "#6a584f",
+      "poster": "/media/fitchecks/02-cherry-pink-poster-1200.webp"
+    },
+    {
+      "file": "03-yellow-cats.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/03-yellow-cats.mp4",
+      "srcSmall": "/media/fitchecks/03-yellow-cats.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAABwBwCdASoYACsAPt1cpE2opSOiNUgBEBuJZgC421dvgARTcAlImf1VoHq7WQP10+q+N8+10gAhVwUWTCiohzMjsdInYAD1ncMeLyqigAJ3S5FcAjEhaGk3GC/Lt/+Wr9fVum0CjrpZOX0oS59gX8+lUhFiri+x/Eaa9T9hh2hDGR2e3mRyvf7QVyYTgwasKGEFfpm31YcXFNMxg3qdnIjzq3eoprWMtZbFJiftiik0qwP3HzmKENKO+uK97A8WNQMFCBtlUd1uOcpyZWURHgOw9KR2aFAipY2lTy+k7MiHEdOQQAueukaxYBDSz1SOHRxxHcgRtQ7yCulRG05O7D2xs8JleP4jRsU+at6vIW05nHdaDB8sobKRL7YgZv+Z29FoGAAA",
+      "color": "#b79a77",
+      "poster": "/media/fitchecks/03-yellow-cats-poster-1200.webp"
+    },
+    {
+      "file": "04-lavender-kurti.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/04-lavender-kurti.mp4",
+      "srcSmall": "/media/fitchecks/04-lavender-kurti.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAADQBgCdASoYACsAPu1wrVIppiQipWsxMB2JYgDM0GjfwlJ9OfAk/oxlslKWXb68n9pwmGuBKIMxTSBNs8RLciwA/vsob+Q0pm8jfdTR2HSvzRNUTgZfSunmxFQeC5P1ZnaQaTIsMNHuT6jhm8PM/fLN/J2FmTjeQEteMoNEjZsOn0xt3tclqbn0YsCk7LfzkqU6vXG0XfWulqafL6hbqH3ge5V2J5R00/pOogX91ErA/9IjosbIoxj5HHntLAVrQRxqi9p2TgqatUoJ3er5IfgYwy8PP2k/NCAFolX8A/lckjHkiRRTlfgJn4zQI5h7VahCEby/8ey8AbzYuiRmpR2Xx/G09EnwnC1gqjOeNy2KWcm8vzslTkcQ0AA=",
+      "color": "#9e8873",
+      "poster": "/media/fitchecks/04-lavender-kurti-poster-1200.webp"
+    },
+    {
+      "file": "05-black-roses.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/05-black-roses.mp4",
+      "srcSmall": "/media/fitchecks/05-black-roses.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAADwBwCdASoYACsAPu1sr1GppaQipWsxMB2JbACdMoQQFk2CQh9Ylx0cZ4P5DB50I8B9vemDz059B3c1oYkqMsfHjV+ksYzs4AAA+Xogek0mFrvVqgroKz2AknifGsW5Kn0XQxoFZc7fB1ieXdSGWiSfBBFZGd2KLZBTIKFHwngMlKX3gNgwpV+2XRVnoEBQN3IfPBLwByoPX7RYc4x5Vtsnx+BzsfG+8r/0Zbe4ru435ZMKbh4rGR5/SDR9lt7Xh74RgI44bIP5qt9zKjWxGseja9CNE7+T/O+Gfe20VTylyJ5Rwqgv6wF2XFIxXNT9LCGab7hYHhMZEcBYWA9PCudLBCHnyDkmOuldlJEDHXsiaJdxsL6nV6+ioJruHksJPYO/SnvuAna8HHShKL03V8tuDp3akR4UAAA=",
+      "color": "#998170",
+      "poster": "/media/fitchecks/05-black-roses-poster-1200.webp"
+    },
+    {
+      "file": "06-red-floral-skirt.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/06-red-floral-skirt.mp4",
+      "srcSmall": "/media/fitchecks/06-red-floral-skirt.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAABwBwCdASoYACsAPulYp02pJKOiMBqtUSAdCWgArDNY/XfsoYFuiGGS6yuimT7Myr/ZNrb28Vo/uEMu9bw1l4Zi+ZuvAADN2WM/L+5NAv++eYZHa2qxeEaVRf5gN5IxKT/pknwH/2Lh6X7vmjSKa4cn5BHlDRIEvfsGSapq7k9FZZ4d0GPft3IWC6db6CQ67BMu07nj+MD6yaR4eWiqOUrMBHx3FTNUyme35RAI7gzlCAB7e3evfaUk/1ksBC4ZOSe//cFC+g4TfpQ/gmPjWJ8zRt11ZyuPK8JHC7Ld8cWvYgYJyXt0EifE3EMMC3uHop3r6nn5p+JnXbA0JnH+S+THi6f4o8gQLnPTW2twgPaWkqqOVXJefjSyVI9UpXqa17gfaeMZUwVDgeybMluofWQw5OYmSMry0+MoTRNAQwAAAA==",
+      "color": "#a56355",
+      "poster": "/media/fitchecks/06-red-floral-skirt-poster-1200.webp"
+    },
+    {
+      "file": "07-maroon-floral.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/07-maroon-floral.mp4",
+      "srcSmall": "/media/fitchecks/07-maroon-floral.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAABQBwCdASoYACsAPu1iqE2ppaOiKq35MB2JYgC/a7BOflxx6D69DrX0G5+64fZ04UE7YOjU5GnkVtrhxotfonHWUZgAAP7zrMnkcU4SCnuPJjGaNdMKuFtB5VdSWb6EK1shcbRLNJfNGbFQ6bSh+C2s80jZNkLUTHBI2QXjak16PQkx/QUnitRP2ReObrore9M9H0AjMaDnirSEJ0+OF9MTmDADuv2/VPfvAWc63dwzbB6Kx23cB/b4kIkxkXnVY4MLjso+QLtXgeyUY6mXpnXl30oYUApeaZSOd5DRDKEO+KtPUDwIrNO2i8ToY6JG563MJxmj7dngAjFg1ftr56fOLFIqFiM9lXyMzw1kSwK3xruB1vXvv2ilFwp5mSjp/bmgMhLHBbG5R7anIvOT/cP/KeAYnH6gEme3NXQx8vZJAAAA",
+      "color": "#b6968e",
+      "poster": "/media/fitchecks/07-maroon-floral-poster-1200.webp"
+    },
+    {
+      "file": "08-black-tee-curtains.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/08-black-tee-curtains.mp4",
+      "srcSmall": "/media/fitchecks/08-black-tee-curtains.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACwBgCdASoYACsAPu1ipE2ppaMiMBqtUTAdiUAXZnopIsQQv7KPfP7G/UaibZ4U8ZZKvfOzh23DnIenXXAIAADOPshLsI2E0X2T7uR7gLgvF0TjWi5xlexMLnNieRdxP6mWB6q/6E4im1fxiT3ELb4Ua3DJzqTNZHrAbNxalGCS1zZuyNxKJxzmarpG3kn1gdreEvJghKA1yaRKptJQrXeke3/WBUkX3SwW1yUn109RX4rcCA/fpRtxaDve7hWHwZe48iB7MEm0b33kDjB952ytJeAAAA==",
+      "color": "#857674",
+      "poster": "/media/fitchecks/08-black-tee-curtains-poster-1200.webp"
+    },
+    {
+      "file": "09-maroon-lime-kurta.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/09-maroon-lime-kurta.mp4",
+      "srcSmall": "/media/fitchecks/09-maroon-lime-kurta.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACQBgCdASoYACsAPu1qrFEppaQupWzJ0B2JYgCdM2jFq/bjbD0UjUqSqNVpyJDiSM5KDZQKOnHQAaZxYVAAAP7DijaCFrSJucO0Of9eSvrpktXKNC/l/h1P4/VwznBu8PyQs4pmgOQotTuxAbcvthZTyBDEL4X+yvTh/BYhtgUBFVJzm5+WLRNbbbVhQwugfk3Qw8OOMS/CDnHPVxD3pTfJ2vWxOzMNaBDI+oRTYzIcIY3Emz/ytD7j95oWruvq7fV31CBFGYFd+okG95lst0JsChWSiaGnVbVMBUGexANrMgRUQ/f8llvIAAA=",
+      "color": "#977964",
+      "poster": "/media/fitchecks/09-maroon-lime-kurta-poster-1200.webp"
+    },
+    {
+      "file": "10-red-cardigan-ribbons.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/10-red-cardigan-ribbons.mp4",
+      "srcSmall": "/media/fitchecks/10-red-cardigan-ribbons.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAADwBwCdASoYACsAPu1oq0+ppaOiKqoBMB2JZAC2+yHObjXkur376NrXQbc7mSl8sEOzULDgrT2mwVPu1j/8hylQ6nI+ecXcOAAA/sj87pEJ7J+s6fS9OSWjkQEg3w83JhZGklRj884LxaScx168pKp6VarZDAkvLzXCr97ocl9YQ81lqg+/fkdS3i5ymRywpLTQsoTjfKYovKHYNu/xJev7qK4OvqDWq0UwzIFwO2kFZXYxFSOYuktJDVW3e+srq07H+HNMXbPrCeSplwtL1M7oWhhpSOyzUSHqD0VcTf/bwpmpuqHtPoOkwPI/dokQnrrHQG3DcPNJyEs7PjcZ4vE/jGUNxVPNJ8RG0gpfUk9pLR3IjgIpDzXcDizu3fLhE8IFPXPxtQnqKrQYdPZJky0SxLb9zyHqONoMZORmYbhJf4Ns5V+0WBT6qr5gOGrQAAA=",
+      "color": "#8c7065",
+      "poster": "/media/fitchecks/10-red-cardigan-ribbons-poster-1200.webp"
+    },
+    {
+      "file": "11-black-silver-jhumkas.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/11-black-silver-jhumkas.mp4",
+      "srcSmall": "/media/fitchecks/11-black-silver-jhumkas.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBwCdASoYACsAPu1orVCppaQipWzJMB2JbACdM46D2GMGQ1uQnz01gnv/pqHTqfo7FmFZDR11GXrl8WmJJ5MnIAAA/srfF6HGHfA4ZW57DlznAxpLD/gO9nd9re3B6NPCuj1lfOvdI2XH2HaauIGyn3MNEqrfPRiGPdqHLFylsKkm8a+fiDYulujBSCr1lNK6r4y3QpFIb9rD2PMFAlzTxtXO+AKKZgjnVXIV8rpjWUH3bwdkm6J2o6o4+YSd6azlX6Jkt3A19TcSQYI1Pn0quIMkkbGFLZdU71otFXwUTQsi3OExIAAA",
+      "color": "#376358",
+      "poster": "/media/fitchecks/11-black-silver-jhumkas-poster-1200.webp"
+    },
+    {
+      "file": "12-white-chikankari-kurti.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/12-white-chikankari-kurti.mp4",
+      "srcSmall": "/media/fitchecks/12-white-chikankari-kurti.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAABQCACdASoYACsAPu1qrVIppaQiqrgIATAdiWIAnTNWJyW4z3/ofcrBRgLInFZ9LUqzzb0sJDBdbAcM0LrGaqCm82cNJBGoeABd7AAA/vJ2AuAgLsY7RcquhFspKEhdoml8rBDxARxff5U67zlG3h+pOFw0p6sPt2VOsC+CTqUmG30qwrHR2ooWtgPWVC2jV7AQVsy0RJWKPXDgVnxGywjzIfd50zxmQTSFacFiDhRsEEjVmzKr7RivoeKzXZEooctNOnXNYID9wZ3KGpgV+X++2TSu0UGNknhpV+cAeD1wJ7E5P3ZcgTCDtAGu8E7JK6IiT/dC/VCkPRB4DDyu2gRWWzFnCXwJglV1z50yz+dFmAOD2JweIFDToBPxVOfmq4FaQqfP0wisogb0e9f+mi1J4tB6zUrpC7IAAAAA",
+      "color": "#b89e88",
+      "poster": "/media/fitchecks/12-white-chikankari-kurti-poster-1200.webp"
+    },
+    {
+      "file": "13-lavender-pink-bow.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/13-lavender-pink-bow.mp4",
+      "srcSmall": "/media/fitchecks/13-lavender-pink-bow.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAABQCACdASoYACsAPu1isFEppKSiqrgKATAdiWYAuzMYovgxPqn8DmB2ZNUvTGvB+jD7hvF4Jd++O2msinl6gSjwtaBECxmEYxKEliAA/veAfM811BgNUPRkKNCr6KaT/mITIkY8FyA7WAaQBEh9kXD79X3AjPSsGOncyU77IJNwuCvNAiOJb3JplMhIAwraLghqZxOZhgjQ0a10CixBtXV4WDiDgFaLVXC2qw8fCG3Cc5J92/8Dsin7Pr3ygu/VoDYng22Wbwsh+TPiso/W2uli1RBsSIUfMBnr8NdLSyW6+hLGtaHUFM/E4mzvrMzlRJ4r8JEenJUi5MjnYPo95dHj+Ve7KSKTUqG5XOXm1xXvRpbNxzyVOuMoFM4UWnLrd8Cv3EoI5DxoscqWGTp61F0/TJMoaRiEhwnG7BnGpl5HwcqCFhWg39uKHHo+57F58ngAAA==",
+      "color": "#866c62",
+      "poster": "/media/fitchecks/13-lavender-pink-bow-poster-1200.webp"
+    },
+    {
+      "file": "14-pastel-pink-tee.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/14-pastel-pink-tee.mp4",
+      "srcSmall": "/media/fitchecks/14-pastel-pink-tee.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABQBgCdASoYACsAPu1ssFEppaSipWsxMB2JQBXoqAAiZyoaRGkAu+/QqNhWb5mqdj8aO/ubwintjicgAAD+w+L/RtOq5h7+GGYhGbWrSvwUIBpcdcXrL7lrNgdnxQ0u5VdcW+Efmd+7wcVNWSVBYwHVh3P7yLyBJpEki3LyLLsnjuxSXD0JD0dbuzMsczP8YoVAWTmAVlmEP2o8zeTN4v8eYyX8Xm5DZrqqYlGWw5Z84F7m4hExXaqUiqpeyxgL6GbIG1QiSzfBpeSGvcV1pwoPgTNP3gh0xIAAAA==",
+      "color": "#a28575",
+      "poster": "/media/fitchecks/14-pastel-pink-tee-poster-1200.webp"
+    },
+    {
+      "file": "15-sporty-red-blue.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/15-sporty-red-blue.mp4",
+      "srcSmall": "/media/fitchecks/15-sporty-red-blue.mp4",
+      "w": 848,
+      "h": 478,
+      "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBACdASoYAA4APu1oqk6ppiQiMAgBMB2JbACxG1AFkO9/I7ZTuS1yTFoAAP7XJcTKHYINF1ntc+IH0hyDDNCmZ7PNqcknOyR7Gc8o29/iavY79bQnwfxWeB5htulN/7F3nX7izh3Bio69wcKrz9//a/r26o3HVq/mvlONYwp97lo3vIgj0ezkNNxnT31/9MnDBYlW9AA=",
+      "color": "#c4966a",
+      "poster": "/media/fitchecks/15-sporty-red-blue-poster-1200.webp"
+    },
+    {
+      "file": "16-black-tee-sunlit-walk.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/16-black-tee-sunlit-walk.mp4",
+      "srcSmall": "/media/fitchecks/16-black-tee-sunlit-walk.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4IEwBAACQCACdASoYACsAPu1srlIppaQiqrgIATAdiWgAtRrQhlPEkuZYn29toq/kgr1c2IDT6ZtrJh0Q4kaszqCqyGMeGazqVfZQkPIRZYxyAADifHqfSl6fZytGjvV/FhLFcEmvro2sf+NnZindwMBxiqRj6DgJuVtXic75pRQUpLt/kxnId2AeeLY8NfxcMWzygowaIJtY1ulcPKt5qvv18pOlMBFLJswCLpj30BI5d0Lhia8xIyQ/Iwsx2Pv8253cZHMSlfbSTa1m/AbPZyY/XQrgeSXZSCcD/UFbCC81uef8MNcKHsUcEn551dDh4XVaSYvBj9nVxI7sOn00SRiLFqwSaeC5wboUKoUmnNRtA6p3qK0vsOBEzpxyQemfLtc9LtVbuqWNxwguNvMKnt/+qtr9l8ft6oaFa8gb1Xu+0VEtWmKW9hUyZArrT3gAAA==",
+      "color": "#715c4d",
+      "poster": "/media/fitchecks/16-black-tee-sunlit-walk-poster-1200.webp"
+    },
+    {
+      "file": "17-lavender-neon-kurti.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/17-lavender-neon-kurti.mp4",
+      "srcSmall": "/media/fitchecks/17-lavender-neon-kurti.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRj4BAABXRUJQVlA4IDIBAACQBwCdASoYACsAPu1wrVIppiQipWsxMB2JZgC2+wz1yNjCx/n3Vhvew7+yvAu5QEHOHOEnY2UbSe5EHK2a6jCzYbveE+AA/iec0AoiFgNfSfUOr4QIEDeeanuSqjmTYtCdDEMisRmLSD4MEiNrvwvkCWfRJpUAnMtbpxH0q294+MXi/POgTvD1zPsHgQCOkxu0t3hfr/e3cGtxr1bKYjOhNLJX3uyKTaYAp7oOoQw2iHJXjGsZj62cM3nvPuzavygIuQ89rH/7W9JG/jz66P9mDhb3RfZdQJrhtqZDg4nfFF7rtG9fYgk3ID4DC0MAghwkijjlxuDnu4GRA4Tay+R0pXsZo/TjsVZdozavXD7z/P6UmaGxjL9ZRiA+M5muq1mIiuxfNrlzmJcYsFGuKgYaCAA=",
+      "color": "#925c74",
+      "poster": "/media/fitchecks/17-lavender-neon-kurti-poster-1200.webp"
+    },
+    {
+      "file": "18-black-anarkali-bandhani.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/18-black-anarkali-bandhani.mp4",
+      "srcSmall": "/media/fitchecks/18-black-anarkali-bandhani.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRmABAABXRUJQVlA4IFQBAAAwCACdASoYACsAPu1urVIppiQipWsxMB2JZACsMsW+k8tbzdOnwXpmkwt8gc8jtwpRPuJAQWD0u2NNYdvAgBIXX2HV+tS/ncykIAD99z8adBW4C5OisaDqL+UXFaFd7pyvj96ZrONk7t85ZX6IQyfzhA4ItVQ3a9GCM8ePOJijqpdoZoocUJX0GY5EC5COVMaZ5u9xCmDoB9kGsaYm/bVIxu62HgZM3Pu4TvhIQEAWY59aENS+o1sYW6BqURrfq1WT6jfESwqxFEuaE0SZv3nX4n2RiN28m0taGSVpimc/bxZtDY16b1zlCHimawNM3kLrKc3MTMDEIqwQ1oL4rgZa2lnpfQa7FVAlew7+3Xzz5kRECLD5A1PPMfAkLxdFmS2G9iSsMWIda5IH7ufOIabBMb5CWmVdFMYaazHcdBykNZKEEITcvMhoVKikcAk/fOYcAAAA",
+      "color": "#98857d",
+      "poster": "/media/fitchecks/18-black-anarkali-bandhani-poster-1200.webp"
+    },
+    {
+      "file": "19-rainbow-saree-hall.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/19-rainbow-saree-hall.mp4",
+      "srcSmall": "/media/fitchecks/19-rainbow-saree-hall.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4IF4BAADwBwCdASoYACsAPuliqU2pJaQiKq35IB0JbACdMoSGhIErnY+g0N0koS7rq/19xaV57Snf4qZm6Pva6I/EkXyXLC95bEGAhYAA/t6cA4Qnwrz5i5owpQ68M9lh/C9iWSmIJ4bnTPtUZyvRRRyviq8QOMOA4L9+RKgAFB7EyrwrboLh9iRjonLfzGABCjLOmlD4N/deLQ3RikJNUFNH6X/KuGYq0oRQnAuBcyZhFeeqJnSsHY94eth/G1dtsBBJhOIiaAUzOTSGWx3760B3IvbvcnKEZIKmx7o39xHKPEEAuGOlPLvFCNuyImuSs/mUVSi7/7/IttXSaA9eXQ+6dojAeUYjW23hnxRTCCL+qIK5dJc2GVo6jSy9CKbxd/Scpj+ci6LgWRe4fEHrRtwdaV3FhQnrJJLI7CCkHoAzJwC6ayqXtJzVrnRMsr3Hpw+4PpJRQ3MVPXL/sJcxowDAAA==",
+      "color": "#b4947a",
+      "poster": "/media/fitchecks/19-rainbow-saree-hall-poster-1200.webp"
+    },
+    {
+      "file": "20-red-sequin-evening.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/20-red-sequin-evening.mp4",
+      "srcSmall": "/media/fitchecks/20-red-sequin-evening.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAABQBwCdASoYACsAPu1orlEppaQiqrgKATAdiUAX7PjpyPbGDrMDijCpTu+ymB/uJ0V7zKtEr6C+KWe5jPLqGFpfB9QAAP6tuADtgDfW/UlC6jiqtHGlesL5gJhznNy5iwTuWzOE8dZgN72NszDnQtlSq8jWKaRFmKQDMe5VIDlNRkHq9ol73uJoYTXzK7p5OoYPtUxqEquZ3l3q+W9gbZ9gCoTq4uHLwjlAga/V1R6+Ual+ccWUUNzI1CQxIBmAEbBSSR3GRNvlRYJ8ciJxKJN6rT/nOCCe/KNAvNRxkl6ZsSIKJ9J5umBIeCmRzzvQByiRgrU5ZK9QeXgV2munzRH+dm2y7aSjfpfFnReanUkSK/qw+Fqu7KpgBurD5AAA",
+      "color": "#5e473d",
+      "poster": "/media/fitchecks/20-red-sequin-evening-poster-1200.webp"
+    },
+    {
+      "file": "21-yellow-floral-kurta.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/21-yellow-floral-kurta.mp4",
+      "srcSmall": "/media/fitchecks/21-yellow-floral-kurta.mp4",
+      "w": 848,
+      "h": 478,
+      "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZACdMoADPhdgov6+1HRfBQAA/rbZNaOW9Gi6ac+NhywOr2sG+RVUhFQYVbZQ7vXKMRhuUkN4/+I7cmu7V6FtPj6dCBf3/JvjoDT2EsMfT5v/N6C1Wtz0V0qjhNjc77yDIAAA",
+      "color": "#d2bca7",
+      "poster": "/media/fitchecks/21-yellow-floral-kurta-poster-1200.webp"
+    },
+    {
+      "file": "22-maroon-shirt-palms.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/22-maroon-shirt-palms.mp4",
+      "srcSmall": "/media/fitchecks/22-maroon-shirt-palms.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBgCdASoYACsAPu1oq1GppaOiqrgKATAdiUAX7XrAZf6z/xYafKV0rJLp5lcNbk/xK9BWcCpf/SU2QZAA/vPkjpelh6pTimqBWTcClv4CalZ+U3pGrAkEtb30/DlFLiO1ZgwBxdEDOTFZEDafoVR11G9b//JmRj/YL6w+DrsklfRnnLe8PDRICiHCFCqT9+urHF/AANhJzzR12C7ky5qyjxZ0bsirsUQfzykznW11lvHOCJVnQG9qXLr9XhwoD+E/btqcgZeC34UYW7m1xHQDPogAAA==",
+      "color": "#be9b8d",
+      "poster": "/media/fitchecks/22-maroon-shirt-palms-poster-1200.webp"
+    },
+    {
+      "file": "23-white-colorful-kurti.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/23-white-colorful-kurti.mp4",
+      "srcSmall": "/media/fitchecks/23-white-colorful-kurti.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADQBgCdASoYACsAPu1orlAppaQipWzJMB2JaACpJy/Ld5lPZgE8EiQw+mD8cYiKLB5vixqBDtJKH0o1hHGbMBgA/vww/I9aAfV7udSIxl+gUKLlTfECM8s8K4Fud20lemLTx2jqbDWcJhnMQjF3iurnJZMiLASK4YgjfdF7aaYKJ/9VtK3tyV5v49ozPhlCVGS7qSgoqfwr8gUbf7bJA/HNlzdflxqUnxl1jqAmMBAwIJ5FpVfeVZ/53r2BZVNx8DG40179aSclrnEvz1yGW88yM/P3HU3IdtSlJ5E7XJTrYzD6nRYRGAkAAAA=",
+      "color": "#d9c7a2",
+      "poster": "/media/fitchecks/23-white-colorful-kurti-poster-1200.webp"
+    },
+    {
+      "file": "24-lavender-lace-kurti.mp4",
+      "type": "video",
+      "src": "/media/fitchecks/24-lavender-lace-kurti.mp4",
+      "srcSmall": "/media/fitchecks/24-lavender-lace-kurti.mp4",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAADwBwCdASoYACsAPu1oq1AppaOiqrgMATAdiWYAnTMExSgPA2iiIZ0gcV853dp/xb50QWSCd9wNfKl7/2Gemn/yL9g6GE17CwAAxfC0OldXzr55r3IWokhzuAPdDex30rjIKKcPy8+MyiVaKgbzA9tDRR8zHZJKmsGNZE9A3TvU22F8pBFini2Z3X44IMXKHw3T1mp55o7UB4bTINOTSweVFrE/a67pHkp4aVDL1oxbvZ9kxRNIe3GDZUL9e5LhOJ/QKI5ew4eX4Tbypxa0tEs3jWr68CYkWqPwglTY10WDNxQFlrYaZW/Xpbc5AV21OM5rdLitx8AYvXMqJyLmvfz7kEFGf6EO1A23wC5hwLPUQMZe2/EOBCJ1XbXgR3BW7pXiRhI3yv4UAAAA",
+      "color": "#b78f66",
+      "poster": "/media/fitchecks/24-lavender-lace-kurti-poster-1200.webp"
+    }
+  ],
+  "reel": [
+    {
+      "file": "01-kurta-smile.jpg",
+      "type": "image",
+      "src": "/media/reel/01-kurta-smile.webp",
+      "srcSmall": "/media/reel/01-kurta-smile-1200.webp",
+      "w": 900,
+      "h": 1600,
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAABwBwCdASoYACsAPu1wr1IppqQiqrgIATAdiWYAtRs9xyAPK6BZ07tP1K1FHio0Ur4sbn0tFt30M1PO0/1kOIMGylv/wADNoEuWdx3F5+RfnfI5vpm4nMYgTgD54T0AJfEqFZsSBxUhsALLBJmUL8Pg/6R28/ymo0PWtmKYll9zFuFsJVqiNV6EtPggUtGzF7uyVexBz7G/kxCQBGbNi/z6IFNWgmTJDDcNc0ABJBbhV783ITK7jAt3KYp+NLn0pt6Y6YoCF44IY/TsekU/BQTF6TduDpPKZ7vAxiJS9ZRJ3ikpRbGI1tosDtsbu92yJvCXCBHLNmdO3hKYueBJh5xWfjs2xBYIHXee4IDtIKfzxZFit6HAPK9ocbhoKbZYmVfQZHMxEF28iWAiQ8yqd1NbsFgTlKH8yKwliAAA",
+      "color": "#806b5a",
+      "caption": "That smile in maroon & gold.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.34
+      }
+    },
+    {
+      "file": "02-auto-ride.jpg",
+      "type": "image",
+      "src": "/media/reel/02-auto-ride.webp",
+      "srcSmall": "/media/reel/02-auto-ride-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAADwBwCdASoYACsAPu1sq1GppaOipWzJMB2JZgCdM0c6SdFjjvxGibSiN+KNDNPmAhF8cwVovsWxm/ljs6TWSvQeSlvM1JHoJYAA/u4a61AD67U74Bk7dumNGJ47GA2ZJ0J6Kt2RtvG3AyU7ZwSIOs/P/vMARVIG9thW/CXI4eGHmajtYuOEA3cTp2EmG9DtzRzxBuF3GlkakghwMds6ignjTiLqzmuB29E9L+PauwseItMmBTT/jI6WNdRXwZNZBijZ7ZXMtODWo9ld/ZdBPHHwmvF6zJokJtNOX4vZvEpIdc2VPGjO3+OzM143wnQCSxNOOwqU7FWflfQLS0ZCW2lhyDaJwU3MFJeqFRkFXjbv1yNX/xcmMjelIh8yhQbJzeM3WUDnJ6nsXxVhXsVujJJzx0RS9OOxPz+IYrgyNLWBXAHG7DZeFrxFatPCLa2QAAA=",
+      "color": "#999580",
+      "caption": "Wind in our faces in the back of the auto.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "03-starry-room.jpg",
+      "type": "image",
+      "src": "/media/reel/03-starry-room.webp",
+      "srcSmall": "/media/reel/03-starry-room-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBgCdASoYACsAPulep02pJSOiNVQMASAdCUAY7Ycr2n80zjCqRQFnX7xJHAXGKRcrTZd2rl/8z3AAAP71gJFZ5W7MSMLi6mZBUBHmpcSH5ctlCEwuvaXwFSl7NBHVF8l3CMONsMOYWkZKYHty/2YQm2kuUl28l0RR+qfizuo3UmIfTRIvL6huX5Eftw0/UjO15Rw2lKLZw4VYN1CoZafAAAA=",
+      "color": "#181721",
+      "caption": "Glowing lights inside the NMACC Superblue exhibit.",
+      "focus": {
+        "x": 0.45,
+        "y": 0.38
+      }
+    },
+    {
+      "file": "04-sea-night.jpg",
+      "type": "image",
+      "src": "/media/reel/04-sea-night.webp",
+      "srcSmall": "/media/reel/04-sea-night-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBQCdASoYACsAPu1srVIppaQipWsxMB2JZACxH8LBgDm/Uow8Qv+BwdrdRITKYOQGzTedsKddoAD+7o5cnMY5sVFjYxDVVSutYDAPLeMwZ1SJtBKJO2BE/lwjrA/kIl4xl/MPy79G6MMqJmwWmnHaLTBNAjb6mfQQEdeB33iCd0YvDBpHFQqjn5NhoYMnrB/xNN1dAWJGOi4IH3iRR+EoNVynw49kLavP07TtjsWOgJmLiAAAAA==",
+      "color": "#696d70",
+      "caption": "Late evening together, smiling in soft light.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.34
+      }
+    },
+    {
+      "file": "05-street-laugh.jpg",
+      "type": "image",
+      "src": "/media/reel/05-street-laugh.webp",
+      "srcSmall": "/media/reel/05-street-laugh-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAAAQBwCdASoYACsAPu1kqk6ppaOiKqwBMB2JQBOmblHKRr4Q3XtKPz7aSpp1v88uZm3pQe9/IzEjNvMh1ZKC789/AAD+8dHAfnfgV5qatwgO+A25P1HpcXBPDzKEfK+yfhzWF6rp2SGwyF0Zs1CqromhLqP1cpg1qgE412skbt5q+tAaRpWV47V1+BxJ50TnXOn5tkMQdyhi20n9M2YOTAqNkBwJJN7INhGDQ7Ar/HhJijyxNBVZwrIfgh9yAfikiArtpAdkoezhnwGxhGY6VOpT3ZJM2Vzn4o50eSGPry+RYEG1CQSMlk1nil8tN0wcUKy39ztitkINIM1OdTlPjDTbbhVkimA5gwdA1PAco0AIuhvH713Sw0nOyvBdOuAA",
+      "color": "#6b6162",
+      "caption": "Caught mid-laugh on a random walk.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "06-blue-curtains.jpg",
+      "type": "image",
+      "src": "/media/reel/06-blue-curtains.webp",
+      "srcSmall": "/media/reel/06-blue-curtains-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAABwBgCdASoYACsAPu1yrlMppqOipWmZMB2JagCdMvaGCJeDcAFkM/pZ6Qwem+uLBGR6UTxRASXYc+eYZYAA/PiLVJNWQEH2CAQ8Npn6EqHlZjdhVEjOn1tphRqsMLcpnX2ydmFdxJgDmld8eSAfz7qiLSzr2/H73N9JAQ8PINsy+RYTV6BlQwPtvsL180oVaoKtKGu7VSR85fxluGEaqQfPN6L6biBJXvz7ia4z/v2sc/Zq06q/LSkAUOEprjIySaQr468WtWUtl0PZyGtveOVv2WYbcBZe2S06OxAYEZebUQmkr8FnF4ufYU5nXlEOx5r9eRAQ31VylXcb3AAAAA==",
+      "color": "#7b736a",
+      "caption": "Golden window light.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "07-glowing-pods.jpg",
+      "type": "image",
+      "src": "/media/reel/07-glowing-pods.webp",
+      "srcSmall": "/media/reel/07-glowing-pods-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABwBwCdASoYACsAPu1oqU6ppiOiKqwBMB2JZgC2+0zHge9spVpqyg2ejEth2682vWLh5gP6svpFSLafJeqja1cn2bqZQAD+6VSvXqGZRkXWtX8XGKIuP60UX19sZzvxvAAyWwMAHsc+1nhmuyGBiIa+38TdJ7haM1G+8lMJZgYAwcR9C/lQhKnWBMey29BRiYkNU9O4/yBCV/K1V1fMlhClfovdWKS5pz5Oys/WC+pwt2MgZ7xxIgyFmMV+643CX7zSYb3jgu7fhJi6y0BFzokClMBtq6Otc7K+4oebWOQZdOYYE+fyinOI/Wb63xmdk2DE4AM4ISPeWiHB4tMC/LXngu4A9lg9UtzpKVtUWWzLWxWtrguL+fpDbs9lKDvXVv4ikTznHeOluewsxGKgAA==",
+      "color": "#224087",
+      "caption": "Glowing in every color at the NMACC art show.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "08-red-top-walk.jpg",
+      "type": "image",
+      "src": "/media/reel/08-red-top-walk.webp",
+      "srcSmall": "/media/reel/08-red-top-walk-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRoQBAABXRUJQVlA4IHgBAACQCACdASoYACsAPu1qq1EppaOiqrgKATAdiWwAsR7CRghcztsXCQGB6s5uOOqPh+ZANdzgJlyX/eYYKTQGwvgPVAxf+G1DGPAxXpqnMAD9JSQUIxv5cevTTFDcEu8gRZwWddoCFCdBXvejlz2Bm2V+5DIdSmwpNzq354qlh4FQmOH4F7NyvEwk/hrR8I5j8w1g99uL/m1KqPO08dsWOwrCDK5UEXjHhPlTUcxkbcsoRthupf4L1mfhNHZfrV+EmncQSppaBxh4SrC3Bx/WSFoHaZ/VimDHZYx1vJqI3TswADXenr/WYJqFr2z5beb3KQMiAnWAqQmFYWUz5iMA1aVHH1OqTxgcGfE7NW7Zu+6JcKIftjs6O6QvbFIHTxuCCTX2PDsLsOAtqME2Fg4WwPFEIbzpbN5cLuiqIikozfr6bk+kGO4OQimnonMy1ZIfUqnHPmEsrj8tHjmsTH+1OVRJFqzMq8T2kYovXzMavZVo0d4Wq8IFaAAA",
+      "color": "#b87d70",
+      "caption": "Red top and a quick glance back.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "09-auto-holding-hands.jpg",
+      "type": "image",
+      "src": "/media/reel/09-auto-holding-hands.webp",
+      "srcSmall": "/media/reel/09-auto-holding-hands-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRqoBAABXRUJQVlA4IJ4BAAAwCQCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTKEe1yBK21wNeRqym+dCYdXotiCNWPu+pSX11W/Id/TFfdXkN/ljqR/2DTXIfybf9lnIpaAAP7xEnUvZFj9uf1wZBxSydJOtfsKk8XIYtdoSAhcmrfSZKyADTr/SH0gkvyDevlWHv28TMOudShUnhjV9+CZGjjmPQxgarQxb7cIzcsU7p/qFpTaaUxMyfBiaoW/PhLZT3h3GCNyUpFddM10nIIIrWtSkyZ0+NJeiOXUOcJlxPT7DL5/0KZTVMPKNZPpKtYDHCvFEvH4w7LC531SHzJ3uT7xGlmuZ6vCOwAC11IxRFAvH+5D7jOzURaLeIAv3c2HOk7us0SfEDn36VyZ7lcqxzA764JVkc6XuLj9bJw4Kj529hNRrXPhkDTg83kQBYqmZ/OaL31tl9ASqs7SCADqn1GlmRuh3Q6VsK+b3lAHFQhxK0859wq2oq+nOdMuT41eEroNUYr/MeoJMvrsJnr6iE+jgkEd2MnW/GU/edBMLCzz1sukobXnH6LwAAA=",
+      "color": "#9d6861",
+      "caption": "Holding hands in the back of the auto.",
+      "focus": {
+        "x": 0.52,
+        "y": 0.35
+      }
+    },
+    {
+      "file": "10-teal-auto-jhumkas.jpg",
+      "type": "image",
+      "src": "/media/reel/10-teal-auto-jhumkas.webp",
+      "srcSmall": "/media/reel/10-teal-auto-jhumkas-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAABwBgCdASoYACsAPu1sr1GppaQipWsxMB2JbACdMvbvXlN/4m3Or13lzwspVapN8RMw+EjnkJDAtj0BlWAA/vDJGDOTeyFCkKKktOwWQ4/KfOoLvn/3H8w/yvWa9yaKntdqklSdMW//vvlemCu//OxXeUAFxKwjLTEZL1tPxqh2IRdE52XPvGVkSQjJWP7CnvO+s7brtQBgV8U1NNrvmg5cqF2LKPvg9yuKaGqeuZ9un8nBW4V9bVEzmT/z25juXmRYjtZh2XCuNBnP9RDaQCQ5Bxqg2zmrZim4+F284+xpVV9BipPqfndsGsJzuM5WigszkAAA",
+      "color": "#305650",
+      "caption": "Oxidized silver jhumkas against teal.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.35
+      }
+    },
+    {
+      "file": "11-bandhani-twirl.jpg",
+      "type": "image",
+      "src": "/media/reel/11-bandhani-twirl.webp",
+      "srcSmall": "/media/reel/11-bandhani-twirl-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAACwBwCdASoYACsAPu1wrlMppiQipWmZMB2JQBcKLl8vVpcssa1+lSOjAL5I1tO25J7KZ58zyaxgEMh8Q1yHYqp7V3VWfgwAAPL3R1iuze74KeupZ+jYTS8Av0Ok8/yY3jwetNUTJBucjXRS2g9ACqv1RPdammZQfT1VVdcMa9EnDDx4wftM+S9ykKNAlEAW8AaccSi39PTP/5Nqn2nu7JRxwp6VeNwx6buIK2MfbCEi34LsTG4JSZYKsayKyXtFkHjf/Y7EeL7ETYtX4Yyz9wKFqTixXWBi964tuGrXESO2z+wVa+Yini+Dgff6gCK0I6eT5zlLG6Am7/LSxa1/XyE2YGKHYZtoWbsAnHao8daDhwJaCJIZLQa29xwd/lJoTQlX/+DsgAAAAA==",
+      "color": "#a09287",
+      "caption": "All in black and a spinning bandhani dupatta.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.35
+      }
+    },
+    {
+      "file": "12-mehndi-ring.jpg",
+      "type": "image",
+      "src": "/media/reel/12-mehndi-ring.webp",
+      "srcSmall": "/media/reel/12-mehndi-ring-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAAAQBwCdASoYACsAPu1iq04ppSQiKqwBMB2JQBYdgbAwn9kBv6e7O6+VGXJR+4mUWwjwSqMYZWyBi6NdeTHH4KS1gAD31Gxmz2I4+GHkwh49xGtUDXIMLv8si4tHO+qXzJ99X7OK8Lis0claxJPe/1S76Q7bjBuGpYJkeU6ERx+snPX/+uqSWguuYspSycTJdDv8pWN61UWz83gYTofj9KNPW4SU/1FCj6qalP/KAHis0ViHIAo/mxZ59rhEHkmxl3uoW+PsggFQcyNgAlABOX9v9IwTUeW+kW7UpiI9ilZAHRVXFa4edE37AHVSP6gD25tTQ/fG59zNU6zpLjQOFgAA",
+      "color": "#87755b",
+      "caption": "Henna details and your little silver ring.",
+      "focus": {
+        "x": 0.45,
+        "y": 0.5
+      }
+    },
+    {
+      "file": "13-white-kurti-bangle.jpg",
+      "type": "image",
+      "src": "/media/reel/13-white-kurti-bangle.webp",
+      "srcSmall": "/media/reel/13-white-kurti-bangle-1200.webp",
+      "w": 478,
+      "h": 850,
+      "blur": "data:image/webp;base64,UklGRkoBAABXRUJQVlA4ID4BAADQBwCdASoYACsAPu1qqVAppiOiqqoBMB2JZAC2+y/vQBLGxqEv3lmFY7Lkyd5xuy5hLy5dseaDoGQeUSJ1vHOA5PsHZ47gAAD+yl6VK87M/S6Fnx+aBQ5o71o1Ck3B1Ui0o+zGIP4H07uyVM5yA0kpuS4u3zFob/eXFVUnE09JNr9FufRv4mNtYCOZxtAiSDwDMHDKRP0uEAHUs5uliCcb8rs0sFGUI2BmicqlE5OdQNrB2GeFLaM9X5PM0e3A6G5XVrLqe1aE6ZAjsHlMNVRseJ9K/1/1n0HDQO6Tc2DVR02scRMADyBLWYmVx+7ZqWb6r8EEbGKu3vbeYJMI8EnblINw9EeMatuPzkzecuMk1kkdUSCjE4azGarw4nNMelifMU5ZBYGVp++JMLtJbNsZqbzYRlw6v3K7S3EbyAA=",
+      "color": "#b29c8e",
+      "caption": "Showing off the blue bangle under street ribbons.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "14-eyes-bindi.jpg",
+      "type": "image",
+      "src": "/media/reel/14-eyes-bindi.webp",
+      "srcSmall": "/media/reel/14-eyes-bindi-1200.webp",
+      "w": 1280,
+      "h": 720,
+      "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwACkyLO/X0nLyumXV1nAAzj7jdQO8ujpF4KlbeqKbewISWukYz3T2qBVYKZtx5yNfxvmFVm3KFoFFG3z2eG/Q6cARNxJvjdB6bovfJIpvWnnOC4ldt0o9VVs/AlrpiTYis3uySZUdykorVu5IAAAA",
+      "color": "#b18467",
+      "caption": "Those eyes up close that end every argument.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "15-butterflies-red-peace.jpg",
+      "type": "image",
+      "src": "/media/reel/15-butterflies-red-peace.webp",
+      "srcSmall": "/media/reel/15-butterflies-red-peace-1200.webp",
+      "w": 2000,
+      "h": 1125,
+      "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoACOy1eV1ROCUoIFDGgAM2QkoXHAHYbhQHozwwjBEx/oq4ykWOTYMDASHRoUnsRRk+SwJ+krUC0UkntnEvjVqLovSZPhwTNflHWlKoyeG+qvLyXWNe4fLhOVd3512fV6mBvpOPDRHUM1T83IpNiodnsAAA=",
+      "color": "#9b6050",
+      "caption": "Peace sign, red dupatta, and a cute Snapchat filter.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.44
+      }
+    },
+    {
+      "file": "16-bandhani-bindi-smile.jpg",
+      "type": "image",
+      "src": "/media/reel/16-bandhani-bindi-smile.webp",
+      "srcSmall": "/media/reel/16-bandhani-bindi-smile-1200.webp",
+      "w": 1600,
+      "h": 900,
+      "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoAlvRC6lb09U8up1mnfZAD+wEbxgBR7RGQh6sDEP1eruziqvlngHzpO4QhlmykKK4BRFII2YoGvD6R8ysRjLWMwuL/SI6A/43Sjxj37C6+u5wE2uZEVyATSvfJYjbl2F3SnyZwytL065ZwC4bp3l9MAAAA=",
+      "color": "#615a4a",
+      "caption": "Silver choker, bandhani dupatta, and your brightest smile.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.45
+      }
+    },
+    {
+      "file": "17-white-blue-kurti.jpg",
+      "type": "image",
+      "src": "/media/reel/17-white-blue-kurti.webp",
+      "srcSmall": "/media/reel/17-white-blue-kurti-1200.webp",
+      "w": 1080,
+      "h": 1920,
+      "blur": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAAAwBwCdASoYACsAPu1wsFKppiSipWmZMB2JbACdMr2HH8PhVC2hm4kei+Ab8W3lGVXvynox0GIqaQQku6nrmoEPE6AA/ueTSXTJXh/fX67PM9ii1gZpI4HCqEKxiUgm3n2xQvbHZ4lA1a9yS7eNWicxSdNZGGsQw4x5Wov4G4wFYRIKjqJFGRb8fkMQ6g6q0iPL8UdesEyhVFeUU5DtAyeOOPq3BYUPS7GqpEYlbHimb7+O3N8nOSJMeMP4/z1LEcLKHZ4Cbayq+NonCTJ1+S3Sp2T4dnKq7/nnAuQ6cUPRVgdFZPpwNCapDznE50YqNpX92XILpJHO8ta3vu6MdlOBFUx9WDvpaOSQfaOnz8EQsb6swC50BXD4bDz9nOj9nsz6ubyX7q8ukDiXvIcTx1+I6CbjErXpIpMryYHx/ikj7eZe69ekz2Ve53npduS/4daT9dh6YfLqSc0WhfCLDcwA",
+      "color": "#c0aa82",
+      "caption": "White and blue embroidered kurti brightening up work.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "18-night-balcony-flash.jpg",
+      "type": "image",
+      "src": "/media/reel/18-night-balcony-flash.webp",
+      "srcSmall": "/media/reel/18-night-balcony-flash-1200.webp",
+      "w": 1179,
+      "h": 2096,
+      "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBgCdASoYACsAPu1srlIppaQiqrgIATAdiWIAyrRc2t7F1YybX4nuE0xpLUTN67nMwbFp1NGOMiyA7mQA/vtmP2d7UAt6diz1buQLjyFkiZ75ejs7rBXvJDmiPmDE7Ks2dNKxNb95LE047xh1GBmucrp0dxNjpCaZL2RT8ctjyzdXrc1mOowhjpt5sxFyKMuPdDJLqxfWt4nK99n+z0Ga8UGdYHlXw65xBnAjKpm6UBgzBPfY2tyK+JpSDxyqwIt2CfwLh8KoYnyrefocot9ETWJ98xmvuwRxlWAybWbNSNm76N6AAA==",
+      "color": "#53493d",
+      "caption": "At the mall with the filter on — white shirt and cherry skirt.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "19-maroon-panda-wall.jpg",
+      "type": "image",
+      "src": "/media/reel/19-maroon-panda-wall.webp",
+      "srcSmall": "/media/reel/19-maroon-panda-wall-1200.webp",
+      "w": 900,
+      "h": 1600,
+      "blur": "data:image/webp;base64,UklGRnoBAABXRUJQVlA4IG4BAADQBwCdASoYACsAPu1urlIppiQipWsxMB2JbACdMsJD4Nk5gaYBu/9fXUKoxhKdTqQnz2IZD3Y6p3jZnQn/B8lpeeHtGZqWYAD+ymGmZ03IDAxCFu9lrLuZYiindLEkQCmKBxp+klyLlO/dylj5jJ1Wbge13uczfZj93pVO+kjLDXC2nY0x4iEa2LnwiH2yKxW0DC9hVWUldughK2IqHTW9++HD7AN/Rxsp4nbp/1I+numJkkPc1SRuulWQSVDVd+NOgegJdpczcqDvAFB11pmLYRQEzu47vYGAkGRbfCpubP3XMc51zP11+RmFkzs6A984Q1MDf7nvjTBjEOXl9D0WoSiVv9VVCSb2oDR+B7I7hHlokvTXedWO4coCkYLx2u25JgIrD4lhf9GGxV36GIQx6dc2W+myGfX7gdnXriWiJbLpzM2poDx+rGn2+YleoarPcK+b1QZ8/+pxiElIhsMSE9B5TPlw/fwZhqnAAAA=",
+      "color": "#9e9c7e",
+      "caption": "Both hands framing that brightest smile at work.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "20-palm-trees-bandhani.jpg",
+      "type": "image",
+      "src": "/media/reel/20-palm-trees-bandhani.webp",
+      "srcSmall": "/media/reel/20-palm-trees-bandhani-1200.webp",
+      "w": 780,
+      "h": 1040,
+      "blur": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAABQBgCdASoYACAAPu1kqU2ppaOiMAgBMB2JYgCw8Agdqe5KZ13BLZ7Zj7c5IC7Xk5qqPmH6ZlxtGQigAAD60paGuldmahSyIJ2mU0OMkyqKFncOq9gsnX2O0bshPnSt1XQ4Z3VWkPCuVyRcP4TuHiLeznN8sFGHSr8dqe67S4na64+93F8lZbuaC6Kgtn31zoHiftqUXbKvCD7roBjJH2kt5TMOmYKTLTuqAjUwz0Cz4SUOxkzRot8D85EsgtsJMlfrJR04LY4BFyNrmgr1XskBVwwdyDKJUCbyaHTjEv+/Q4Ti9iwNvFZv0tcDp33wIP7snqvuIcD+aLFMDXSmQ7AnKgAAAA==",
+      "color": "#8e7e6c",
+      "caption": "Stepping onto that sunlit sidewalk with your sweetest festive glow.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "21-sage-pink-classroom.jpg",
+      "type": "image",
+      "src": "/media/reel/21-sage-pink-classroom.webp",
+      "srcSmall": "/media/reel/21-sage-pink-classroom-1200.webp",
+      "w": 1080,
+      "h": 1920,
+      "blur": "data:image/webp;base64,UklGRj4BAABXRUJQVlA4IDIBAADwBgCdASoYACsAPu1mqE2ppaOiKq35MB2JbACdMyrD2F4osAk09iZR5IGPhg38kxWvJ2HopN1kn9ftn6Bm6FAAAP7hIDeSpdBAvwunPmb4jzw719JsWVI33Ngl8Tsj6YaPLw1/bcSw8xuVbWsSIcyGRPXtsAjLK+NjT1ao9HmmqZ6M/KBn9YPdd8jN+CN1hjZL01V7oi3wJgQ/gymRCHY4F+FVM1TkXKC2HsYlsQDWApY7lS1VXpWPagwbl09meJOToz0/d5oHvO1DawNuP/H/P1h5odKRA41NOsb4Ehxgt8yHtd1buUlC5qMT8DL21WAhUWhXrwauPuvX8ZcxCT9a/vO1GA2spyONA86s6ODXgVfJVg0bQFKFfR6opxz2o9SjxUQ7TcOv+n9f/i2BHT/3gAA=",
+      "color": "#b2ac8d",
+      "caption": "Sage green, pink ombre dupatta, and an effortless smile.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.35
+      }
+    },
+    {
+      "file": "22-red-top-sunglasses.jpg",
+      "type": "image",
+      "src": "/media/reel/22-red-top-sunglasses.webp",
+      "srcSmall": "/media/reel/22-red-top-sunglasses-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAACQBgCdASoYACsAPu1op08ppiMiKqwBMB2JbACdLzMMvH4YCNF2ZTQD2qViNl/6W+3Xeb4NKMMd1+rvvM4AAP5q1gYfwH9kUYC0flZWSRreSh+IbnosjozH+2Z/MVQ6rNkoJokyELPGwXJ04bJKZpNy0T4b8EajNNXBXCPQShdyxEqq+xVtO/gQT7PP+F3sJzj/S/NWJenoMawAh0AF7fGqppAoSkWtlQikr9kSMPJwvGIqGLOi70gsYKnEvLucXTkltYHC3KEvgWtcgqB3s6nfucxTmTz0WkpjzEWzlmgS7j4EH9ETdOwVz7357xaCpm5KFc5J4/aemnhsRFv2OBDdjVejQ/VByJzLF0XTqEyaK4YRDiDJeCbeR5ftLawCKcBUrY+W/K3Z78aAMz6r7cmYPg5cGs/pm3BPXucBXeCAnx+iAAA=",
+      "color": "#bd5750",
+      "caption": "Red top, dark shades, and main-character cool.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "23-diner-cherry-skirt.jpg",
+      "type": "image",
+      "src": "/media/reel/23-diner-cherry-skirt.webp",
+      "srcSmall": "/media/reel/23-diner-cherry-skirt-1200.webp",
+      "w": 2000,
+      "h": 2667,
+      "blur": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAABwBgCdASoYACAAPu1qr1CppaQiqAqpMB2JbACdMoR11vM5OF2wMB/Be2DIBw5Li6UDg2zUrGHYSztTzoAA/rI+hN/oEXGcHbQVFGZDJFYsOrKvi5mmZTOSjLfuv0A+Pk8KG4hWDLJPNXEPEyMYaMdxEYRzj7X8gvr/j71RspinCENv26DuKyzhqGgWL6L9MsLu+9AAcnDfyN6U7bIzsC37zxanWR5i1ILfsm+rEzI92tikjzUBuXQcsf77cvayLA4aIp28GyUBSTKvfLLl5oCnT9/MNVgkyDDhYEyzDKrXMQkuhAI6Bf5iVgFVblDFpl/Blv/yflftdJnFllu/re5+CdCT5WgUPYe2nalzFPU/EYvEkv6ok41IVBxnEXPw+BLQAA==",
+      "color": "#cba67d",
+      "caption": "Red top and cherry skirt on a favorite day out.",
+      "focus": {
+        "x": 0.52,
+        "y": 0.38
+      }
+    },
+    {
+      "file": "24-steps-plaid-selfie.jpg",
+      "type": "image",
+      "src": "/media/reel/24-steps-plaid-selfie.webp",
+      "srcSmall": "/media/reel/24-steps-plaid-selfie-1200.webp",
+      "w": 2000,
+      "h": 1125,
+      "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwAdBYbLwxr5dl9gAA/tChRBBvEssGOINm9sn42kLqMeT0s0gkMLFAQjj6cW6m1k3rH81mqGmpBQ0FJMYFKSuxHRIsghWyvRwhZgRCDnkgofm1WIyO/hBUOyk7Xv2ihJIi+4W3zrQqdStWfC6IY3S87er8Vl/C530Sv1uELZWtc/UGxrWL+taZTlVqJKYvDIO2qSzhSavdAkF2B2AAAA==",
+      "color": "#98705b",
+      "caption": "Sitting together at Bandstand in plaid and white.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.45
+      }
+    },
+    {
+      "file": "25-book-plum-cardigan.jpg",
+      "type": "image",
+      "src": "/media/reel/25-book-plum-cardigan.webp",
+      "srcSmall": "/media/reel/25-book-plum-cardigan-1200.webp",
+      "w": 2000,
+      "h": 2667,
+      "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAADwBQCdASoYACAAPuVepk2pJSOiMAwBIByJZgCdMuI6A0otbHARms9W7XQARahLGPO2eJLue26EAAD33eFx9mN/6dqr1vlfPkMqKLpzdXI4oZZey0Z52i6Qhr92ZR879mM+v0L3tMAqT9WvoW7IiQE20vwhzA+Hdnd3DQ4z16LCrkBZQYEVCviSEouFJGHmSnAT1RqCzgGBk8EpKmoG9Zz6tATNifxyAtlTiKLHG7wtWhySVNa18UeIcRq+L8etC2PRNsLhShiByoJTlU1vDDX8tib4pfMIvAYRgpWkeiXNHsAA",
+      "color": "#a5866d",
+      "caption": "Looking up from your notebook with that soft smile.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.38
+      }
+    },
+    {
+      "file": "26-tree-leaves-couple.jpg",
+      "type": "image",
+      "src": "/media/reel/26-tree-leaves-couple.webp",
+      "srcSmall": "/media/reel/26-tree-leaves-couple-1200.webp",
+      "w": 2000,
+      "h": 1125,
+      "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdEfqi2O0ZsXzZRp22dyLAAPtoTQUbc6UhZV+fJ1F9yq+khvPGO/drWzupEEtCd0r8u3rRtZObaSNXi2sMoqhv1tLAfGT0UuaM2P7oyb2tAMwlX0ZeZJucit/72cqLF6fdfBXH5NniMQwwfTdOTiKmx0gOjw0J/zbtqPA9TNAFrZOmOsD3dPK/NZcPjTdRFxiJlhBZ4rAoVjn5ZPD4CGs0SwAA",
+      "color": "#9d8c5c",
+      "caption": "Under green leaves, both grinning into the lens.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.46
+      }
+    },
+    {
+      "file": "27-happy-banner-table.jpg",
+      "type": "image",
+      "src": "/media/reel/27-happy-banner-table.webp",
+      "srcSmall": "/media/reel/27-happy-banner-table-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAABwBgCdASoYACsAPu1mqU8ppaOiKqwBMB2JZgCdMsGJSBHUVgugMTcXBf5aes4TxoOzLEYZYmB/txG6SwAA/XZ+8kYDIabOOpitOruRMg0p+vISoRpgF6mNmc6WcQUCtYh1JxcvGauyVatll6DVLBhx16lfXvU1oJsJAMdwDZ32AD3vwbKAymAHz/pnYZXcn5tFSHd9nRgwnaCcwjj04cRTdhXfksGUefQ5DMtuY8WxCujzqWn5S5lnMcujprtHRU8u8DqA6xgWrx9X4QYEDn37JoIB0W1pxQAsyb0DRzbm+kiiNniyLzRyjPonATD5L74bZGwLeSVK5k+ym6JI9fvkOq9IbDtekHK42Ag98ZlaXqgDJzBdp2yBS+OENWg/MHAAAA==",
+      "color": "#b6774c",
+      "caption": "Striped shirt at the cafe right under the banner.",
+      "focus": {
+        "x": 0.52,
+        "y": 0.4
+      }
+    },
+    {
+      "file": "28-coastal-pink-cap.jpg",
+      "type": "image",
+      "src": "/media/reel/28-coastal-pink-cap.webp",
+      "srcSmall": "/media/reel/28-coastal-pink-cap-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAADQBgCdASoYACsAPu1srFEppaQipWzJMB2JQBOmYAaqA28TZ1fze5cei2f/odpkaruJOLYVP08MI1WT8gn5NaAA/usYdZFF1/qFTTBTIJidtoXbEu8d6y+KHfheoOmyHaIyihp1gYL93P/H88m9J1YDFOEx44cOD3sYNB65LyDbR1hhLpWqfz23swhgWy/lpMarYh+iA7CEx0U/dnbmnQGT21DmuBqhoo2mf8QzFyqnlEj/nO+Sfc3r27ok2L+5s1rqnNAnN8dNGPOteV0+7IX0rYnZpmRYIzYkQFYjdgm2Ho2E3AFAtfxHD1392d2DpTJis6O7HrPkAA==",
+      "color": "#a6a6a4",
+      "caption": "Pink cap and sea breeze along the promenade.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "29-tree-branch-bag.jpg",
+      "type": "image",
+      "src": "/media/reel/29-tree-branch-bag.webp",
+      "srcSmall": "/media/reel/29-tree-branch-bag-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAACwBgCdASoYACsAPu1qq1CppaOiqqgBMB2JYgC90zQLqATmGdF6YggGajNo7GTzaIFxH251oFanjm0c+S2TAADukoaURVBGDIEHnOwx9dlRTEXyXCn6NjL12kO4bD/mGE9aGWrflPbJVjE4KP/m3lgzyU31KArvAFmARWPju/JoxwJBBiKB+9e9lSSbt9+floi2oP2k8zAgg1Zyxp2ttTHb6fAYDGERTdsMFv7QCGnznXemb1wgZX/THBsxYLRM5wetbQo0Y75OCRDf1AApv0kWKqP1uSWczet02OOVFTtgXBKfsI5H8oUjflgHCd0R73Ax8i7lvMG3A2QHxYse33thnLZo8YWtGoIo63erklHC9UlztcdaFkIwJME2ZTChTCTEQNqQcA/dva90XHVB8bB1UxLlBemdY8e1wAAA",
+      "color": "#787441",
+      "caption": "Perched on a forest branch with the maroon crochet bag.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.46
+      }
+    },
+    {
+      "file": "30-sea-link-hills.jpg",
+      "type": "image",
+      "src": "/media/reel/30-sea-link-hills.webp",
+      "srcSmall": "/media/reel/30-sea-link-hills-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAADQBgCdASoYACsAPuVaqU2pJSQiMBqtUSAciWYAnTL7iSQ/asH1aZa81o9FArNJfSGX4+WVFlbPdDXLlS9wyIAA/tPK9ENhv/l0QTUwTLpaCAZC3TF4zyFGp05cBRDX8deHS0eYDEGhIchE6Oh8NG1OgZNiQ2tfnjj0P8iFIq8eyV5qN0BDLTCNPqhFOVqY9q8BIXA+UGeBcmL8Ae08goMVRH/+PcwDhjYayLDkrLdFQlFBB+dJlLjOZCqGv7RO2TPk+neFmzC6eAdAtNG54daXWsPDdhzu4sXJGAAA",
+      "color": "#91987f",
+      "caption": "Green hills below, the sea link stretched across the bay.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.48
+      }
+    },
+    {
+      "file": "31-banyan-tree-selfie.jpg",
+      "type": "image",
+      "src": "/media/reel/31-banyan-tree-selfie.webp",
+      "srcSmall": "/media/reel/31-banyan-tree-selfie-1200.webp",
+      "w": 2000,
+      "h": 1500,
+      "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoYABIAPu1sqlEppaOiqAqpMB2JYgC294Dx/KsCJ+CgZ0Z7f5IAd9zDhAKF5x76YU4mrUQAAPq4rlMTpNLt7a7fRz2866IXtgWAEimgxgahOeTC/F62g7xVqwSm4kmfoq5Fsq8GtuG9nxRxLwxJU8koXcQc5dgz1BJmF2SYXLh+BiuxDAdpn+GRvb6adG7e2i030NIdxo7lDfFgz8v/UlVO4C5xXLuHwZ9pQKuHmASq1KD7aW5icOFkac+fmuK8KAVRQDVxDSfuObkVimwrh+rEoFzKJuw/TRfhdaDsSW0im6gA",
+      "color": "#8e825d",
+      "caption": "You smiling for the selfie while I climbed the banyan tree behind you.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.48
+      }
+    },
+    {
+      "file": "32-bandhani-couple-selfie.jpg",
+      "type": "image",
+      "src": "/media/reel/32-bandhani-couple-selfie.webp",
+      "srcSmall": "/media/reel/32-bandhani-couple-selfie-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAADQBwCdASoYACsAPu1eq04ppKQiKrgN+TAdiWwAnTlBU7XOBJiCEkcgohdiWer+KVAQbbIbmVsILCBYLanEa1g1zEnj/F+SAAD+ubIIoCICb3peVKwnXMZ1F2al8Zbn9flla/Nqg6bnW1Pkskb8zlbV+zPhlKnyN0RHH8LxAAzjxrQuh8VScDwh8SIsfw2iD14X4wZbuhszq8QEEun69WRxff4iawikl8+zfD5ZjklxLS0HF+jKHis9e6u8dMS3997k0bZlJ2S/zLruZ6Uw3J4tXMmFfY/EBWm0Rc9AJR6CVUt29pHk86co//P9pqBAfzIaSsrd78kQ6VSlG/LJQ7J6iJjUKEiPbSekY8BEIhOmrUag5P1VUNBG3i7KJ5LYn+n/fwcs2HuLoLFlJg66GsN75FM6TljkAAA=",
+      "color": "#834e38",
+      "caption": "Matched in black and warm festive colors, side by side.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.38
+      }
+    },
+    {
+      "file": "33-mehndi-chin-gaze.jpg",
+      "type": "image",
+      "src": "/media/reel/33-mehndi-chin-gaze.webp",
+      "srcSmall": "/media/reel/33-mehndi-chin-gaze-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAAAwBwCdASoYACsAPu1qq1AppiOipW5hMB2JZACxH8LAa8P3s5O2TSMSwK3uGUzzfLdZWrxpp4i5S9A+t1bWyPDvT8AA/tNgU0zicv0thSVqwCJzTKLFLbY20ABNLO9V2tabacKzW3J5wLrJ3WDG3RIklcOZ2CpaT77XbmnB/6UnYGXiYP68D6vJ5wPZIY17/c57ePUQKujytlKgGplmxQtyMy+R9jqZUgVVEmgKzt2eVlzfbWX3UQVdzupzjH7WPv/tTNSAP13OubOxda5W4nPSnEyYClLZlJ9VoHQamlm+AZrj1TLnWN/lN7rWF69H4SQeIz09nNMA196x0ALaEB3QMV4Jq2LXGu2AwKQnIy3xBr7pKIA+xRXBibkA8ULny5fATDtQswZyLz3wbDdLqr78VS3vflRX+8mPYw3RX+3d6y8AAAA=",
+      "color": "#b68d70",
+      "caption": "White lace, pearl bracelet, and henna resting under your chin.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "34-cherry-canvas-art.jpg",
+      "type": "image",
+      "src": "/media/reel/34-cherry-canvas-art.webp",
+      "srcSmall": "/media/reel/34-cherry-canvas-art-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAAAQCACdASoYACsAPu1mq1CppSOiqrgMATAdiWgAsR88d/2JLWX0Je+SH07Za/cJKC6ykK7JTTfdzuwepK6varRaNrnsDe5xeN1QAP7U/jMIj9hx4V+vKSnOvaEop1pqXtbImcDOzvpwMGTEhMhzAs+jo/G3aJyuzBbDUCAkofxcq6UXj5tjnluXfFjoMUbPAFvgfZ23bJc4GLdxaGtQJ0tQ7vL/GJPchJiCb6F4Q4p1x5dlj8rCvuUo0l3dvaPom4e3f6X7GuyPsetoaoqNQCd44LhTzZsSzzg4s/k5LVcK8E861OSjbfVqO7qsty4LAV8N3kVTmG0v1dfp2FZrZ1dJug2F3J3/WM9eAdrSZjevd0DI8KQs0DIA8xBwKz8MmH2L5dmQfPYfrvspq7hfvPOWwsSHkmK9pg5EOz4BPQwWrNoczgOQaSj9SvTi3Whk9eLde/V8tg4WXbsUl2nAlvWGp0zUZMNXuP6h8oQhQUth0q+AAAA=",
+      "color": "#99806c",
+      "caption": "Matching your cherry shirt to the cherry canvas you painted.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.38
+      }
+    },
+    {
+      "file": "35-ocean-shore-hug.jpg",
+      "type": "image",
+      "src": "/media/reel/35-ocean-shore-hug.webp",
+      "srcSmall": "/media/reel/35-ocean-shore-hug-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBQCdASoYACsAPu1qrlIppaQiqrgIATAdiWQ8hRzBNu4AAsoZRdGxN63mvRbtS1IlI8i1TwuIAPhX9Lxn/qFPoCf/LP98k62Yxs/+Ur2uZAFxZzg5Sw0NRL1BZvGPv7aECl2SYaSJPQxHNLNx/uqFBT0/n0An8rO6LRZKyJC6yKojLky7ezwuOJc4ovCsiD+/B8oJBlrlcR4Pi6mrVW7hr7I5+Lz5zsOz1Ts5zfOFWbuq4lSCzZTB+gGYWPgi3aAAAA==",
+      "color": "#6084a0",
+      "caption": "Barefoot along the beach under clear blue sky.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.45
+      }
+    },
+    {
+      "file": "36-night-flash-closeup.jpg",
+      "type": "image",
+      "src": "/media/reel/36-night-flash-closeup.webp",
+      "srcSmall": "/media/reel/36-night-flash-closeup-1200.webp",
+      "w": 1179,
+      "h": 2096,
+      "blur": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAADwBgCdASoYACsAPu1urlIppiQipWsxMB2JZADHX684QMaWWbXKcCwhu7Zk803bWPCZLZd4DHXnl+1B/zNCjIwAAP77ZtPrJ+ExLfU4lkOhg4MiqRv/KHpE3ZfrwzwugAJWhGrvuXctTGbpJlJl4VqeJ+fIJi96+aSEGCNwBjLUJyxWcLAbaq0iVpQhAdEPrn0yIYySxFhh0rFteUGNXj99iWy+m8ijFqlr5gwe2craOGAg/O2JT7aXxZO/KhQ/CDmTR4B5x3D8IEb/i2GJeSJLA5ngVTHTZQgTW5aSjfXBQetLm9gf0+CwUqaIsUwpDDzihE6EFbOVkqFeDBn/wgAA",
+      "color": "#765f4b",
+      "caption": "Shoulder to shoulder in warm golden filter glow.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.38
+      }
+    }
+  ],
+  "cast": [
+    {
+      "file": "her.jpg",
+      "type": "image",
+      "src": "/media/cast/her.webp",
+      "srcSmall": "/media/cast/her-1200.webp",
+      "w": 900,
+      "h": 1600,
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAABwBwCdASoYACsAPu1wr1IppqQiqrgIATAdiWYAtRs9xyAPK6BZ07tP1K1FHio0Ur4sbn0tFt30M1PO0/1kOIMGylv/wADNoEuWdx3F5+RfnfI5vpm4nMYgTgD54T0AJfEqFZsSBxUhsALLBJmUL8Pg/6R28/ymo0PWtmKYll9zFuFsJVqiNV6EtPggUtGzF7uyVexBz7G/kxCQBGbNi/z6IFNWgmTJDDcNc0ABJBbhV783ITK7jAt3KYp+NLn0pt6Y6YoCF44IY/TsekU/BQTF6TduDpPKZ7vAxiJS9ZRJ3ikpRbGI1tosDtsbu92yJvCXCBHLNmdO3hKYueBJh5xWfjs2xBYIHXee4IDtIKfzxZFit6HAPK9ocbhoKbZYmVfQZHMxEF28iWAiQ8yqd1NbsFgTlKH8yKwliAAA",
+      "color": "#806b5a",
+      "caption": "Shabnam.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.34
+      }
+    },
+    {
+      "file": "him.jpg",
+      "type": "image",
+      "src": "/media/cast/him.webp",
+      "srcSmall": "/media/cast/him-1200.webp",
+      "w": 1080,
+      "h": 1920,
+      "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4IE4BAACwBwCdASoYACsAPu1qqlAppiOiqrgMATAdiWwAsR8kvbtKfbfu1DN1Bu4Nrl0/z9XQY7FAbHsFJTWUNeDj+LPlDWFKUTZgAP7J/JvHwgr5J2sXF1E3ZIovFGnTc5U0HS/o/CmfVCLSWV+pN4+Ku/ceAyhgGFa/XH9jek0Ahz07W8qDXrIyEfiHNLVwfOA29lJoIyKrwOoS6HHXelwPNJhyvFy/EvHmmpbrCPAHR7iQrVrIEgchvh4TkyfD6MnZKtizj5wFGTBjdRok7gP/NXi5cZDli4j/8z1ogx2sBMhVjlGvH47yCzLe2AaUukxNstOYiqYuR5QI7WE4FyW28MiCG1t7N5GTgtqQ06o2uZFZknSh0qs+/8r/ByRwrHrxJNpqfRvFYBCx25UCKru5XH9ndRM53+dl4TY8zVW026+BcvD1TMpBzik6jzXpeAAA",
+      "color": "#95775a",
+      "caption": "Umair at the cafe.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "outfits.jpg",
+      "type": "image",
+      "src": "/media/cast/outfits.webp",
+      "srcSmall": "/media/cast/outfits-1200.webp",
+      "w": 1080,
+      "h": 1920,
+      "blur": "data:image/webp;base64,UklGRj4BAABXRUJQVlA4IDIBAADwBgCdASoYACsAPu1mqE2ppaOiKq35MB2JbACdMyrD2F4osAk09iZR5IGPhg38kxWvJ2HopN1kn9ftn6Bm6FAAAP7hIDeSpdBAvwunPmb4jzw719JsWVI33Ngl8Tsj6YaPLw1/bcSw8xuVbWsSIcyGRPXtsAjLK+NjT1ao9HmmqZ6M/KBn9YPdd8jN+CN1hjZL01V7oi3wJgQ/gymRCHY4F+FVM1TkXKC2HsYlsQDWApY7lS1VXpWPagwbl09meJOToz0/d5oHvO1DawNuP/H/P1h5odKRA41NOsb4Ehxgt8yHtd1buUlC5qMT8DL21WAhUWhXrwauPuvX8ZcxCT9a/vO1GA2spyONA86s6ODXgVfJVg0bQFKFfR6opxz2o9SjxUQ7TcOv+n9f/i2BHT/3gAA=",
+      "color": "#b2ac8d",
+      "caption": "The Outfits.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.35
+      }
+    }
+  ],
+  "backdrops": [
+    {
+      "file": "01-starry-room.jpg",
+      "type": "image",
+      "src": "/media/backdrops/01-starry-room.webp",
+      "srcSmall": "/media/backdrops/01-starry-room-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBgCdASoYACsAPulep02pJSOiNVQMASAdCUAY7Ycr2n80zjCqRQFnX7xJHAXGKRcrTZd2rl/8z3AAAP71gJFZ5W7MSMLi6mZBUBHmpcSH5ctlCEwuvaXwFSl7NBHVF8l3CMONsMOYWkZKYHty/2YQm2kuUl28l0RR+qfizuo3UmIfTRIvL6huX5Eftw0/UjO15Rw2lKLZw4VYN1CoZafAAAA=",
+      "color": "#181721",
+      "caption": "Standing inside swirling stars.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.34
+      }
+    },
+    {
+      "file": "02-auto-ride.jpg",
+      "type": "image",
+      "src": "/media/backdrops/02-auto-ride.webp",
+      "srcSmall": "/media/backdrops/02-auto-ride-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAADwBwCdASoYACsAPu1sq1GppaOipWzJMB2JZgCdM0c6SdFjjvxGibSiN+KNDNPmAhF8cwVovsWxm/ljs6TWSvQeSlvM1JHoJYAA/u4a61AD67U74Bk7dumNGJ47GA2ZJ0J6Kt2RtvG3AyU7ZwSIOs/P/vMARVIG9thW/CXI4eGHmajtYuOEA3cTp2EmG9DtzRzxBuF3GlkakghwMds6ignjTiLqzmuB29E9L+PauwseItMmBTT/jI6WNdRXwZNZBijZ7ZXMtODWo9ld/ZdBPHHwmvF6zJokJtNOX4vZvEpIdc2VPGjO3+OzM143wnQCSxNOOwqU7FWflfQLS0ZCW2lhyDaJwU3MFJeqFRkFXjbv1yNX/xcmMjelIh8yhQbJzeM3WUDnJ6nsXxVhXsVujJJzx0RS9OOxPz+IYrgyNLWBXAHG7DZeFrxFatPCLa2QAAA=",
+      "color": "#999580",
+      "caption": "Wind in our faces in the back of the auto.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "03-auto-holding-hands.jpg",
+      "type": "image",
+      "src": "/media/backdrops/03-auto-holding-hands.webp",
+      "srcSmall": "/media/backdrops/03-auto-holding-hands-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRqoBAABXRUJQVlA4IJ4BAAAwCQCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTKEe1yBK21wNeRqym+dCYdXotiCNWPu+pSX11W/Id/TFfdXkN/ljqR/2DTXIfybf9lnIpaAAP7xEnUvZFj9uf1wZBxSydJOtfsKk8XIYtdoSAhcmrfSZKyADTr/SH0gkvyDevlWHv28TMOudShUnhjV9+CZGjjmPQxgarQxb7cIzcsU7p/qFpTaaUxMyfBiaoW/PhLZT3h3GCNyUpFddM10nIIIrWtSkyZ0+NJeiOXUOcJlxPT7DL5/0KZTVMPKNZPpKtYDHCvFEvH4w7LC531SHzJ3uT7xGlmuZ6vCOwAC11IxRFAvH+5D7jOzURaLeIAv3c2HOk7us0SfEDn36VyZ7lcqxzA764JVkc6XuLj9bJw4Kj529hNRrXPhkDTg83kQBYqmZ/OaL31tl9ASqs7SCADqn1GlmRuh3Q6VsK+b3lAHFQhxK0859wq2oq+nOdMuT41eEroNUYr/MeoJMvrsJnr6iE+jgkEd2MnW/GU/edBMLCzz1sukobXnH6LwAAA=",
+      "color": "#9d6861",
+      "caption": "Holding hands in the back of the auto.",
+      "focus": {
+        "x": 0.52,
+        "y": 0.35
+      }
+    },
+    {
+      "file": "04-kurta-smile.jpg",
+      "type": "image",
+      "src": "/media/backdrops/04-kurta-smile.webp",
+      "srcSmall": "/media/backdrops/04-kurta-smile-1200.webp",
+      "w": 900,
+      "h": 1600,
+      "blur": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAABwBwCdASoYACsAPu1wr1IppqQiqrgIATAdiWYAtRs9xyAPK6BZ07tP1K1FHio0Ur4sbn0tFt30M1PO0/1kOIMGylv/wADNoEuWdx3F5+RfnfI5vpm4nMYgTgD54T0AJfEqFZsSBxUhsALLBJmUL8Pg/6R28/ymo0PWtmKYll9zFuFsJVqiNV6EtPggUtGzF7uyVexBz7G/kxCQBGbNi/z6IFNWgmTJDDcNc0ABJBbhV783ITK7jAt3KYp+NLn0pt6Y6YoCF44IY/TsekU/BQTF6TduDpPKZ7vAxiJS9ZRJ3ikpRbGI1tosDtsbu92yJvCXCBHLNmdO3hKYueBJh5xWfjs2xBYIHXee4IDtIKfzxZFit6HAPK9ocbhoKbZYmVfQZHMxEF28iWAiQ8yqd1NbsFgTlKH8yKwliAAA",
+      "color": "#806b5a",
+      "caption": "That smile in maroon & gold.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.34
+      }
+    },
+    {
+      "file": "05-glowing-pods.jpg",
+      "type": "image",
+      "src": "/media/backdrops/05-glowing-pods.webp",
+      "srcSmall": "/media/backdrops/05-glowing-pods-1200.webp",
+      "w": 720,
+      "h": 1280,
+      "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABwBwCdASoYACsAPu1oqU6ppiOiKqwBMB2JZgC2+0zHge9spVpqyg2ejEth2682vWLh5gP6svpFSLafJeqja1cn2bqZQAD+6VSvXqGZRkXWtX8XGKIuP60UX19sZzvxvAAyWwMAHsc+1nhmuyGBiIa+38TdJ7haM1G+8lMJZgYAwcR9C/lQhKnWBMey29BRiYkNU9O4/yBCV/K1V1fMlhClfovdWKS5pz5Oys/WC+pwt2MgZ7xxIgyFmMV+643CX7zSYb3jgu7fhJi6y0BFzokClMBtq6Otc7K+4oebWOQZdOYYE+fyinOI/Wb63xmdk2DE4AM4ISPeWiHB4tMC/LXngu4A9lg9UtzpKVtUWWzLWxWtrguL+fpDbs9lKDvXVv4ikTznHeOluewsxGKgAA==",
+      "color": "#224087",
+      "caption": "Glowing in every color.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.36
+      }
+    },
+    {
+      "file": "06-banyan-climb.jpg",
+      "type": "image",
+      "src": "/media/backdrops/06-banyan-climb.webp",
+      "srcSmall": "/media/backdrops/06-banyan-climb-1200.webp",
+      "w": 2000,
+      "h": 1500,
+      "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoYABIAPu1sqlEppaOiqAqpMB2JYgC294Dx/KsCJ+CgZ0Z7f5IAd9zDhAKF5x76YU4mrUQAAPq4rlMTpNLt7a7fRz2866IXtgWAEimgxgahOeTC/F62g7xVqwSm4kmfoq5Fsq8GtuG9nxRxLwxJU8koXcQc5dgz1BJmF2SYXLh+BiuxDAdpn+GRvb6adG7e2i030NIdxo7lDfFgz8v/UlVO4C5xXLuHwZ9pQKuHmASq1KD7aW5icOFkac+fmuK8KAVRQDVxDSfuObkVimwrh+rEoFzKJuw/TRfhdaDsSW0im6gA",
+      "color": "#8e825d",
+      "caption": "Climbing the banyan tree while you smiled for the camera.",
+      "focus": {
+        "x": 0.48,
+        "y": 0.48
+      }
+    },
+    {
+      "file": "07-night-balcony.jpg",
+      "type": "image",
+      "src": "/media/backdrops/07-night-balcony.webp",
+      "srcSmall": "/media/backdrops/07-night-balcony-1200.webp",
+      "w": 1179,
+      "h": 2096,
+      "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBgCdASoYACsAPu1srlIppaQiqrgIATAdiWIAyrRc2t7F1YybX4nuE0xpLUTN67nMwbFp1NGOMiyA7mQA/vtmP2d7UAt6diz1buQLjyFkiZ75ejs7rBXvJDmiPmDE7Ks2dNKxNb95LE047xh1GBmucrp0dxNjpCaZL2RT8ctjyzdXrc1mOowhjpt5sxFyKMuPdDJLqxfWt4nK99n+z0Ga8UGdYHlXw65xBnAjKpm6UBgzBPfY2tyK+JpSDxyqwIt2CfwLh8KoYnyrefocot9ETWJ98xmvuwRxlWAybWbNSNm76N6AAA==",
+      "color": "#53493d",
+      "caption": "Late-night balcony flash together.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.32
+      }
+    },
+    {
+      "file": "08-magenta-pods.jpg",
+      "type": "image",
+      "src": "/media/backdrops/08-magenta-pods.webp",
+      "srcSmall": "/media/backdrops/08-magenta-pods-1200.webp",
+      "w": 1242,
+      "h": 2208,
+      "blur": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAABwBwCdASoYACsAPu1kp02ppaOiMBqqqTAdiWZMAFRd1w3tqZ6J1O8jSMYJ1JcWgz8a7BtXHL4H39WiYooovsISNkmaAAD+8EDAZymvBIusOXoawuTpu4gDRb95U0V5u73qsa/4bbhdenFS9oA0U/4xlsQCbo8MIzRLG9WiHXDUecAIZm//I7BylDP/Dwyrga3F8EFuGTOnH0iWUdl/SWxg5io7nU8cnnCt53hfKfA4Inp0o5d7nJAkiEl3wEBsdFqv9A622A7UboIYLwtuVQJBOoY7Msp8e/ZAsErJMInsnTcUQjx3PdGUN2bFg0i4BrVfscnz62OiuUQOtqY/kL4kYSrA5RxuyVOSAAAA",
+      "color": "#5a0d1f",
+      "caption": "Glowing under magenta lights.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    }
+  ],
+  "confession": [
+    {
+      "file": "confession.mp4",
+      "type": "video",
+      "src": "/media/confession/confession.mp4",
+      "srcSmall": "/media/confession/confession.mp4",
+      "w": 1280,
+      "h": 720,
+      "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoR3ACP9tmS4COC53I9rAAD4oGjcLCSrw+oZkxKnUPWebXurqk2BsDF/T2F9RkNPXkd0BV8jGDe+jJTO8GQMeLs5bFSgHHOHfMyj2+mx4MXX6qX34RUpNInzy3+jqcOWggud61e9RVFoXhNMOAAAAA==",
+      "color": "#a49881",
+      "poster": "/media/confession/confession-poster-1200.webp"
+    }
+  ],
+  "audio": [
+    {
+      "file": "chaar-kadam.mp3",
+      "type": "audio",
+      "src": "/media/audio/chaar-kadam.mp3",
+      "srcSmall": "/media/audio/chaar-kadam.mp3",
+      "w": 0,
+      "h": 0,
+      "blur": "",
+      "color": "#08090d"
+    },
+    {
+      "file": "hai-apna-dil.mp3",
+      "type": "audio",
+      "src": "/media/audio/hai-apna-dil.mp3",
+      "srcSmall": "/media/audio/hai-apna-dil.mp3",
+      "w": 0,
+      "h": 0,
+      "blur": "",
+      "color": "#08090d"
+    },
+    {
+      "file": "ishqa.mp3",
+      "type": "audio",
+      "src": "/media/audio/ishqa.mp3",
+      "srcSmall": "/media/audio/ishqa.mp3",
+      "w": 0,
+      "h": 0,
+      "blur": "",
+      "color": "#08090d"
+    },
+    {
+      "file": "tera-hone-laga-hoon.mp3",
+      "type": "audio",
+      "src": "/media/audio/tera-hone-laga-hoon.mp3",
+      "srcSmall": "/media/audio/tera-hone-laga-hoon.mp3",
+      "w": 0,
+      "h": 0,
+      "blur": "",
+      "color": "#08090d"
+    }
+  ],
+  "starter": {
+    "images": [
+      {
+        "file": "film_city_twilight_1796070256004.jpg",
+        "type": "image",
+        "src": "/media/starter/film_city_twilight_1796070256004.webp",
+        "srcSmall": "/media/starter/film_city_twilight_1796070256004-1200.webp",
+        "w": 1376,
+        "h": 768,
+        "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdAB4dY7cJmbAA/t4dUqE44NCTyAcHiKZ67QgqWC8O8B7OV458NYKOG0amro3Z2GcUoUHEMJoF9vC/bIuYTuEmWDtkr/mg85vwrue0GgH40ZIRnB/tl02Z4YvoV2NdAAAA",
+        "color": "#393620"
+      },
+      {
+        "file": "film_coastal_walk_1796070255361.jpg",
+        "type": "image",
+        "src": "/media/starter/film_coastal_walk_1796070255361.webp",
+        "srcSmall": "/media/starter/film_coastal_walk_1796070255361-1200.webp",
+        "w": 1376,
+        "h": 768,
+        "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JagCdMoADNc+ajTXdxxLgAP7oGwWHZ1Cuw81vZxXYiAeGdkjrDD4Hf7KDGmXpVIUNTkatbMpfxD+NDZ6GEsKH7BvOeffc8QwDyZQqn0NvyrY0g9Dg3EDkFyJWM/4o70juUA8KJEWOrEt3bRPlmD9yEOQFxIAnS8AAAA==",
+        "color": "#9b754a"
+      },
+      {
+        "file": "film_golden_cafe_1796070255348.jpg",
+        "type": "image",
+        "src": "/media/starter/film_golden_cafe_1796070255348.webp",
+        "srcSmall": "/media/starter/film_golden_cafe_1796070255348-1200.webp",
+        "w": 1376,
+        "h": 768,
+        "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JagCdMoR3JoADKyzIKuAEa7PAdAAA/ux+dRAPMOflvKxsZvMpx43/LcdlmVeMrtbvc9ct8HJGLBrpZzwhS/AT+C9tqmXJo7LITS+7OIEPdPcShTj5ILhwpT1mcBJWipdijvQE+Ta246TrjySXjsux4OuR9nqq5NGvSdCwOOYB2iUrvvoMl8HzTKteLo3/3jfKrV+3RHfV1SjXjHNqg0QA",
+        "color": "#836641"
+      },
+      {
+        "file": "film_her_silhouette_1796070256693.jpg",
+        "type": "image",
+        "src": "/media/starter/film_her_silhouette_1796070256693.webp",
+        "srcSmall": "/media/starter/film_her_silhouette_1796070256693-1200.webp",
+        "w": 896,
+        "h": 1200,
+        "blur": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAABQBgCdASoYACAAPu1qrVCppaQiqAqpMB2JaACdMoR+JwGroasnMDC9LHsBqN0YMoLL8iWlJJZ+l03HfAD+8qQNHP71fRwHR3pjfI3usPBCOEHy6h9ETce4ZG6GRnkbZMEV1moyB85E61zxNEsPhwJeCMDygd94vKez6gw3Q+zLR7cwTx1K1vz7Dxx+rK8cXyupyqJFgWDuzhQtuD1qrP/5TxDt3w43CTQoSXY7RVVZ531cUu7O+RUz+kVDRX/4dj6a+lDImCm735896v7PmWQm6U+R8sQeSlV0AyQYuFYP5VoDO3JABMqka84pse35QEXO3LPLxqnXugNDsH0nFZK6OAAAAA==",
+        "color": "#705738"
+      },
+      {
+        "file": "film_sparkler_night_1796070257947.jpg",
+        "type": "image",
+        "src": "/media/starter/film_sparkler_night_1796070257947.webp",
+        "srcSmall": "/media/starter/film_sparkler_night_1796070257947-1200.webp",
+        "w": 1376,
+        "h": 768,
+        "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYAA0APu1iqk2ppaQiMAgBMB2JagC7AYv03FHsHJLpEXr5AAD+8qQQJlVvMZuVaM11XUOBNPb6KL7nFxqNPXy6UVDSHF59ALUAAj6ldvArekumwsUwV2p34mV/bgwNEE55jxHsQnokDM8Dy9za/vJvELTsPFpNcqEjOGgA",
+        "color": "#2a2017"
+      }
+    ],
+    "clips": [
+      {
+        "file": "look-01.mp4",
+        "type": "video",
+        "src": "/media/starter-clips/look-01.mp4",
+        "srcSmall": "/media/starter-clips/look-01.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdAB4dY7cJmbAA/t4dUqE44NCTyAcHiKZ67QgqWC8O8B7OV458NYKOG0amro3Z2GcUoUHEMJoF9vC/bIuYTuEmWDtkr/mg85vwrue0GgH40ZIRnB/tl02Z4YvoV2NdAAAA",
+        "color": "#393620",
+        "poster": "/media/starter/film_city_twilight_1796070256004-1200.webp"
+      },
+      {
+        "file": "look-02.mp4",
+        "type": "video",
+        "src": "/media/starter-clips/look-02.mp4",
+        "srcSmall": "/media/starter-clips/look-02.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JagCdMoADNc+ajTXdxxLgAP7oGwWHZ1Cuw81vZxXYiAeGdkjrDD4Hf7KDGmXpVIUNTkatbMpfxD+NDZ6GEsKH7BvOeffc8QwDyZQqn0NvyrY0g9Dg3EDkFyJWM/4o70juUA8KJEWOrEt3bRPlmD9yEOQFxIAnS8AAAA==",
+        "color": "#9b754a",
+        "poster": "/media/starter/film_coastal_walk_1796070255361-1200.webp"
+      },
+      {
+        "file": "look-03.mp4",
+        "type": "video",
+        "src": "/media/starter-clips/look-03.mp4",
+        "srcSmall": "/media/starter-clips/look-03.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JagCdMoR3JoADKyzIKuAEa7PAdAAA/ux+dRAPMOflvKxsZvMpx43/LcdlmVeMrtbvc9ct8HJGLBrpZzwhS/AT+C9tqmXJo7LITS+7OIEPdPcShTj5ILhwpT1mcBJWipdijvQE+Ta246TrjySXjsux4OuR9nqq5NGvSdCwOOYB2iUrvvoMl8HzTKteLo3/3jfKrV+3RHfV1SjXjHNqg0QA",
+        "color": "#836641",
+        "poster": "/media/starter/film_golden_cafe_1796070255348-1200.webp"
+      },
+      {
+        "file": "look-04.mp4",
+        "type": "video",
+        "src": "/media/starter-clips/look-04.mp4",
+        "srcSmall": "/media/starter-clips/look-04.mp4",
+        "w": 960,
+        "h": 540,
+        "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYAA0APu1iqk2ppaQiMAgBMB2JagC7AYv03FHsHJLpEXr5AAD+8qQQJlVvMZuVaM11XUOBNPb6KL7nFxqNPXy6UVDSHF59ALUAAj6ldvArekumwsUwV2p34mV/bgwNEE55jxHsQnokDM8Dy9za/vJvELTsPFpNcqEjOGgA",
+        "color": "#2a2017",
+        "poster": "/media/starter/film_sparkler_night_1796070257947-1200.webp"
+      }
+    ]
+  }
+}

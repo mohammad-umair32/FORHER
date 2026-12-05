@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08090d;
+  --color-shadow-teal: #0e2a33;
+  --color-amber: #F4B26A;
+  --color-tungsten: #FFD9A6;
+  --color-cream: #F6EEDF;
+  --color-blush: #E58C99;
+  --color-film-red: #B3202A;
+  --color-muted: rgba(246, 238, 223, 0.60);
+  --color-bars: #000000;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ink);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Subtle dark-mode optical clarity & accessible focus rings */
+  :focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 3px;
+  }
+}
+
+/* Film grain stepped transform animation (disabled in reduced-motion) */
+@keyframes film-grain-steps {
+  0% { transform: translate3d(0, 0, 0); }
+  20% { transform: translate3d(-4%, -2%, 0); }
+  40% { transform: translate3d(3%, 4%, 0); }
+  60% { transform: translate3d(-3%, 3%, 0); }
+  80% { transform: translate3d(4%, -3%, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.film-grain-layer {
+  background-image: radial-gradient(rgba(246, 238, 223, 0.08) 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+  animation: film-grain-steps 0.9s steps(2) infinite;
+}
+
+/* Soft candle flicker (slow, non-strobing) */
+@keyframes candle-flicker {
+  0%, 100% { transform: scaleY(1) scaleX(1) translateY(0); opacity: 0.94; }
+  33% { transform: scaleY(1.06) scaleX(0.96) translateY(-1px); opacity: 1; }
+  66% { transform: scaleY(0.95) scaleX(1.03) translateY(0.5px); opacity: 0.88; }
+}
+
+.candle-flame {
+  transform-origin: center bottom;
+  animation: candle-flicker 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .film-grain-layer {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .candle-flame {
+    animation: none !important;
+  }
+}
+
+/* Safe area helpers */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+/* Hide scrollbars cleanly in horizontal touch strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

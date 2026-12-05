@@ -1,0 +1,6 @@
+{
+  "name": "For Shabnam · 21st Birthday Film",
+  "description": "A golden-hour 35mm birthday film made for Shabnam by Umair.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

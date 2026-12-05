@@ -1,0 +1,1137 @@
+====================================================
+MY DETAILS (builder: read these first, they feed data/config.ts)
+====================================================
+
+Her name: [HER NAME]
+Her nickname for the site: [NICKNAME]
+My name: [MY NAME]
+Her birthday (the day she opens this): 2026-12-06 (she turns 21, so 21 candles)
+Her birth date: 2005-12-06
+My birth date: 2004-04-09
+Date we got together (optional, for captions and credits): [YYYY-MM-DD]
+Songs I will provide (name + artist): [SONG 1], [SONG 2], [SONG 3], [SONG 4]. I will tell you which scene each belongs to, and a start time if I want a specific part of the song.
+I will provide: [N] photos of us, a few photos of her alone, [N] fit-check clips she sent me (2 to 5 seconds each), two moon images, and a custom confession video recorded later.
+
+Everything personal lives in /src/data and in the media folders, never hardcoded in components. I will rewrite all copy myself, so write warm, short, non-cringe placeholder text and mark every placeholder with // TODO: replace.
+
+====================================================
+GOAL
+====================================================
+
+You are a senior frontend engineer and film-minded creative director.
+
+Build a birthday website for my girlfriend that feels like WATCHING A MOVIE, not browsing a website. Scrolling is the playhead of the film. She scrolls and reads (subtitles, title cards, text messages) while she sees photos and videos of us, with a score underneath that changes scene by scene. Emotional, cinematic, personal. Awwwards-level polish.
+
+She will open it on her PHONE. Mobile is the primary target, desktop must also be excellent. Tablet only needs to not break.
+
+Arc of the film: she buys a ticket and takes her seat, the lights go down, we see her (fun), we see us (tender), an intermission with a birthday wish, then the heart, the hands, the two moons, and finally my confession video. Then the end credits.
+
+I want it BIG: many scenes, many moments, plenty of features, but always smooth.
+
+====================================================
+ALREADY BUILT ELSEWHERE: DO NOT BUILD OR RECREATE THESE
+====================================================
+
+I already built a different project ("Happy Girlfriend Day") with these features. Do not repeat any of them, not even restyled:
+- loading screen with a beating heart, typing-animation hero, floating hearts / petals / particle fields
+- vertical story timeline, polaroid photo gallery, live love counter (days/hours/minutes/seconds)
+- 100 flip-card reasons, click-to-bloom heart garden, floating secret-letter envelopes, "open when" letters
+- notebook-paper promises with handwriting animation, typed final letter
+- "Don't click" button with confetti/screen shake, night-sky ending with moon, stars and lanterns
+
+Use film language instead: grain, dust, light leaks, lens flares, subtitles, title cards, freeze frames, credits.
+
+====================================================
+READ-ONLY FILES (very important)
+====================================================
+
+I will give you two finished standalone files: heart.html (a heart made of "I love you" in many languages) and gesture.html (camera + hand tracking). Treat them as READ-ONLY third-party assets:
+- Copy them byte-for-byte into /public/experiences/ and NEVER edit, reformat, port, or "fix" them, even if you spot issues. If you think something should change, tell me in your stop message instead.
+- They are embedded as iframes (details in the sections below). All integration happens on the website side.
+
+====================================================
+TECH STACK (decided, do not substitute)
+====================================================
+
+- Vite + React (latest stable) + TypeScript
+- Tailwind CSS v4 (CSS-first config, tokens in @theme inside src/styles/globals.css, official @tailwindcss/vite plugin)
+- Motion (package "motion", import from "motion/react")
+- Lenis (package "lenis", React bindings from "lenis/react")
+- canvas-confetti (dynamic import, only when needed)
+- react-icons
+- Self-hosted fonts via @fontsource packages (no Google Fonts CDN)
+- Dev dependencies: sharp (image and moon processing scripts), @vitejs/plugin-basic-ssl (HTTPS on the LAN for phone testing)
+- No router, no backend, no auth, no database, no analytics, no Lottie
+- Plain Web Audio API for sound (no audio library)
+
+Rules:
+- Install EVERYTHING in Phase 0, in one go. Later phases must not need new installs unless I approve.
+- Do not guess library APIs from memory. Check current docs for Motion, Lenis, Tailwind v4 and sharp before using them.
+- Static output only. Deploy on Vercel, Netlify or Cloudflare Pages (HTTPS is mandatory because the camera needs it).
+
+====================================================
+ART DIRECTION: "GOLDEN HOUR ON 35MM"
+====================================================
+
+You have full creative control inside this direction. Surprise me with taste.
+
+Look: a warm, grainy, 35mm romance film shot at golden hour, watched in a dark cinema. High contrast, soft highlights, quiet pacing, lots of black space. Not cartoonish, not template-like, not "Valentine's card".
+
+Color tokens (define in @theme, use only these):
+- ink: #08090d (blue-black base)
+- shadow-teal: #0e2a33 (cool shadows, light leaks)
+- amber: #F4B26A (primary highlight, projector light)
+- tungsten: #FFD9A6 (warm glow)
+- cream: #F6EEDF (text and subtitles)
+- blush: #E58C99 (small romantic accent only)
+- film-red: #B3202A (ticket stamp, curtains, sparingly)
+- muted: rgba(246,238,223,0.60)
+- black bars: #000
+
+Typography (three families only, for speed):
+- Titles, title cards, credits, intertitles: Cormorant Garamond (light and italic cuts, small caps for credits)
+- Subtitles and UI: Inter
+- Timecode and tiny labels: IBM Plex Mono
+
+Cinema language to use throughout:
+- Letterbox bars (top/bottom black bars that slide in and out between scenes; on phones keep them thin because portrait space is precious)
+- Subtitle-style captions: cream text, soft shadow, sentence case, 42 characters per line maximum, lower third; larger serif "title cards" on black for big moments; silent-film "intertitle" cards (thin double border, centered serif) for my written messages
+- Ken Burns camera moves on every photo (slow zoom and pan, different per photo), dissolves, dips to black, whip-pans, iris reveals
+- Film grain (a small tiled noise texture animated with transform steps), faint dust and scratches, soft vignette, warm light leaks (CSS gradients), subtle halation on highlights
+- Color grade BAKED INTO THE IMAGES at build time (see Media System) so phones do not run heavy CSS filters on big layers; only vignette and grain are overlays
+- HUD: film timecode top-left (like "REEL 2 · SCENE 05 · 00:04:37", mapped linearly from scroll progress over a configurable runtime, default 12:00), a slim chapter scrubber at the bottom with chapter ticks (tap a tick to jump), a now-playing toast for the music, and a "Cinema mode" toggle that hides the HUD
+- Her/our photos used as blurred, dimmed, graded BACKDROPS behind text-heavy sections (SectionShell takes a backdrop option)
+- Sound design through the Web Audio engine, tiny and tasteful: projector click, shutter, soft room tone. Synthesize them in code, no asset files needed; all respect mute.
+
+Photosensitivity: no flashing faster than 3 times per second anywhere (countdown, freeze frames, confetti, fireworks). Prefer slow fades over strobes.
+
+====================================================
+GLOBAL EXPERIENCE RULES
+====================================================
+
+1. One page, many scenes, NO routes. Everything is one continuous scroll.
+2. Smooth scroll with Lenis on desktop/pointer devices. On touch keep native momentum scrolling (no touch smoothing). Pause Lenis and lock body scroll whenever an overlay is open.
+3. Mobile-first and safe: svh/dvh units (never 100vh), viewport-fit=cover with safe-area insets, 44px touch targets, nothing hover-only, no horizontal overflow, no layout shift, custom cursor effects only on pointer: fine. Portrait is primary; landscape must not break.
+4. prefers-reduced-motion: disable Ken Burns, grain animation, parallax and smooth scroll; show photos static with captions fully visible; every feature remains usable.
+5. Private gift: noindex meta, no tracking, title like "For [NAME]", theme-color matching ink.
+6. Optional config flag unlockAt (ISO date, default null): if the current time is earlier, the ticket gate shows a soft countdown instead of the open button.
+7. Missing assets never crash anything: show a tasteful placeholder frame ("add photos to media-src/scenes/01-...") and a dev-only console warning.
+8. Reading pace matters: subtitle lines need enough scroll distance to be readable (at least about 60vh of scroll per line by default). She can always scroll at her own speed; fast scrolling must never break playback or leave text half-rendered.
+
+====================================================
+MEDIA SYSTEM (so I can just drop my files in)
+====================================================
+
+I will put my originals in media-src/ (git-ignored). Build this pipeline:
+
+Folders:
+- media-src/scenes/<scene-id>/   photos and videos for each scene, sorted by filename (natural sort)
+- media-src/fitchecks/           her fit-check clips and photos
+- media-src/reel/                photos for the horizontal film reel
+- media-src/cast/                her.jpg, him.jpg and any other cast photos
+- media-src/backdrops/           optional background photos
+- media-src/confession/          confession.mp4, poster.jpg, captions.vtt (added later)
+- media-src/audio/               songs
+- media-src/moons/               her.png, his.png
+
+Each folder may contain a captions.json: { "filename": { "caption", "date", "focus": {"x":0.5,"y":0.4}, "grade": "warm|cool|bw|none" } }. focus is the focal point used for object-position, so faces are never cropped out on phones.
+
+scripts/prepare-media.mjs (run with "npm run media", also automatically before build):
+- Images with sharp: resize to two widths (about 1200 and 2000 px), WebP, quality about 80, bake the color grade (warm golden-hour grade by default: slight warmth, soft contrast, gentle saturation), generate a tiny blur placeholder (base64) and a dominant color.
+- HEIC is not supported by sharp's prebuilt binaries: detect .heic/.heif and print a clear message telling me to export as JPG.
+- Videos: if ffmpeg is installed, transcode to H.264 MP4 (see ASSETS.md for targets); if not, copy and warn. Also extract a poster frame for every clip.
+- Output files to public/media/<folder>/ and write src/data/media.generated.json (typed): per item { file, type, src, srcSmall, w, h, blur, color, poster?, caption?, date?, focus?, grade? }.
+- Components read ONLY the manifest, never raw paths. A dev check warns about oversized or missing assets.
+- Run it once with placeholders in Phase 0 so the site builds with no media at all.
+
+====================================================
+SCENE ENGINE (the heart of the "movie" feel)
+====================================================
+
+Build one reusable engine; most of the film is data driven by data/scenes.ts.
+
+Scene model:
+{ id, folder, kind: "photo" | "montage" | "video" | "title" | "intertitle", chapter?, lines: [{ text, style: "subtitle" | "title" | "whisper" | "intertitle", at? }], music?: trackId | "silence" | "keep", transition: "dissolve" | "dip" | "whip" | "iris", letterbox: boolean, durationVh?: number, commentary?: { src, text } }
+
+Behavior:
+- Each scene is a pinned sticky stage (100svh) inside a tall wrapper. Scroll progress inside the wrapper (Motion useScroll) drives: which media is showing (montages cycle through the scene's photos with crossfades, each with its own Ken Burns), which subtitle line is visible (fade and slight rise in, soft fade out), the letterbox bars, and a gentle camera drift.
+- durationVh defaults to a computed value from the number of lines and photos so nothing feels rushed.
+- Transitions between scenes use the scene's transition type: dissolve (crossfade), dip (to black and back), whip (horizontal blur pan), iris (circular clip-path).
+- Preload the next scene's first image (use the manifest blur placeholder for instant paint). Mount only the current scene and its neighbors.
+- A scene can change the music cue at its boundary (crossfade), and the first photo of each chapter shows a small chapter title card.
+- Photos with "focus" use it as object-position; portrait photos on desktop sit in a blurred, scaled-up copy of themselves (never awkward black side bars, never stretched).
+- Kind "intertitle": black card with a thin double border and centered serif text, used for my written messages between scenes (silent-film style).
+- Kind "title": big serif title card on black for chapter breaks.
+- Default placeholders: 9 scenes with chapters like "How it began", "First impressions", "The day we laughed until we cried", "The little things", "Our place", "The hard days (we got through)", "Today", "Still falling". 2 to 4 subtitle lines each. I will rewrite.
+
+====================================================
+MUSIC ENGINE (build it carefully)
+====================================================
+
+Requirements:
+- Different songs for different scenes, playing automatically, crossfading smoothly while she scrolls.
+- data/music.ts defines tracks { id, title, artist, src, start?, loop?, volume? } and each scene/section picks a track via its "music" field. "silence" fades out, "keep" continues the current track. "start" lets me begin a song at a specific second (for example the chorus when a certain scene begins).
+- Autoplay with sound is blocked by browsers, so the ticket gate (Scene 00) is the required user tap that unlocks audio.
+
+Implementation notes:
+- One shared AudioContext. Each track is an HTMLAudioElement routed through a MediaElementAudioSourceNode into its own GainNode, then a master GainNode. Do NOT use audio.volume for fades, because it is read-only on iOS.
+- In the gate's tap handler: create/resume the context and prime every track element (play() then pause()) so later programmatic plays are allowed on iOS Safari. Only the first track starts. Others use preload="none" and fetch on demand (fetch the next scene's track a bit ahead of time).
+- Crossfade about 1.5 s with gain ramps. A hook (useSceneMusic) picks the active track from the scene occupying the viewport center.
+- Set navigator.audioSession.type = "playback" where supported so the iPhone silent switch does not mute the music. Still show a one-line hint on the gate about silent mode.
+- Persistent mute button (top-right, safe-area aware, tiny animated equalizer). Remember her choice for the session.
+- A "now playing" toast on every track change: "♪ [Title] · [Artist]" in mono, auto-hides.
+- Pause everything when the tab is hidden; resume when visible.
+- Duck to about 10% under voice notes, the gesture overlay and any audio that plays; restore afterwards.
+- Fade fully to silence when the final video section is reached.
+- Tiny sfx helper on the same engine (projector click, shutter, soft chime) that respects mute.
+- If playback fails, show a small "tap for music" pill instead of failing silently.
+- I supply the audio files. Never include copyrighted audio; use empty placeholder entries with clear filenames.
+
+====================================================
+SCENES AND SECTIONS (in scroll order)
+====================================================
+
+Priority tags: [CORE] must be built and polished first. [NICE] after the core is complete. [BONUS] only if time remains. Scene numbers shown in the HUD are generated from order.
+
+----------------------------------------------------
+REEL 0: PRE-SHOW
+----------------------------------------------------
+
+00. BOX OFFICE GATE  [CORE]
+- Dark lobby. A beautiful CSS "ticket" in the center: "ADMIT ONE · [NAME] · 6 DEC 2026 · SCREEN 21 · SEAT [AGE]", perforated edge, film-red stamp, subtle shine. Line: "Made for [NICKNAME]". Small hint: "Turn your volume up. On iPhone, switch off silent mode."
+- Real preloading (fonts, opening scenes' first photos, first track metadata) shown as the ticket "printing" with a progress bar. At least about 1.8 s so it never flashes.
+- When ready the button becomes "Take your seat". That tap is the audio unlock (see Music Engine).
+- Then: lights dim (bars close in), classic film leader countdown "3 · 2 · 1" with grain, scratches and a sweeping circle (slow, no strobing), a projector click, then black.
+
+01. OPENING TITLES  [CORE]
+- Production logo card: "[MY NAME] Pictures presents" fading in with a soft lens flare.
+- Title card: "HAPPY BIRTHDAY, [NAME]" in big light serif with letter-spacing animation, tagline "A love story. Based on a true one.", "A film by [MY NAME]".
+- Opening credits over a slow montage of 3 to 5 photos of her: "Starring [NAME] as herself", "With [MY NAME] as the guy who cannot stop looking", "Costume design by [NAME]", "Music by [SONG ARTISTS]". Then a gentle "scroll to begin" cue.
+- [BONUS] a "Watch the trailer" button (see Bonus section).
+
+----------------------------------------------------
+REEL 1: HER
+----------------------------------------------------
+
+02. MEET THE CAST  [NICE]
+- Character-intro freeze frames: the photo freezes with a soft flash (no strobing) and a lower-third box appears: "[NAME] · Age 21 · Occupation: ... · Known for: ..." Then the same for me and for supporting cast (for example "The Outfits"). Data from data/cast.ts, 3 to 4 entries. Shutter sfx.
+
+03. THE FIT CHECK FILES  [CORE]
+Scroll-driven, pinned sequence. Her fit-check videos play one after another as she scrolls. Framed like a fashion montage with timecodes and a "Costume Department" credit.
+- Tall section (about one viewport of scroll per clip), sticky 100svh stage. The active clip is determined by scroll progress.
+- Clips are vertical 9:16. On mobile: a rounded 9:16 card nearly full width with safe margins. On desktop: centered, with a caption column beside it.
+- Each item: "Look 03 / 07", a short caption, a playful verdict ("Verdict: 10/10"), and an accent color that tints the background glow. Items can be a video or a photo (so the fit-check photo she sent can be a look).
+- Story-style progress segments on top (the current one fills while its clip plays).
+- A clip restarts from 0 when it becomes active and plays ONCE. When it ends it holds the last frame, a "scroll for the next look" cue pulses, and tapping replays it. (Config boolean loopWhenDone, default false.)
+- Transitions: crossfade + slight scale + blur. No scroll hijacking.
+- Clips are discovered automatically from media-src/fitchecks/ via the manifest (ordered by filename, captions optional in captions.json).
+- Mobile performance: muted, playsInline, preload="metadata". Mount only the active clip and neighbors. Always show a poster. The clips stay muted because the score is playing.
+
+04. AWARDS NIGHT  [NICE]
+- "The [NAME] Awards · 21st Annual". Red-carpet spotlight look. 5 to 6 categories (Best Outfit, Best Smile, Best Laugh, Best Hugs, Best Taste in Boyfriend, ...), each with a small photo and a playful line. Tap a category: a sealed envelope opens, "And the winner is..." then "[NAME]" with a spotlight sweep and a small confetti burst. Data from data/awards.ts.
+
+----------------------------------------------------
+REEL 2: US
+----------------------------------------------------
+
+05. THE SCENES  [CORE]  (the main film)
+- Built entirely with the Scene Engine and data/scenes.ts: 8 to 12 scenes of our photos and videos with subtitles, intertitles (my messages), chapter title cards and music cues. This is where the movie lives. Make every transition feel directed.
+
+06. THE FILM REEL  [NICE]
+- A pinned section where a horizontal 35mm film strip (sprocket holes, generic "SAFETY FILM" edge markings, no brand names) scrolls sideways as she scrolls down, with 20 to 40 photos as frames. On mobile frames are about 70vw wide.
+- Tap a frame: a "projector" lightbox opens (dim room, beam of light, the photo large, caption and date), swipe or arrow keys to move between frames, Escape or back to close. Photos from media-src/reel/.
+
+07. THE MESSAGES  [CORE]
+- A pinned phone mockup (neutral dark chat UI, not a copy of any brand) that replays a conversation as she scrolls: date separators, messages appearing one by one with a typing indicator, small heart reactions, image bubbles, and optional voice-note bubbles with a waveform that really play an audio file (duck the music while playing).
+- data/chat.ts: array of { from: "me" | "her", text? | image? | audio?, time, reaction? }. Ship 14 placeholder messages. I will paste in real ones.
+- The last message is a short note from me that stays on screen a bit longer.
+
+----------------------------------------------------
+INTERMISSION
+----------------------------------------------------
+
+08. INTERMISSION: MAKE A WISH  [CORE]
+- A retro cinema "INTERMISSION" title card (vintage feel), then a beautiful SVG/CSS birthday cake with 21 flickering candles (count from config).
+- Tap-and-hold "Blow" (candles go out one by one with small smoke wisps). Optional "or blow with your breath" using the microphone, which asks for permission ONLY after she taps it, with the tap version as fallback.
+- When all candles are out: gentle confetti (slow, no strobing), message "Make a wish. I already made mine." Nothing is stored or sent anywhere.
+
+----------------------------------------------------
+REEL 3: LOVE
+----------------------------------------------------
+
+09. I LOVE YOU IN EVERY LANGUAGE (HEART)  [CORE]
+- Uses my unchanged heart.html in an iframe (read-only file rule applies).
+- Frame it as a cinema screen: rounded, thin border, soft amber glow, section background matching the heart page's own background (#060208) around it so there is no visible seam.
+- The iframe is square and responsive: width min(92vw, 720px), aspect-ratio 1 / 1.
+- The page's animation runs on load, so mount the iframe only when the section is near the viewport (IntersectionObserver) and unmount it when far away; coming back replays it. Add a small "Replay" button that remounts it (change the key).
+- Caption beside or below it, short and replaceable in data.
+
+10. SAY IT WITH YOUR HANDS (GESTURE)  [CORE]
+- Uses my unchanged gesture.html (camera + MediaPipe hand tracking) in a full-screen overlay on the SAME page.
+- The section is a launcher card in the cinema style: title "Your turn: step into the scene", one line "Touch your thumb to each finger", a small looping demo (an animated hand SVG, or an optional short screen recording I can drop in), and a glowing button "Try it".
+- Pressing the button first shows a small pre-permission sheet: "This uses your camera to track your hand. Nothing is recorded or uploaded." with "Open camera" and "Not now".
+- "Open camera" opens a full-screen overlay with its OWN slim top bar on the website side: "← Back to the movie" (safe-area aware) and a title. Below the bar, an iframe to /experiences/gesture.html fills the rest of the screen (height = 100dvh minus the bar) with allow="camera". Because the bar is outside the iframe, nothing overlaps the page's own buttons and the file stays unmodified.
+- Exit works every way: the bar button, and the Android back button / iOS swipe-back (push a history state when the overlay opens and close the overlay on popstate). The iframe is mounted only while open and unmounted on exit, so the camera and tracker fully stop. (The Escape key inside the iframe cannot reach the parent, so do not rely on it.)
+- When the overlay opens: lock body scroll, stop Lenis, duck the music. When it closes: restore the exact scroll position, music and Lenis, and return focus to the launcher button.
+- Personalizing without editing the file: the page reads its words from localStorage key "letter.v1" as JSON { words: [five strings], en: "", zh: "" }. Before mounting the iframe, if that key does not exist yet, the parent writes it with five words from data/config.ts (for example ["I","love","you","so","much"] or her name). If the key exists, do not overwrite it (she may have edited them).
+- If the camera is denied or unavailable, show a friendly fallback and, if provided, my demo video.
+- Camera needs HTTPS. Make sure no Permissions-Policy header blocks the camera (use camera=(self) if headers are configured). Add a preconnect hint for the jsdelivr domain (the page loads its tracker from there, which needs internet).
+
+11. TWO MOONS  [CORE]
+Context:
+- Her birth date is 2005-12-06 and mine is 2004-04-09. I will supply two NASA-style images of how the Moon looked on each date. Hers: waxing crescent (about 28% lit), lit side on the RIGHT. Mine: waning gibbous (about 75% lit), lit side on the LEFT.
+- Their lit areas interlock: overlapped, they cover the whole disc and make a FULL MOON. Idea: "alone we're partial moons, together a full one."
+- Backstory for the copy: I once said "the moon is beautiful, isn't it?" while looking at her. She thought I meant the real moon and looked at the sky. I was looking at her. (It is also a well-known quiet "I love you" in Japanese: 月が綺麗ですね.)
+- Keep the copy poetic. Never claim astronomical destiny. Make it mutual, not "you complete me". No lanterns, no night-sky ending: this is a close-up lunar photography look in a black void with very few stars.
+
+Behavior (pinned scroll sequence, about 250vh, sticky 100svh stage, Motion useScroll):
+1. 0-15%: black sky, a few stars fade in. Text reveal: "The moon is beautiful, isn't it?"
+2. 15-40%: HER moon fades in on the left with a soft glow. Mono caption: "[HER NAME] · 6 December 2005". Her lit side faces the center.
+3. 40-60%: MY moon fades in on the right. Caption: "[MY NAME] · 9 April 2004". His lit side faces the center, so they look like they lean toward each other.
+4. 60-85%: they drift together and overlap with mix-blend-mode: lighten inside an isolation: isolate container (black pixels vanish, lit areas union). A soft bloom builds and a gentle chime plays (sfx helper, respects mute).
+5. 85-100%: ONE full glowing moon with a slow pulse. Text: "Alone, we're partial moons. Together, a full one." Then story lines stagger in (placeholder): "I asked if the moon was beautiful. You looked up at the sky. I was looking at you."
+- Mobile: moons side by side (about 40vw each), merging at center.
+- Reduced motion or accessibility: a "Bring them together" button replaces scroll-driven motion. Real text captions, meaningful alt text.
+- Music: the tender track. Small credit at the bottom: "Moon imagery: NASA" (I will confirm the source).
+- Handoff to the finale: the merged full moon performs an IRIS transition into the confession video frame (a circular clip-path reveal growing from the moon into the video frame). Fallback: a simple crossfade.
+
+Moon asset pipeline (JavaScript only): scripts/prepare-moons.mjs with sharp, inputs in media-src/moons/ (her.png, his.png), outputs in public/images/moons/.
+- The dark side is almost invisible, so detect each disc from its LIT limb: threshold about 45/255; diameter = vertical extent of lit pixels; center y = middle of that extent; detect the lit side by comparing lit-pixel mass left vs right; center x = (rightmost lit x - diameter/2) for a right-lit image, or (leftmost lit x + diameter/2) for a left-lit image. Warn if sides do not match expectations (her = right, his = left).
+- Crop to a square around each disc, normalize both to the same diameter, keep a PURE black background (needed for the blend), export WebP about 1000 px.
+- Also pre-compose a merged full-moon image with sharp's "lighten" blend and a feathered seam (the photos differ slightly in libration, so craters will not perfectly align). Use the runtime lighten blend while the moons move, then crossfade to the pre-composed image at full overlap.
+- Fallback: I can supply a full-moon image to crossfade into.
+- data/moons.ts holds { her, his, mergedImage, lines, story, credit }.
+
+12. FINALE: THE CONFESSION  [CORE]  (the last scene of the film)
+Sequence:
+1. After the moon iris, the room goes dark like a cinema: letterbox bars close in, the theater dims, the MUSIC FADES OUT to full silence the moment this section is reached.
+2. A cinematic frame with a soft glow and a poster. A big tasteful play button: "Press play. This part is from me." (Tap to play so the video plays WITH SOUND on phones.)
+3. My custom confession video (recorded later). Support vertical (9:16) and horizontal (16:9) automatically from the video metadata. Minimal custom controls: play/pause, scrub bar, mute, fullscreen. Optional captions from a .vtt. playsInline.
+4. When it ends: a slow fade to black, then a title card "THE END", then rolling end credits (see below). A very quiet soft track may fade back in. Buttons: "Watch again" and "Back to the top".
+Rules:
+- If she scrolls away mid-video, pause it and resume the music; if she returns, offer to continue.
+- Config: confessionVideo { src, poster, captions? } and showCredits (default true). If the video file is missing, show an elegant "my video goes here" placeholder so I can build and test before recording it.
+- Large file: preload="metadata", rely on range requests (static hosts support it).
+
+End credits (inside this same section, after the video):
+- Classic rolling credits in small-caps serif over a slow, dim montage of our photos. Data from data/credits.ts: roles with playful lines ("Starring: [NAME] as Herself", "Costume Design: [NAME]", "Also starring: Every outfit", "Based on a true story", "Special thanks: ..."), a "Soundtrack" block generated from music.ts (title and artist), and a final line: "Thank you for existing. I love you."
+- No flashing; credits scroll slowly and can be scrolled manually.
+- Post-credits stinger (optional, config flag): after the credits, a small hidden bonus line or "ticket coupon" (for example "This ticket entitles the bearer to one date of her choice"). Text in data.
+
+13. SOUVENIR POSTER  [NICE]  (inside the finale, after the credits)
+- "Take your souvenir": the site draws a movie poster on a canvas (her chosen photo from config, the title "HAPPY BIRTHDAY, [NAME]", tagline, billing block, date) and offers "Save poster" (download PNG; on phones use the Web Share API with the file where supported, otherwise open the image so she can long-press to save).
+
+----------------------------------------------------
+BONUS FEATURES  [BONUS]  (only after everything above is done)
+----------------------------------------------------
+B1. OFFICIAL TRAILER: a skippable full-screen overlay (about 35 s) auto-cut from her photos with big text slams ("THIS DECEMBER", "ONE GIRL", "21 CANDLES", "ZERO OUTFITS WERE RE-SHOT", "HAPPY BIRTHDAY") synced to a track, with sfx booms (no strobing). Opened from the title card.
+B2. CINEMA MODE (auto-play): a "Play the movie" button that scrolls the film for her at reading pace (per-scene durations from data), pauses automatically at interactive sections (wish, heart, hands, moons, finale) with a "Your turn" prompt, and stops the moment she touches or scrolls.
+B3. DIRECTOR'S COMMENTARY: optional per-scene voice notes from me (scene.commentary { src, text }). A toggle in the HUD turns it on; the audio plays while the score ducks, with the text shown as subtitles.
+
+====================================================
+GLOBAL COMPONENTS
+====================================================
+SceneStage, Subtitle, TitleCard, Intertitle, LetterboxBars, GrainOverlay, VignetteOverlay, LightLeak, KenBurnsImage (uses manifest blur + srcset), TimecodeHUD, ChapterScrubber, AudioDock (+ NowPlayingToast), CinemaModeToggle, SectionShell (with backdrop option), Ticket, PhoneMockup, GlassCard, Reveal, Lightbox.
+
+====================================================
+DATA (never hardcode content in components)
+====================================================
+
+/src/data (typed, with TODO placeholders): config.ts, scenes.ts, cast.ts, awards.ts, chat.ts, fitChecks.ts (captions and verdicts over the auto-discovered clips), music.ts, credits.ts, moons.ts, messages.ts (opening lines, intertitles, final text), plus the generated media.generated.json.
+
+config.ts holds: names, dates (birthday 2026-12-06, her birth 2005-12-06, mine 2004-04-09, optional together-since), candles 21, runtimeMinutes (12), unlockAt, gesture words (five strings), confessionVideo, showCredits, loopWhenDone, posterPhoto, ordered section IDs and their music cues.
+
+====================================================
+FOLDER STRUCTURE
+====================================================
+
+src/
+  main.tsx, App.tsx
+  components/
+    cinema/ (SceneStage, Subtitle, TitleCard, Intertitle, LetterboxBars, GrainOverlay, VignetteOverlay, LightLeak, KenBurnsImage, TimecodeHUD, ChapterScrubber)
+    layout/ (SmoothScroll, SectionShell, AudioDock, NowPlayingToast)
+    ui/ (Button, GlassCard, Reveal, Lightbox, IconButton, Ticket, PhoneMockup)
+    sections/ (Gate, OpeningTitles, MeetTheCast, FitCheckFiles, AwardsNight, TheScenes, FilmReel, Messages, Intermission, HeartSection, GestureSection, TwoMoons, Finale, Credits, Souvenir)
+    overlays/ (GestureOverlay, Trailer)
+  data/
+  hooks/ (useAudioEngine, useSceneMusic, useInViewOnce, useReducedMotion, useIsTouch, useLockScroll, useScrollTimecode)
+  lib/ (audio.ts, manifest.ts, format.ts, cn.ts)
+  styles/globals.css
+scripts/
+  prepare-media.mjs
+  prepare-moons.mjs
+media-src/        (my originals, git-ignored)
+public/
+  experiences/ (heart.html, gesture.html, unchanged)
+  media/
+  images/moons/
+  audio/
+
+====================================================
+ASSETS.md (write it)
+====================================================
+
+Copy-paste commands and targets:
+- Photos: export as JPG (not HEIC). The script resizes and grades them.
+- Fit-check clips and any other videos: H.264 MP4, no audio, max 720 px on the short side, CRF about 26, -movflags +faststart, under about 2 MB each, plus a poster frame. iPhone .mov files may be HEVC: convert them with ffmpeg because many Android browsers cannot play HEVC.
+- Songs: MP3 or AAC about 128 kbps, trimmed, about 3 to 4 MB each.
+- Confession video: H.264 MP4 + AAC 128k, max 1080p (720p is fine), CRF about 23, faststart, aim under about 40 MB.
+- Moons: see the moon pipeline.
+Also tell me exactly where each file goes.
+
+====================================================
+CODE QUALITY, PERFORMANCE, ACCESSIBILITY
+====================================================
+
+- TypeScript strict. Reusable components and hooks. No duplicated code. Keep every file under 300 lines. Comment tricky logic (audio unlock, scroll-to-scene mapping, iframe mount rules, localStorage seeding, moon detection and blending).
+- No inline styles except Motion values and CSS custom properties.
+- Code-split heavy parts (FitCheckFiles, FilmReel, TwoMoons, Finale, Trailer, confetti) with React.lazy and load them near the viewport.
+- Targets: smooth 60 FPS on a mid-range phone, first scene ready in about 3 s on 4G, lazy-load everything below the fold. Reduce grain, dust and star counts on low-end devices and in reduced-motion mode.
+- iOS Safari care: avoid CSS filters and mix-blend-mode on large animated layers (except the moon blend), use will-change sparingly, never animate layout properties.
+- Keyboard accessible, semantic HTML, ARIA labels, visible focus rings, readable subtitle contrast (soft shadow plus a faint gradient behind lower thirds), alt text, a working mute button, captions support for the confession video, focus management for overlays and the lightbox.
+
+====================================================
+DEPLOY AND TEST
+====================================================
+
+- Deployment guide for Vercel/Netlify/Cloudflare Pages (free, HTTPS).
+- Local phone testing: run the dev server on the LAN with HTTPS (@vitejs/plugin-basic-ssl) so the camera works on my phone, or use a preview deployment.
+- Final checklist on a REAL iPhone (Safari) and a real Android phone (Chrome): gate tap starts music; countdown and titles; scenes read comfortably at my scroll speed; music crossfades per scene; silent switch behavior; fit-check clips play one by one; messages replay; wish and confetti; heart iframe appears and replays; gesture overlay opens, camera works, the back button returns to the exact scroll position with music restored; moons merge and blend correctly on both phones; confession video plays with sound after the music fades; credits and souvenir save; slow 4G; low power mode; rotating the phone.
+
+====================================================
+HOW TO WORK (PHASES)
+====================================================
+
+Do NOT generate everything at once. Work in phases. After each phase: make sure the site runs, list files created or changed, tell me exactly how to test it (including on my phone), keep that message under about 10 lines, then STOP and wait for me to say "continue".
+
+Phase 0: Scaffold with Vite, install ALL dependencies once, Tailwind tokens, fonts, Motion, Lenis, folder structure, data files with placeholders, the media pipeline (prepare-media.mjs running on empty/placeholder input), music engine skeleton, HUD shell, Scene Engine skeleton. Stop.
+Phase 1 [CORE]: Ticket gate + countdown, Opening titles, the Scene Engine fully working with the first 3 scenes, music engine fully working with now-playing toast. Stop.
+Phase 2 [CORE]: Fit Check Files, the rest of The Scenes, Messages. Stop.
+Phase 3 [CORE]: Intermission wish, Heart iframe section, Gesture launcher + overlay, Two Moons (including prepare-moons.mjs), Finale (confession video + end credits). Stop. THE SITE MUST BE SHIPPABLE HERE. Her birthday is 2026-12-06, and I will not have much time left.
+Phase 4 [NICE]: Meet the Cast, Awards Night, Film Reel, Souvenir poster. Stop.
+Phase 5 [BONUS]: Trailer, Cinema mode, Director's commentary (only what I approve). Stop.
+Phase 6: Performance pass, accessibility pass, ASSETS.md, deploy guide, real-device checklist. Done.
+
+If anything is ambiguous, pick the most sensible option, state the assumption in one line, and keep going.  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Heart</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #060208; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { max-width: 100vw; max-height: 100vh; aspect-ratio: 1 / 1; width: min(100vw, 100vh); height: auto; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// ---------- settings (same as the Python script) ----------
+const SC = 21, OY = 20, DURATION = 10, TICK = 16, ANIM = 42, LIFT = 34, GAP = 7;
+const SIZES = [9, 10, 11, 12];
+const FONT = 'Arial, "Noto Sans", sans-serif';
+const BG = '#060208';
+const FONT_PX = 4 / 3;      // Tk "points" -> browser pixels (change to 1 if text looks too big)
+const W = 800, H = 800;
+
+// ---------- canvas ----------
+const canvas = document.getElementById('c');
+const dpr = window.devicePixelRatio || 1;
+canvas.width = W * dpr; canvas.height = H * dpr;
+const ctx = canvas.getContext('2d');
+
+// ---------- Python-compatible Mersenne Twister (random.Random(11)) ----------
+class PyRandom {
+  constructor(seed) {
+    this.mt = new Uint32Array(624); this.idx = 624;
+    this.initGenrand(19650218);
+    const key = [seed >>> 0], kl = key.length, mt = this.mt;
+    let i = 1, j = 0, k = Math.max(624, kl);
+    for (; k; k--) {
+      mt[i] = ((mt[i] ^ Math.imul(mt[i - 1] ^ (mt[i - 1] >>> 30), 1664525)) + key[j] + j) >>> 0;
+      i++; j++;
+      if (i >= 624) { mt[0] = mt[623]; i = 1; }
+      if (j >= kl) j = 0;
+    }
+    for (k = 623; k; k--) {
+      mt[i] = ((mt[i] ^ Math.imul(mt[i - 1] ^ (mt[i - 1] >>> 30), 1566083941)) - i) >>> 0;
+      i++;
+      if (i >= 624) { mt[0] = mt[623]; i = 1; }
+    }
+    mt[0] = 0x80000000;
+  }
+  initGenrand(s) {
+    const mt = this.mt; mt[0] = s >>> 0;
+    for (let i = 1; i < 624; i++)
+      mt[i] = (Math.imul(1812433253, mt[i - 1] ^ (mt[i - 1] >>> 30)) + i) >>> 0;
+    this.idx = 624;
+  }
+  u32() {
+    const mt = this.mt;
+    if (this.idx >= 624) {
+      let y, kk;
+      for (kk = 0; kk < 227; kk++) {
+        y = (mt[kk] & 0x80000000) | (mt[kk + 1] & 0x7fffffff);
+        mt[kk] = mt[kk + 397] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      }
+      for (; kk < 623; kk++) {
+        y = (mt[kk] & 0x80000000) | (mt[kk + 1] & 0x7fffffff);
+        mt[kk] = mt[kk - 227] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      }
+      y = (mt[623] & 0x80000000) | (mt[0] & 0x7fffffff);
+      mt[623] = mt[396] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      this.idx = 0;
+    }
+    let y = mt[this.idx++];
+    y ^= y >>> 11; y ^= (y << 7) & 0x9d2c5680; y ^= (y << 15) & 0xefc60000; y ^= y >>> 18;
+    return y >>> 0;
+  }
+  random() { const a = this.u32() >>> 5, b = this.u32() >>> 6; return (a * 67108864 + b) / 9007199254740992; }
+  uniform(a, b) { return a + (b - a) * this.random(); }
+  below(n) {
+    const k = 32 - Math.clz32(n);
+    let r = this.u32() >>> (32 - k);
+    while (r >= n) r = this.u32() >>> (32 - k);
+    return r;
+  }
+  choice(arr) { return arr[this.below(arr.length)]; }
+  shuffle(x) {
+    for (let i = x.length - 1; i > 0; i--) {
+      const j = this.below(i + 1);
+      [x[i], x[j]] = [x[j], x[i]];
+    }
+  }
+}
+const rng = new PyRandom(11);
+
+const PHRASES = [
+  "I love you", "Seni seviyorum", "Te amo", "Je t'aime",
+  "Ich liebe dich", "Ti amo", "Eu te amo", "Я тебя люблю",
+  "사랑해", "愛してる", "我爱你", "मैं तुमसे प्यार करता हूँ",
+  "Σ' αγαπώ", "Ik hou van jou", "Jag älskar dig", "Kocham cię",
+  "ฉันรักเธอ", "Anh yêu em", "Aku cinta kamu", "Я тебе кохаю",
+];
+
+// ---------- font helpers ----------
+const fontStr = (size) => `bold ${size * FONT_PX}px ${FONT}`;
+const mctx = document.createElement('canvas').getContext('2d');
+function measure(text, size) { mctx.font = fontStr(size); return mctx.measureText(text).width; }
+function linespace(size) {
+  mctx.font = fontStr(size);
+  const m = mctx.measureText('Mg');
+  return (m.fontBoundingBoxAscent !== undefined)
+    ? m.fontBoundingBoxAscent + m.fontBoundingBoxDescent
+    : size * FONT_PX * 1.15;
+}
+
+// ---------- colour helpers ----------
+const clamp = (v) => Math.max(0, Math.min(1, v));
+const hx = (c) => '#' + c.map(v => Math.floor(clamp(v) * 255).toString(16).padStart(2, '0')).join('');
+const mix = (a, b, k) => a.map((p, i) => p + (b[i] - p) * k);
+const dim = (c, k) => c.map(v => v * k);
+const BGC = [1, 3, 5].map(i => parseInt(BG.substr(i, 2), 16) / 255);
+const FLASH = [1.0, 0.78, 0.78];
+
+// ---------- heart geometry ----------
+function heart(a) {
+  const x = 16 * Math.pow(Math.sin(a), 3);
+  const y = 13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a);
+  return [x * SC, y * SC + OY];
+}
+const POLY = Array.from({ length: 720 }, (_, i) => heart(2 * Math.PI * i / 720));
+const EDGES = POLY.map((p, i) => [p, POLY[(i + 1) % POLY.length]]);
+const YMAX = Math.max(...POLY.map(p => p[1]));
+const YMIN = Math.min(...POLY.map(p => p[1]));
+const CY = (YMAX + YMIN) / 2;
+
+function spans(y) {
+  const xs = [];
+  for (const [[x1, y1], [x2, y2]] of EDGES)
+    if ((y1 <= y && y < y2) || (y2 <= y && y < y1))
+      xs.push(x1 + (y - y1) * (x2 - x1) / (y2 - y1));
+  xs.sort((a, b) => a - b);
+  const out = [];
+  for (let i = 0; i + 1 < xs.length; i += 2) out.push([xs[i], xs[i + 1]]);
+  return out;
+}
+function intersect(A, B) {
+  const out = [];
+  for (const a of A) for (const b of B) {
+    const lo = Math.max(a[0], b[0]), hi = Math.min(a[1], b[1]);
+    if (hi - lo > 14) out.push([lo, hi]);
+  }
+  return out;
+}
+const mathDist = (x, y) => Math.hypot(x / (16 * SC), (y - CY) / (14.5 * SC));
+
+function* phraseCycle() {
+  while (true) { const order = PHRASES.slice(); rng.shuffle(order); yield* order; }
+}
+
+// ---------- layout ----------
+function build() {
+  const cycle = phraseCycle();
+  const rowH = Math.max(...SIZES.map(linespace)) + 4;
+  const half = rowH / 2;
+  const placed = [];
+
+  let y = YMAX - half;
+  while (y > YMIN + half) {
+    const row = intersect(spans(y + half), spans(y - half));
+    for (let [lo, hi] of row) {
+      lo += 4; hi -= 4;
+      let cur = lo + rng.uniform(0, 8);
+      const line = [];
+      while (true) {
+        let fit = null;
+        for (let t = 0; t < 10; t++) {
+          const text = cycle.next().value;
+          const size = rng.choice(SIZES);
+          const w = measure(text, size);
+          if (cur + w <= hi) { fit = [text, size, w]; break; }
+        }
+        if (!fit) break;
+        const [text, size, w] = fit;
+        line.push([cur + w / 2, text, size, w]);
+        cur += w + GAP;
+      }
+      if (!line.length) continue;
+      if (line.length > 1) {
+        const last = line[line.length - 1];
+        const left = hi - (last[0] + last[3] / 2);
+        line.forEach((it, i) => { it[0] += left * i / (line.length - 1); });
+      } else {
+        line[0][0] = (lo + hi) / 2;
+      }
+      line.forEach(([x, text, size], i) => {
+        placed.push({ x, y, text, size, edge: i === 0 || i === line.length - 1 });
+      });
+    }
+    y -= rowH;
+  }
+
+  const wine = [0.58, 0.0, 0.09], crimson = [0.90, 0.05, 0.14], blood = [0.98, 0.10, 0.16];
+  for (const p of placed) {
+    const rad = Math.min(1.0, mathDist(p.x, p.y));
+    let base = mix(wine, crimson, 0.25 + 0.75 * rad);
+    base = mix(base, blood, rng.uniform(0, 0.35) + (p.edge ? 0.3 : 0));
+    p.color = base.map(v => Math.min(1, v));
+    p.rad = rad;
+  }
+
+  const edges = placed.filter(p => p.edge);
+  const inner = placed.filter(p => !p.edge);
+  const TAU = 2 * Math.PI;
+  const ang = (p) => ((Math.atan2(p.x, p.y - CY) % TAU) + TAU) % TAU;
+  edges.forEach(p => p._k = ang(p));
+  edges.sort((a, b) => a._k - b._k);
+  inner.forEach(p => p._k = -p.rad + rng.uniform(0, 0.08));
+  inner.sort((a, b) => a._k - b._k);
+  return edges.concat(inner);
+}
+
+// ---------- animation ----------
+const ORDER = build();
+const RATE = ORDER.length / (DURATION * 1000 / TICK);
+let nextIdx = 0, acc = 0, spawning = true;
+const spawned = [];   // draw order == creation order
+let active = [];
+
+function spawn(p) {
+  p.cy = -p.y;
+  p.f = 0;
+  p.dx = rng.uniform(-10, 10);
+  p.shadowCol = BG; p.haloCol = BG; p.mainCol = BG;
+  p.hx = p.x; p.hy = p.cy;               // halo position
+  p.mx = p.x; p.my = p.cy - LIFT;        // main position
+  spawned.push(p);
+  active.push(p);
+}
+
+function animate(p) {
+  p.f += 1;
+  const u = clamp(p.f / ANIM);
+  const e = 1 - Math.pow(1 - u, 3);
+  const c = p.color;
+  const px = p.x + p.dx * (1 - e);
+  const py = p.cy - (1 - e) * LIFT;
+
+  p.shadowCol = hx(mix(BGC, dim(c, 0.30), e));
+  p.haloCol = hx(mix(BGC, dim(c, 0.20), e * e));
+  p.hx = px; p.hy = py;
+
+  const flash = 0.75 * Math.sin(Math.PI * clamp((u - 0.55) / 0.45));
+  p.mainCol = hx(mix(mix(BGC, c, Math.pow(e, 1.5)), FLASH, flash));
+  p.mx = px; p.my = py;
+
+  if (u >= 1) {
+    p.hx = p.x; p.hy = p.cy;
+    p.mx = p.x; p.my = p.cy;
+    p.mainCol = hx(c);
+    return false;
+  }
+  return true;
+}
+
+function step() {
+  if (spawning) {
+    acc += RATE;
+    while (acc >= 1) {
+      acc -= 1;
+      if (nextIdx >= ORDER.length) { spawning = false; break; }
+      spawn(ORDER[nextIdx++]);
+    }
+  }
+  active = active.filter(animate);
+  if (!spawning && !active.length) { shimmer(); return; }
+  setTimeout(step, TICK);
+}
+
+function shimmer() {
+  const p = rng.choice(spawned);
+  p.mainCol = hx(mix(p.color, FLASH, 0.6));
+  setTimeout(() => { p.mainCol = hx(p.color); }, 260);
+  setTimeout(shimmer, 140);
+}
+
+// ---------- rendering ----------
+function drawText(text, size, x, y, col) {
+  ctx.font = fontStr(size);
+  ctx.fillStyle = col;
+  ctx.fillText(text, x, y);
+}
+function render() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = BG;
+  ctx.fillRect(0, 0, W, H);
+  ctx.translate(W / 2, H / 2);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  for (const p of spawned) {
+    drawText(p.text, p.size, p.x + 2, p.cy + 3, p.shadowCol);
+    drawText(p.text, p.size + 1, p.hx, p.hy, p.haloCol);
+    drawText(p.text, p.size, p.mx, p.my, p.mainCol);
+  }
+  requestAnimationFrame(render);
+}
+
+requestAnimationFrame(render);
+setTimeout(step, 200);
+</script>
+</body>
+</html>   <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>letter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
+<style>
+:root{--cream:#F6EFE4;--rose:#F48FB1;--rose2:#D9607F;--ink:#0d0a0b;--glass:rgba(22,12,17,.5);--line:rgba(246,239,228,.22)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--ink);overflow:hidden;overscroll-behavior:none;touch-action:none;
+  font-family:Poppins,Helvetica,Arial,sans-serif;color:var(--cream);-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+#v{position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
+.ui{position:fixed;z-index:5;font-size:11px;line-height:1.4}
+.hud{transition:opacity .5s ease}
+button{font:500 12px/1 Poppins,Helvetica,Arial,sans-serif;color:var(--cream);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background .2s,transform .15s}
+button:hover{background:rgba(255,255,255,.16)}button:active{transform:scale(.95)}
+#toBtn{left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));height:36px}
+#tools{right:calc(12px + env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
+#tools button{width:36px;height:36px;padding:0;font-size:15px;display:grid;place-items:center}
+#priv{left:calc(12px + env(safe-area-inset-left));bottom:calc(10px + env(safe-area-inset-bottom));max-width:44%;opacity:.75;font-size:10px;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.hint{right:calc(12px + env(safe-area-inset-right));bottom:calc(10px + env(safe-area-inset-bottom));max-width:52%;text-align:right;background:var(--glass);
+  border:1px solid var(--line);border-radius:14px;padding:8px 12px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#nameLine{left:calc(16px + env(safe-area-inset-left));top:calc(58px + env(safe-area-inset-top));font-size:clamp(22px,5.5vw,40px);font-weight:700;
+  line-height:1.2;color:#FFF5E6;text-shadow:0 2px 6px rgba(0,0,0,.45);display:none;white-space:pre;opacity:0}
+#nameLine.on{display:block}
+#nameLine.edit{opacity:1}
+#nm{outline:none;border:0;min-width:2ch;display:inline-block;-webkit-user-select:text;user-select:text;caret-color:#FFF5E6}
+#nameLine.edit #nm{border-bottom:2px dotted rgba(255,245,230,.6)}
+#nm:empty::before{content:"____";opacity:.55}
+#rec{left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);display:none;align-items:center;gap:8px;background:rgba(0,0,0,.55);
+  border:1px solid rgba(255,80,100,.6);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600;z-index:6}
+#rec.on{display:flex}
+#rec i{width:9px;height:9px;border-radius:50%;background:#ff3b53;animation:bl 1s infinite}
+@keyframes bl{50%{opacity:.2}}
+body.clean .hint,body.clean #toBtn,body.clean #tools button:not([data-k=h]){display:none}
+body.clean #tools button[data-k=h]{opacity:.25}
+#pill{left:50%;top:calc(58px + env(safe-area-inset-top));transform:translateX(-50%);background:#fff;color:#2a1a20;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:500;
+  box-shadow:0 4px 18px rgba(0,0,0,.4);white-space:nowrap;display:none}
+#msg{left:50%;top:50%;transform:translate(-50%,-50%);width:min(88vw,460px);text-align:center;font-size:15px;line-height:1.55;background:rgba(18,9,13,.78);
+  border:1px solid var(--line);padding:18px 20px;border-radius:18px;display:none;z-index:30;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+/* panel */
+#panel{position:fixed;inset:0;z-index:25;background:rgba(5,2,4,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;touch-action:auto}
+#panel.on{display:flex}
+@media(min-width:600px){#panel{align-items:center;padding:16px}}
+#panel .box{background:#1b1116;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom));width:min(100%,460px);max-height:92vh;overflow:auto;
+  -webkit-user-select:text;user-select:text;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+@media(min-width:600px){#panel .box{border-radius:22px}}
+#panel h3{margin:0;font-size:18px;font-weight:700}
+#panel .note{margin:4px 0 14px;font-size:12px;opacity:.65}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.f label{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:500;opacity:.75;margin:0 0 4px;letter-spacing:.02em}
+.f label i{width:9px;height:9px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.4)}
+.f.full{grid-column:1/-1}
+#panel input,#panel select{width:100%;font:500 16px Poppins,Helvetica,Arial,sans-serif;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#271b21;color:#fff;outline:none}
+#panel input:focus,#panel select:focus{border-color:var(--rose)}
+#panel .row{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+#panel .row button{flex:1;padding:12px 10px;font-size:13px}
+#panel .row .pri{background:linear-gradient(135deg,#F48FB1,#D9607F);border:0;color:#fff;font-weight:600}
+</style>
+</head>
+<body>
+<video id="v" playsinline webkit-playsinline muted autoplay></video>
+<canvas id="c"></canvas>
+
+<div class="ui" id="rec"><i></i>REC <span id="recT">00:00</span></div>
+<button class="ui hud" id="toBtn">to ♡</button>
+<div class="ui" id="nameLine"><span>to </span><span id="nm" contenteditable="true" spellcheck="false" autocapitalize="words" enterkeyhint="done"></span></div>
+<div class="ui hud" id="tools">
+  <button data-k="e" title="Words &amp; voice (E)">✎</button>
+  <button data-k="k" title="Hand lines (K)">✋</button>
+  <button data-k="m" title="Mirror (M)">⇆</button>
+  <button data-k="s" title="Save a photo (S)">⤓</button>
+  <button data-k="r" id="recBtn" title="Record (R)">●</button>
+  <button data-k="h" title="Hide hints (H)">◐</button>
+</div>
+<div class="ui hud" id="pill">tap once for sound</div>
+<div class="ui" id="msg"></div>
+<div class="ui hud" id="priv">🔒 Everything runs in your browser. No video, audio or data leaves this device.</div>
+<div class="ui hud hint">thumb taps a finger, it speaks · right ring ♥ · right pinky ❀ · left pinky 💋</div>
+
+<div id="panel"><div class="box">
+  <h3>Words &amp; voice</h3>
+  <p class="note">Type a name to make it say your person's name.</p>
+  <div class="grid">
+    <div class="f"><label><i style="background:#F4E2FF"></i>left · index</label><input id="w0"></div>
+    <div class="f"><label><i style="background:#FEE8B4"></i>right · index</label><input id="w3"></div>
+    <div class="f"><label><i style="background:#A81C21"></i>left · middle</label><input id="w1"></div>
+    <div class="f"><label><i style="background:#6FB86B"></i>right · middle</label><input id="w4"></div>
+    <div class="f"><label><i style="background:#92CBDC"></i>left · ring</label><input id="w2"></div>
+    <div></div>
+    <div class="f full"><label>english voice</label><select id="vEn"></select></div>
+    <div class="f full"><label>chinese voice</label><select id="vZh"></select></div>
+  </div>
+  <div class="row"><button class="pri" id="pSave">Save</button><button id="pSay">Say them</button><button id="pReset">Reset</button><button id="pClose">Close</button></div>
+</div></div>
+
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s);
+const cv=$('#c'),ctx=cv.getContext('2d'),vid=$('#v');
+const small=document.createElement('canvas'),sctx=small.getContext('2d');
+const DEF=['I','love','you','so','much'];
+const COL=[{f:'#F4E2FF',s:'#3E211E'},{f:'#A81C21',s:'#FFF3DC'},{f:'#92CBDC',s:'#1F4A5C'},{f:'#FEE8B4',s:'#44040F'},{f:'#6FB86B',s:'#24452A'}];
+const KEY='letter.v1';
+let words=DEF.slice(),enV='',zhV='';
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o){if(Array.isArray(o.words)&&o.words.length==5)words=o.words.map(String);enV=o.en||'';zhV=o.zh||''}}catch(e){}
+let W=0,H=0,DPR=1,mirror=true,skel=true,hands=null,busy=false,fx=[],ac=null,unlocked=false,trackerReady=false;
+const sc=()=>DPR*Math.max(.6,Math.min(1,Math.min(innerWidth,innerHeight)/600));
+function resize(){DPR=Math.min(window.devicePixelRatio||1,2);W=cv.width=Math.round(innerWidth*DPR);H=cv.height=Math.round(innerHeight*DPR)}
+resize();addEventListener('resize',resize);addEventListener('orientationchange',()=>setTimeout(resize,250));
+
+/* ---------- messages ---------- */
+const msgEl=$('#msg');
+function msg(t){if(!t){msgEl.style.display='none';return}msgEl.textContent=t;msgEl.style.display='block'}
+
+/* ---------- audio ---------- */
+function tone(f,t,d,g,type,f2){const o=ac.createOscillator(),n=ac.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);
+  if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);n.gain.setValueAtTime(.0001,t);n.gain.exponentialRampToValueAtTime(g,t+.02);
+  n.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(n);n.connect(ac.destination);o.start(t);o.stop(t+d+.05)}
+function sfx(kind){if(!ac)return;try{const t=ac.currentTime+.01;
+  if(kind==='heart'){[523.25,659.25,783.99,1046.5].forEach((f,i)=>tone(f,t+i*.09,.55,.16,'sine'))}
+  else if(kind==='kiss'){const len=Math.floor(ac.sampleRate*.14),b=ac.createBuffer(1,len,ac.sampleRate),d=b.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2);
+    const s=ac.createBufferSource(),bp=ac.createBiquadFilter(),g=ac.createGain();bp.type='bandpass';bp.frequency.value=2200;bp.Q.value=1.2;g.gain.value=.5;
+    s.buffer=b;s.connect(bp);bp.connect(g);g.connect(ac.destination);s.start(t);tone(1100,t,.18,.2,'sine',380)}
+  else if(kind==='rose'){[523.25,659.25,783.99,987.77,1174.66,1318.51].forEach((f,i)=>tone(f,t+i*.33,1.2,.11,'triangle'))}
+}catch(e){}}
+
+/* ---------- speech ---------- */
+let voices=[],speechOK=false;const keep=[];
+const MOBILE=/android|iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const BAD=/albert|bad news|bells|boing|bubbles|cellos|wobble|zarvox|jester|fred|trinoids|whisper|organ|superstar|good news|hysterical|junior|ralph|kathy|bahh/i;
+const isZh=s=>/[㐀-鿿]/.test(s);
+function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){voices=[]};fillVoices()}
+function pickVoice(zh){
+  const want=zh?zhV:enV;
+  if(want){const v=voices.find(x=>x.voiceURI===want);if(v)return v}
+  if(zh)return voices.find(v=>/^(zh|cmn|yue)/i.test(v.lang))||null;
+  const en=voices.filter(v=>/^en/i.test(v.lang)&&!BAD.test(v.name));
+  return en.find(v=>/samantha|ava|allison/i.test(v.name))||en.find(v=>/google/i.test(v.name))||en.find(v=>/^en[-_]US/i.test(v.lang))||en[0]||null}
+function speak(word,retry){
+  if(!('speechSynthesis' in window)||!word)return;
+  retry=retry||0;let text=String(word).trim();if(!text)return;
+  const zh=isZh(text);if([...text].length===1&&!zh)text+='.';
+  const u=new SpeechSynthesisUtterance(text);u.lang=zh?'zh-CN':'en-US';
+  if(retry===0){const v=pickVoice(zh);if(v){u.voice=v;u.lang=v.lang||u.lang}}
+  keep.push(u);if(keep.length>8)keep.shift();
+  let started=false;const ok=()=>{started=true;speechOK=true};u.onstart=ok;u.onend=ok;u.onboundary=ok;u.onerror=()=>{};
+  const go=()=>{try{speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){}
+    setTimeout(()=>{if(started||speechSynthesis.speaking)return;
+      if(retry>=2){speechOK=false;unlocked=false;pill.textContent='tap once to enable voice';pill.style.display='block';
+        msg('The voice did not start. Tap the screen once, then pinch again. If it stays silent, quit the browser fully and reopen it — a stuck engine cannot be revived from inside a page.');setTimeout(()=>msg(''),8000);return}
+      try{speechSynthesis.pause();speechSynthesis.resume();speechSynthesis.cancel()}catch(e){}
+      setTimeout(()=>speak(word,retry+1),MOBILE?150:60)},MOBILE?2500:1200)};
+  if(speechSynthesis.speaking||speechSynthesis.pending){try{speechSynthesis.cancel()}catch(e){}setTimeout(go,MOBILE?150:40)}else go()}
+if('speechSynthesis' in window){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){speechSynthesis.onvoiceschanged=loadVoices}}
+
+/* first tap unlock */
+const pill=$('#pill');pill.style.display='block';
+function unlock(){
+  /* iOS only accepts touchend/click as a user gesture for audio + speech, and Chrome/Android wants a real utterance inside it. Runs on every tap until speech has really started. */
+  try{const AC=window.AudioContext||window.webkitAudioContext;if(AC&&!ac)ac=new AC();
+    if(ac&&ac.state!=='running'){ac.resume&&ac.resume();const b=ac.createBuffer(1,1,22050),s=ac.createBufferSource();s.buffer=b;s.connect(ac.destination);s.start(0)}}catch(e){}
+  if('speechSynthesis' in window&&!speechOK){
+    try{speechSynthesis.resume();const u=new SpeechSynthesisUtterance('a');u.volume=0;u.lang='en-US';u.onstart=u.onend=()=>{speechOK=true};keep.push(u);speechSynthesis.speak(u)}catch(e){}}
+  unlocked=true;pill.style.display='none'}
+['pointerup','touchend','click','keydown'].forEach(ev=>addEventListener(ev,unlock,{passive:true}));
+
+/* ---------- camera ---------- */
+async function startCam(){
+  if(!window.isSecureContext||!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    msg('The camera only works on https:// or localhost. Open this page from http://localhost:8000/letter.html (see the instructions) or host it on https.');return false}
+  try{
+    const st=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:1280},height:{ideal:720}}});
+    vid.srcObject=st;vid.muted=true;vid.setAttribute('playsinline','');
+    await new Promise(r=>{if(vid.readyState>=1)r();else vid.onloadedmetadata=()=>r()});
+    try{await vid.play()}catch(e){}
+    return true
+  }catch(e){
+    const n=e&&e.name;
+    msg(n==='NotAllowedError'||n==='SecurityError'?'The camera was refused. Allow camera access for this site in your browser settings, then reload the page.'
+      :n==='NotFoundError'||n==='OverconstrainedError'?'No camera was found on this device.'
+      :'Could not start the camera ('+(n||'unknown error')+'). Another app may be using it.');return false}}
+
+/* ---------- geometry ---------- */
+function mapping(){const vw=vid.videoWidth||16,vh=vid.videoHeight||9,s=Math.max(W/vw,H/vh),cw=W/s,ch=H/s;return{vw,vh,cw,ch,cx:(vw-cw)/2,cy:(vh-ch)/2}}
+function scr(p,m){m=m||mapping();let x=(p.x-m.cx)/m.cw*W;const y=(p.y-m.cy)/m.ch*H;if(mirror)x=W-x;return{x,y}}
+
+/* ---------- hands & slots ---------- */
+const slots=[null,null];const TIPS=[8,12,16,20];
+const CONN=[[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+const wordIdx=(role,f)=>{const i=TIPS.indexOf(f);return role===0?(i<3?i:-1):(i<2?3+i:-1)};
+
+function pinch(s,P,now){
+  const size=Math.hypot(P[0].x-P[9].x,P[0].y-P[9].y)||1,th=P[4];
+  const d=i=>Math.hypot(th.x-P[i].x,th.y-P[i].y)/size;
+  if(s.active!=null){if(d(s.active)>.42){s.active=null;s.cnt=0}return}
+  const c=TIPS.map(f=>({f,d:d(f),ok:d(f)<d(f-2)})).sort((a,b)=>a.d-b.d),b=c[0];
+  if(b.d>=.27){s.cnt=0;return}
+  if(!b.ok||c[1].d-b.d<.05)return;
+  s.cnt++;
+  if((s.cnt>=2||b.d<.19)&&now-s.last>350){s.last=now;s.cnt=0;s.active=b.f;fire(s,b.f)}}
+
+function fire(s,f){
+  const idx=TIPS.indexOf(f),now=performance.now();s.pop[f]=now;
+  const tip=scr(s.sm[f]);
+  if(s.role===0){if(idx<3)speak(words[idx]);else{kissFx();sfx('kiss')}}
+  else{if(idx<2)speak(words[3+idx]);else if(idx===2){heartFx(tip);sfx('heart')}else{roseFx();sfx('rose')}}}
+
+function onResults(r){
+  if(!trackerReady){trackerReady=true;msg('')}
+  const now=performance.now(),L=r.multiHandLandmarks||[];
+  slots.forEach((s,i)=>{if(s&&now-s.seen>900)slots[i]=null;if(slots[i])slots[i].vis=false});
+  const vw=vid.videoWidth,vh=vid.videoHeight;
+  const dets=L.slice(0,2).map(h=>h.map(l=>({x:l.x*vw,y:l.y*vh})));
+  const asg=dets.map(()=>-1),live=[0,1].filter(i=>slots[i]);
+  const dist=(d,s)=>Math.hypot(d[0].x-s.wrist.x,d[0].y-s.wrist.y);
+  if(dets.length===2&&live.length===2){
+    const a=dist(dets[0],slots[0])+dist(dets[1],slots[1]),b=dist(dets[0],slots[1])+dist(dets[1],slots[0]);
+    if(a<=b){asg[0]=0;asg[1]=1}else{asg[0]=1;asg[1]=0}
+  }else{
+    const pr=[];dets.forEach((d,i)=>live.forEach(j=>pr.push([dist(d,slots[j]),i,j])));pr.sort((a,b)=>a[0]-b[0]);
+    const used=new Set();for(const [dd,i,j] of pr){if(asg[i]<0&&!used.has(j)&&dd<vw*.5){asg[i]=j;used.add(j)}}}
+  dets.forEach((d,i)=>{if(asg[i]<0){const f=[0,1].find(j=>!slots[j]&&!asg.includes(j));if(f!=null)asg[i]=f}});
+  const nVis=asg.filter(a=>a>=0).length;
+  dets.forEach((d,i)=>{const a=asg[i];if(a<0)return;
+    const s=slots[a]||(slots[a]={sm:null,cnt:0,active:null,last:0,pop:{},wrist:null,seen:0,vis:false,role:0});
+    s.sm=s.sm?s.sm.map((p,k)=>({x:p.x+(d[k].x-p.x)*.45,y:p.y+(d[k].y-p.y)*.45})):d.map(p=>({x:p.x,y:p.y}));
+    s.wrist={x:d[0].x,y:d[0].y};s.seen=now;s.vis=true;s.role=nVis===1?0:a;
+    pinch(s,d,now)})}
+
+/* ---------- drawing ---------- */
+function drawWord(s,f){
+  const wi=wordIdx(s.role,f);if(wi<0)return;const m=mapping();
+  const tip=scr(s.sm[f],m),pip=scr(s.sm[f-2],m),S=sc();
+  let dx=tip.x-pip.x,dy=tip.y-pip.y;const l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;
+  const hs=Math.hypot(scr(s.sm[0],m).x-scr(s.sm[9],m).x,scr(s.sm[0],m).y-scr(s.sm[9],m).y);
+  const fs=Math.max(26*S,Math.min(58*S,hs*.45));
+  ctx.save();ctx.font=`700 ${fs}px Poppins,Helvetica,Arial,sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';
+  const txt=words[wi],w=ctx.measureText(txt).width,ext=Math.abs(dx)*w/2+Math.abs(dy)*fs*.5,off=40*S*.75+ext;
+  const px=tip.x+dx*off,py=tip.y+dy*off,dt=performance.now()-(s.pop[f]||-1e9);
+  const k=dt<320?1+.55*Math.sin(dt/320*Math.PI):1;
+  ctx.translate(px,py);ctx.scale(k,k);
+  ctx.lineJoin='round';ctx.lineWidth=fs*.07;ctx.strokeStyle=COL[wi].s;ctx.fillStyle=COL[wi].f;
+  ctx.shadowColor='rgba(0,0,0,.28)';ctx.shadowBlur=4*DPR;ctx.shadowOffsetY=DPR;
+  ctx.strokeText(txt,0,0);ctx.shadowColor='transparent';ctx.fillText(txt,0,0);ctx.restore()}
+
+function drawHand(s){
+  const m=mapping(),S=sc(),P=s.sm.map(p=>scr(p,m));
+  if(skel){ctx.save();ctx.strokeStyle='rgba(235,233,221,.7)';ctx.lineWidth=2*S;ctx.lineCap='round';ctx.beginPath();
+    CONN.forEach(([a,b])=>{ctx.moveTo(P[a].x,P[a].y);ctx.lineTo(P[b].x,P[b].y)});ctx.stroke();
+    P.forEach((p,i)=>{let c='rgba(235,233,221,.9)',r=3*S;const k=TIPS.indexOf(i);
+      if(k>=0){const wi=wordIdx(s.role,i);if(wi>=0){c=COL[wi].f;r=5*S}
+        else if(s.role===1)c=k===2?'#F48FB1':'#F28FB0';else c='#E0384F'}
+      ctx.fillStyle=c;ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fill()});ctx.restore()}
+  TIPS.forEach(f=>drawWord(s,f))}
+
+/* ---------- effects ---------- */
+const eob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const now_=()=>performance.now()/1000,rnd=(a,b)=>a+Math.random()*(b-a);
+function heartPath(x,y,size){const r=size/2;ctx.beginPath();ctx.moveTo(x,y+r*.9);
+  ctx.bezierCurveTo(x-r*1.3,y+r*.1,x-r*.7,y-r*1,x,y-r*.35);ctx.bezierCurveTo(x+r*.7,y-r*1,x+r*1.3,y+r*.1,x,y+r*.9);ctx.closePath()}
+function hFill(x,y,size,a,fillC,strokeC){ctx.globalAlpha=Math.max(0,a);heartPath(x,y,size);ctx.fillStyle=fillC||'#F48FB1';ctx.fill();
+  ctx.lineWidth=Math.max(1,size*.07);ctx.lineJoin='round';ctx.strokeStyle=strokeC||'#D9607F';ctx.stroke()}
+function heartFx(tip){
+  const t=now_(),S=sc();
+  fx.push({t0:t,dur:1.4,draw:p=>{const a=p<.5?1:1-(p-.5)/.5;hFill(tip.x,tip.y,46*S*eob(Math.min(p/.45,1)),a);
+    const q=Math.min(p/.6,1),r=(14+60*(1-Math.pow(1-q,3)))*S;ctx.globalAlpha=a*.9;ctx.strokeStyle='#FFF3DC';ctx.lineWidth=2*S;ctx.beginPath();ctx.arc(tip.x,tip.y,r,0,7);ctx.stroke()}});
+  for(let i=0;i<8;i++){const ang=-Math.PI/2+rnd(-.9,.9),dist=rnd(60,130)*S,sz=rnd(8,13)*S;
+    fx.push({t0:t,dur:rnd(.8,1.2),draw:p=>{const e=1-Math.pow(1-p,2);hFill(tip.x+Math.cos(ang)*dist*e,tip.y+Math.sin(ang)*dist*e,sz*eob(Math.min(p/.2,1)),1-p)}})}
+  for(let i=0;i<26;i++){const big=i%5===0,sz=(big?rnd(24,36):rnd(6,20))*S,life=big?rnd(3.6,5.2):rnd(1.8,4.2),x0=Math.random()*W,
+      travel=H*rnd(.55,1.05),ph=rnd(0,6.28),fq=rnd(2,5),amp=rnd(10,32)*S,al=big?.5:.92;
+    fx.push({t0:t+Math.random()*.35,dur:life,draw:p=>{const rise=1-Math.pow(1-p,1.7),y=H+sz-rise*travel,x=x0+Math.sin(ph+p*fq)*amp;
+      hFill(x,y,sz*eob(Math.min(p/.12,1)),al*(p>.72?(1-p)/.28:1))}})}}
+
+function flower(x,y,r,k){
+  const rings=[[r,'#F28FB0',0,.5],[r*.68,'#F6B4CB',Math.PI/5,.5]];
+  rings.forEach(([rr,c,rot])=>{ctx.fillStyle=c;ctx.strokeStyle='rgba(180,70,110,.35)';ctx.lineWidth=1;
+    for(let i=0;i<5;i++){const a=rot+i*Math.PI*2/5;ctx.save();ctx.translate(x+Math.cos(a)*rr*.5*k,y+Math.sin(a)*rr*.5*k);ctx.rotate(a);
+      ctx.beginPath();ctx.ellipse(0,0,rr*.5*k,rr*.32*k,0,0,7);ctx.fill();ctx.stroke();ctx.restore()}});
+  ctx.fillStyle='#FBDE9C';ctx.beginPath();ctx.arc(x,y,r*.2*k,0,7);ctx.fill()}
+function roseFx(){
+  const t=now_(),S=sc(),n=Math.round(rnd(20,25));
+  for(let i=0;i<n;i++){const x0=(i+Math.random())/n*W,h=H*rnd(.07,.24),tx=x0+rnd(-30,30)*S,bend=rnd(-40,40)*S,r=rnd(22,46)*S,lf=Math.random()<.5?-1:1,dur=rnd(3.2,3.9);
+    fx.push({t0:t+Math.random()*.3,dur,draw:p=>{
+      const a=p>.74?(1-p)/.26:1;ctx.globalAlpha=Math.max(0,a);const g=1-Math.pow(1-Math.min(p/.15,1),2);
+      const qb=u=>({x:(1-u)*(1-u)*x0+2*(1-u)*u*(x0+bend)+u*u*tx,y:(1-u)*(1-u)*H+2*(1-u)*u*(H-h*.5)+u*u*(H-h)});
+      ctx.strokeStyle='#5A94AA';ctx.fillStyle='#5A94AA';ctx.lineWidth=3*DPR;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x0,H);
+      for(let j=1;j<=14;j++){const q=qb(g*j/14);ctx.lineTo(q.x,q.y)}ctx.stroke();
+      if(g>.5){const q=qb(.5),k=eob(Math.min((g-.5)*2,1));ctx.save();ctx.translate(q.x,q.y);ctx.rotate(lf*-.7);
+        ctx.beginPath();ctx.ellipse(lf*r*.4*k,0,r*.45*k,r*.17*k,0,0,7);ctx.fill();ctx.restore()}
+      if(p>.15){const k=Math.max(0,eob(Math.min((p-.15)/.2,1)));flower(tx,H-h,r,k)}}})}}
+
+const lipImg=new Image();let lipOK=false;lipImg.onload=()=>{lipOK=true};lipImg.onerror=()=>{};lipImg.src='kiss.png';
+function lips(w){const u=w/2;ctx.save();ctx.scale(u,u);ctx.fillStyle='#C41E3A';ctx.beginPath();
+  ctx.moveTo(-1,.02);ctx.bezierCurveTo(-.7,-.1,-.5,-.62,-.2,-.5);ctx.quadraticCurveTo(0,-.36,.2,-.5);ctx.bezierCurveTo(.5,-.62,.7,-.1,1,.02);
+  ctx.bezierCurveTo(.6,.12,-.6,.12,-1,.02);ctx.fill();
+  ctx.beginPath();ctx.moveTo(-1,.02);ctx.bezierCurveTo(-.6,.78,.6,.78,1,.02);ctx.bezierCurveTo(.6,.12,-.6,.12,-1,.02);ctx.fill();
+  ctx.strokeStyle='#8C0F26';ctx.lineWidth=.035;ctx.beginPath();ctx.moveTo(-.95,.03);ctx.bezierCurveTo(-.5,.14,.5,.14,.95,.03);ctx.stroke();
+  ctx.fillStyle='rgba(255,255,255,.18)';ctx.beginPath();ctx.ellipse(0,.36,.34,.07,0,0,7);ctx.fill();ctx.restore()}
+function kissFx(){
+  const t=now_(),S=sc(),w=Math.min(W*.42,H*.6),cx=W/2,cy=H/2;
+  fx.push({t0:t,dur:2.2,draw:p=>{const e=Math.max(0,eob(Math.min(p/.22,1))),a=.72*(p<.5?1:1-(p-.5)/.5);
+    ctx.globalAlpha=Math.max(0,a);ctx.globalCompositeOperation='multiply';ctx.translate(cx,cy);ctx.rotate(3*Math.PI/180);ctx.scale(e,e);
+    if(lipOK){const h=w*lipImg.height/lipImg.width;ctx.drawImage(lipImg,-w/2,-h/2,w,h)}else lips(w)}});
+  for(let i=0;i<6;i++){const ang=-Math.PI/2+(i-2.5)*.55+rnd(-.2,.2),d0=w*.35,d1=w*rnd(.6,.85),sz=rnd(12,22)*S;
+    fx.push({t0:t+.1+i*.05,dur:1.2,draw:p=>{const e=1-Math.pow(1-p,2),d=d0+(d1-d0)*e;hFill(cx+Math.cos(ang)*d,cy+Math.sin(ang)*d*.8-p*30*S,sz*eob(Math.min(p/.25,1)),1-p)}})}}
+function drawFx(){const t=now_();fx=fx.filter(o=>t<o.t0+o.dur);
+  for(const o of fx){const p=(t-o.t0)/o.dur;if(p<0)continue;ctx.save();o.draw(p);ctx.restore()}}
+
+/* ---------- name line ---------- */
+const nameLine=$('#nameLine'),nm=$('#nm'),toBtn=$('#toBtn');
+toBtn.onclick=()=>{nameLine.classList.toggle('on');if(nameLine.classList.contains('on')){nameLine.classList.add('edit');nm.focus()}};
+nm.addEventListener('focus',()=>nameLine.classList.add('edit'));
+nm.addEventListener('blur',()=>{nm.textContent=nm.textContent.replace(/\s+/g,' ').trim();nameLine.classList.remove('edit')});
+nm.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();nm.blur()}});
+nm.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text').replace(/\s+/g,' ');document.execCommand('insertText',false,t)});
+function drawName(){
+  if(!nameLine.classList.contains('on')||document.activeElement===nm)return;
+  const r=nameLine.getBoundingClientRect(),cs=getComputedStyle(nameLine),fs=parseFloat(cs.fontSize)*DPR;
+  ctx.save();ctx.font=`700 ${fs}px Poppins,Helvetica,Arial,sans-serif`;ctx.textBaseline='middle';ctx.fillStyle='#FFF5E6';
+  ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=6*DPR;ctx.shadowOffsetY=2*DPR;
+  ctx.fillText('to '+(nm.textContent.trim()||'____'),r.left*DPR,(r.top+r.height/2)*DPR);ctx.restore()}
+
+/* ---------- main loop ---------- */
+function frame(){
+  requestAnimationFrame(frame);
+  if(W!==Math.round(innerWidth*DPR)||H!==Math.round(innerHeight*DPR))resize();
+  ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.fillStyle='#0b0b0d';ctx.fillRect(0,0,W,H);
+  if(vid.readyState>=2&&vid.videoWidth){const m=mapping();ctx.save();if(mirror){ctx.translate(W,0);ctx.scale(-1,1)}
+    ctx.drawImage(vid,m.cx,m.cy,m.cw,m.ch,0,0,W,H);ctx.restore()}
+  {const g=ctx.createRadialGradient(W/2,H/2,Math.min(W,H)*.35,W/2,H/2,Math.max(W,H)*.75);g.addColorStop(0,'rgba(10,4,8,0)');g.addColorStop(1,'rgba(10,4,8,.42)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
+  slots.forEach(s=>{if(s&&s.vis)drawHand(s)});
+  drawFx();drawName();
+  if(!busy&&hands&&!document.hidden&&vid.readyState>=2&&vid.videoWidth){
+    busy=true;const sw=640,sh=Math.round(640*vid.videoHeight/vid.videoWidth);
+    if(small.width!==sw||small.height!==sh){small.width=sw;small.height=sh}
+    sctx.drawImage(vid,0,0,sw,sh);
+    let pr;try{pr=hands.send({image:small})}catch(e){pr=Promise.resolve()}
+    Promise.resolve(pr).then(()=>{busy=false},e=>{
+      if(!trackerReady){hands=null;msg('The hand tracker failed to load ('+((e&&e.message)||'error')+'). Reload the page; if it keeps happening, check your connection.')}
+      busy=false})}}
+
+/* ---------- controls ---------- */
+const panel=$('#panel');
+function fillVoices(){
+  const mk=(sel,list,cur)=>{if(!sel)return;sel.innerHTML='';const a=document.createElement('option');a.value='';a.textContent='Auto';sel.appendChild(a);
+    list.forEach(v=>{const o=document.createElement('option');o.value=v.voiceURI;o.textContent=v.name+' ('+v.lang+')';sel.appendChild(o)});sel.value=cur||''};
+  mk($('#vEn'),voices.filter(v=>/^en/i.test(v.lang)&&!BAD.test(v.name)),enV);
+  mk($('#vZh'),voices.filter(v=>/^(zh|cmn|yue)/i.test(v.lang)),zhV)}
+function openPanel(){words.forEach((w,i)=>$('#w'+i).value=w);fillVoices();panel.classList.add('on')}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({words,en:enV,zh:zhV}))}catch(e){}}
+function readPanel(){words=[0,1,2,3,4].map(i=>$('#w'+i).value.trim()||DEF[i]);enV=$('#vEn').value;zhV=$('#vZh').value}
+$('#pSave').onclick=()=>{readPanel();persist();panel.classList.remove('on')};
+$('#pSay').onclick=()=>{readPanel();unlock();words.forEach((w,i)=>setTimeout(()=>speak(w),i*1000))};
+$('#pReset').onclick=()=>{words=DEF.slice();enV='';zhV='';persist();openPanel()};
+$('#pClose').onclick=()=>panel.classList.remove('on');
+panel.addEventListener('pointerdown',e=>{if(e.target===panel)panel.classList.remove('on')});
+
+function dl(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+let rec=null,chunks=[],recT0=0,recTick=0;
+function toggleRec(){
+  const b=$('#recBtn');
+  if(rec){rec.stop();return}
+  if(!window.MediaRecorder||!cv.captureStream){msg('Recording is not supported in this browser. Try Chrome, Edge or a recent Safari.');setTimeout(()=>msg(''),4000);return}
+  const types=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm','video/mp4'];
+  const mt=types.find(t=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(t))||'';
+  try{rec=new MediaRecorder(cv.captureStream(30),mt?{mimeType:mt}:undefined)}catch(e){rec=null;msg('Could not start recording.');setTimeout(()=>msg(''),3000);return}
+  chunks=[];rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+  rec.onstop=()=>{const type=rec.mimeType||mt||'video/webm';dl(new Blob(chunks,{type}),'letter.'+(/mp4/.test(type)?'mp4':'webm'));rec=null;clearInterval(recTick);$('#rec').classList.remove('on');b.style.background='';b.textContent='●'};
+  rec.start(500);b.style.background='rgba(220,40,60,.7)';b.textContent='■';
+  $('#rec').classList.add('on');recT0=Date.now();
+  recTick=setInterval(()=>{const q=Math.floor((Date.now()-recT0)/1000);$('#recT').textContent=String(Math.floor(q/60)).padStart(2,'0')+':'+String(q%60).padStart(2,'0')},500)}
+function act(k){
+  if(k==='e')panel.classList.contains('on')?panel.classList.remove('on'):openPanel();
+  else if(k==='k')skel=!skel;else if(k==='m')mirror=!mirror;
+  else if(k==='h')document.body.classList.toggle('clean');
+  else if(k==='s')cv.toBlob(b=>b&&dl(b,'letter.png'),'image/png');
+  else if(k==='r')toggleRec();}
+document.querySelectorAll('#tools button').forEach(b=>b.addEventListener('click',()=>act(b.dataset.k)));
+addEventListener('keydown',e=>{
+  const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)))return;
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==='Escape'){panel.classList.remove('on');return}
+  const k=e.key.toLowerCase();
+  if('ekmhsr'.includes(k)&&k.length===1)act(k)});
+
+/* ---------- start (runs as soon as the page opens) ---------- */
+(async()=>{
+  try{document.fonts&&document.fonts.load('700 24px Poppins')}catch(e){}
+  requestAnimationFrame(frame);
+  if(typeof Hands==='undefined'){msg('Could not load the hand-tracking library. Check your internet connection and reload.');return}
+  msg('Starting camera…');
+  const ok=await startCam();if(!ok)return;
+  msg('Loading hand tracker…');
+  try{
+    hands=new Hands({locateFile:f=>'https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/'+f});
+    hands.setOptions({maxNumHands:2,modelComplexity:1,minDetectionConfidence:.6,minTrackingConfidence:.5});
+    hands.onResults(onResults);
+  }catch(e){hands=null;msg('The hand tracker failed to load ('+((e&&e.message)||'error')+'). Check your connection and reload.')}
+})();
+})();
+</script>
+</body>
+</html>

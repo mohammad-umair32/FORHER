@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Heart</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #060208; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { max-width: 100vw; max-height: 100vh; aspect-ratio: 1 / 1; width: min(100vw, 100vh); height: auto; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// ---------- settings (same as the Python script) ----------
+const SC = 21, OY = 20, DURATION = 10, TICK = 16, ANIM = 42, LIFT = 34, GAP = 7;
+const SIZES = [9, 10, 11, 12];
+const FONT = 'Arial, "Noto Sans", sans-serif';
+const BG = '#060208';
+const FONT_PX = 4 / 3;      // Tk "points" -> browser pixels (change to 1 if text looks too big)
+const W = 800, H = 800;
+
+// ---------- canvas ----------
+const canvas = document.getElementById('c');
+const dpr = window.devicePixelRatio || 1;
+canvas.width = W * dpr; canvas.height = H * dpr;
+const ctx = canvas.getContext('2d');
+
+// ---------- Python-compatible Mersenne Twister (random.Random(11)) ----------
+class PyRandom {
+  constructor(seed) {
+    this.mt = new Uint32Array(624); this.idx = 624;
+    this.initGenrand(19650218);
+    const key = [seed >>> 0], kl = key.length, mt = this.mt;
+    let i = 1, j = 0, k = Math.max(624, kl);
+    for (; k; k--) {
+      mt[i] = ((mt[i] ^ Math.imul(mt[i - 1] ^ (mt[i - 1] >>> 30), 1664525)) + key[j] + j) >>> 0;
+      i++; j++;
+      if (i >= 624) { mt[0] = mt[623]; i = 1; }
+      if (j >= kl) j = 0;
+    }
+    for (k = 623; k; k--) {
+      mt[i] = ((mt[i] ^ Math.imul(mt[i - 1] ^ (mt[i - 1] >>> 30), 1566083941)) - i) >>> 0;
+      i++;
+      if (i >= 624) { mt[0] = mt[623]; i = 1; }
+    }
+    mt[0] = 0x80000000;
+  }
+  initGenrand(s) {
+    const mt = this.mt; mt[0] = s >>> 0;
+    for (let i = 1; i < 624; i++)
+      mt[i] = (Math.imul(1812433253, mt[i - 1] ^ (mt[i - 1] >>> 30)) + i) >>> 0;
+    this.idx = 624;
+  }
+  u32() {
+    const mt = this.mt;
+    if (this.idx >= 624) {
+      let y, kk;
+      for (kk = 0; kk < 227; kk++) {
+        y = (mt[kk] & 0x80000000) | (mt[kk + 1] & 0x7fffffff);
+        mt[kk] = mt[kk + 397] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      }
+      for (; kk < 623; kk++) {
+        y = (mt[kk] & 0x80000000) | (mt[kk + 1] & 0x7fffffff);
+        mt[kk] = mt[kk - 227] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      }
+      y = (mt[623] & 0x80000000) | (mt[0] & 0x7fffffff);
+      mt[623] = mt[396] ^ (y >>> 1) ^ (y & 1 ? 0x9908b0df : 0);
+      this.idx = 0;
+    }
+    let y = mt[this.idx++];
+    y ^= y >>> 11; y ^= (y << 7) & 0x9d2c5680; y ^= (y << 15) & 0xefc60000; y ^= y >>> 18;
+    return y >>> 0;
+  }
+  random() { const a = this.u32() >>> 5, b = this.u32() >>> 6; return (a * 67108864 + b) / 9007199254740992; }
+  uniform(a, b) { return a + (b - a) * this.random(); }
+  below(n) {
+    const k = 32 - Math.clz32(n);
+    let r = this.u32() >>> (32 - k);
+    while (r >= n) r = this.u32() >>> (32 - k);
+    return r;
+  }
+  choice(arr) { return arr[this.below(arr.length)]; }
+  shuffle(x) {
+    for (let i = x.length - 1; i > 0; i--) {
+      const j = this.below(i + 1);
+      [x[i], x[j]] = [x[j], x[i]];
+    }
+  }
+}
+const rng = new PyRandom(11);
+
+const PHRASES = [
+  "I love you", "Seni seviyorum", "Te amo", "Je t'aime",
+  "Ich liebe dich", "Ti amo", "Eu te amo", "Я тебя люблю",
+  "사랑해", "愛してる", "我爱你", "मैं तुमसे प्यार करता हूँ",
+  "Σ' αγαπώ", "Ik hou van jou", "Jag älskar dig", "Kocham cię",
+  "ฉันรักเธอ", "Anh yêu em", "Aku cinta kamu", "Я тебе кохаю",
+];
+
+// ---------- font helpers ----------
+const fontStr = (size) => `bold ${size * FONT_PX}px ${FONT}`;
+const mctx = document.createElement('canvas').getContext('2d');
+function measure(text, size) { mctx.font = fontStr(size); return mctx.measureText(text).width; }
+function linespace(size) {
+  mctx.font = fontStr(size);
+  const m = mctx.measureText('Mg');
+  return (m.fontBoundingBoxAscent !== undefined)
+    ? m.fontBoundingBoxAscent + m.fontBoundingBoxDescent
+    : size * FONT_PX * 1.15;
+}
+
+// ---------- colour helpers ----------
+const clamp = (v) => Math.max(0, Math.min(1, v));
+const hx = (c) => '#' + c.map(v => Math.floor(clamp(v) * 255).toString(16).padStart(2, '0')).join('');
+const mix = (a, b, k) => a.map((p, i) => p + (b[i] - p) * k);
+const dim = (c, k) => c.map(v => v * k);
+const BGC = [1, 3, 5].map(i => parseInt(BG.substr(i, 2), 16) / 255);
+const FLASH = [1.0, 0.78, 0.78];
+
+// ---------- heart geometry ----------
+function heart(a) {
+  const x = 16 * Math.pow(Math.sin(a), 3);
+  const y = 13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a);
+  return [x * SC, y * SC + OY];
+}
+const POLY = Array.from({ length: 720 }, (_, i) => heart(2 * Math.PI * i / 720));
+const EDGES = POLY.map((p, i) => [p, POLY[(i + 1) % POLY.length]]);
+const YMAX = Math.max(...POLY.map(p => p[1]));
+const YMIN = Math.min(...POLY.map(p => p[1]));
+const CY = (YMAX + YMIN) / 2;
+
+function spans(y) {
+  const xs = [];
+  for (const [[x1, y1], [x2, y2]] of EDGES)
+    if ((y1 <= y && y < y2) || (y2 <= y && y < y1))
+      xs.push(x1 + (y - y1) * (x2 - x1) / (y2 - y1));
+  xs.sort((a, b) => a - b);
+  const out = [];
+  for (let i = 0; i + 1 < xs.length; i += 2) out.push([xs[i], xs[i + 1]]);
+  return out;
+}
+function intersect(A, B) {
+  const out = [];
+  for (const a of A) for (const b of B) {
+    const lo = Math.max(a[0], b[0]), hi = Math.min(a[1], b[1]);
+    if (hi - lo > 14) out.push([lo, hi]);
+  }
+  return out;
+}
+const mathDist = (x, y) => Math.hypot(x / (16 * SC), (y - CY) / (14.5 * SC));
+
+function* phraseCycle() {
+  while (true) { const order = PHRASES.slice(); rng.shuffle(order); yield* order; }
+}
+
+// ---------- layout ----------
+function build() {
+  const cycle = phraseCycle();
+  const rowH = Math.max(...SIZES.map(linespace)) + 4;
+  const half = rowH / 2;
+  const placed = [];
+
+  let y = YMAX - half;
+  while (y > YMIN + half) {
+    const row = intersect(spans(y + half), spans(y - half));
+    for (let [lo, hi] of row) {
+      lo += 4; hi -= 4;
+      let cur = lo + rng.uniform(0, 8);
+      const line = [];
+      while (true) {
+        let fit = null;
+        for (let t = 0; t < 10; t++) {
+          const text = cycle.next().value;
+          const size = rng.choice(SIZES);
+          const w = measure(text, size);
+          if (cur + w <= hi) { fit = [text, size, w]; break; }
+        }
+        if (!fit) break;
+        const [text, size, w] = fit;
+        line.push([cur + w / 2, text, size, w]);
+        cur += w + GAP;
+      }
+      if (!line.length) continue;
+      if (line.length > 1) {
+        const last = line[line.length - 1];
+        const left = hi - (last[0] + last[3] / 2);
+        line.forEach((it, i) => { it[0] += left * i / (line.length - 1); });
+      } else {
+        line[0][0] = (lo + hi) / 2;
+      }
+      line.forEach(([x, text, size], i) => {
+        placed.push({ x, y, text, size, edge: i === 0 || i === line.length - 1 });
+      });
+    }
+    y -= rowH;
+  }
+
+  const wine = [0.58, 0.0, 0.09], crimson = [0.90, 0.05, 0.14], blood = [0.98, 0.10, 0.16];
+  for (const p of placed) {
+    const rad = Math.min(1.0, mathDist(p.x, p.y));
+    let base = mix(wine, crimson, 0.25 + 0.75 * rad);
+    base = mix(base, blood, rng.uniform(0, 0.35) + (p.edge ? 0.3 : 0));
+    p.color = base.map(v => Math.min(1, v));
+    p.rad = rad;
+  }
+
+  const edges = placed.filter(p => p.edge);
+  const inner = placed.filter(p => !p.edge);
+  const TAU = 2 * Math.PI;
+  const ang = (p) => ((Math.atan2(p.x, p.y - CY) % TAU) + TAU) % TAU;
+  edges.forEach(p => p._k = ang(p));
+  edges.sort((a, b) => a._k - b._k);
+  inner.forEach(p => p._k = -p.rad + rng.uniform(0, 0.08));
+  inner.sort((a, b) => a._k - b._k);
+  return edges.concat(inner);
+}
+
+// ---------- animation ----------
+const ORDER = build();
+const RATE = ORDER.length / (DURATION * 1000 / TICK);
+let nextIdx = 0, acc = 0, spawning = true;
+const spawned = [];   // draw order == creation order
+let active = [];
+
+function spawn(p) {
+  p.cy = -p.y;
+  p.f = 0;
+  p.dx = rng.uniform(-10, 10);
+  p.shadowCol = BG; p.haloCol = BG; p.mainCol = BG;
+  p.hx = p.x; p.hy = p.cy;               // halo position
+  p.mx = p.x; p.my = p.cy - LIFT;        // main position
+  spawned.push(p);
+  active.push(p);
+}
+
+function animate(p) {
+  p.f += 1;
+  const u = clamp(p.f / ANIM);
+  const e = 1 - Math.pow(1 - u, 3);
+  const c = p.color;
+  const px = p.x + p.dx * (1 - e);
+  const py = p.cy - (1 - e) * LIFT;
+
+  p.shadowCol = hx(mix(BGC, dim(c, 0.30), e));
+  p.haloCol = hx(mix(BGC, dim(c, 0.20), e * e));
+  p.hx = px; p.hy = py;
+
+  const flash = 0.75 * Math.sin(Math.PI * clamp((u - 0.55) / 0.45));
+  p.mainCol = hx(mix(mix(BGC, c, Math.pow(e, 1.5)), FLASH, flash));
+  p.mx = px; p.my = py;
+
+  if (u >= 1) {
+    p.hx = p.x; p.hy = p.cy;
+    p.mx = p.x; p.my = p.cy;
+    p.mainCol = hx(c);
+    return false;
+  }
+  return true;
+}
+
+function step() {
+  if (spawning) {
+    acc += RATE;
+    while (acc >= 1) {
+      acc -= 1;
+      if (nextIdx >= ORDER.length) { spawning = false; break; }
+      spawn(ORDER[nextIdx++]);
+    }
+  }
+  active = active.filter(animate);
+  if (!spawning && !active.length) { shimmer(); return; }
+  setTimeout(step, TICK);
+}
+
+function shimmer() {
+  const p = rng.choice(spawned);
+  p.mainCol = hx(mix(p.color, FLASH, 0.6));
+  setTimeout(() => { p.mainCol = hx(p.color); }, 260);
+  setTimeout(shimmer, 140);
+}
+
+// ---------- rendering ----------
+function drawText(text, size, x, y, col) {
+  ctx.font = fontStr(size);
+  ctx.fillStyle = col;
+  ctx.fillText(text, x, y);
+}
+function render() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = BG;
+  ctx.fillRect(0, 0, W, H);
+  ctx.translate(W / 2, H / 2);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  for (const p of spawned) {
+    drawText(p.text, p.size, p.x + 2, p.cy + 3, p.shadowCol);
+    drawText(p.text, p.size + 1, p.hx, p.hy, p.haloCol);
+    drawText(p.text, p.size, p.mx, p.my, p.mainCol);
+  }
+  requestAnimationFrame(render);
+}
+
+requestAnimationFrame(render);
+setTimeout(step, 200);
+</script>
+</body>
+</html>
